@@ -6180,7 +6180,8 @@
       "resolved_url": "https://www.trthaber.com/haber/gundem/bakan-kacir-ilim-kervaninin-21-yuzyilda-bulusma-adresi-turkiye-964737.html",
       "source_modified_at": "",
       "audience_bucket": "technology_science",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
