@@ -6159,6 +6159,28 @@
       "audience_bucket": "other",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Bakan Kacır: Türkiye 21. yüzyılda bilim merkezi",
+      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, ilim kervanının 21. yüzyılda buluşma adresinin Türkiye olduğunu belirterek, \"Orta Asya'dan Balkanlar'a, Kafkasya'dan Afrika'ya, Orta Doğu'dan Asya'ya dünyanın dört bir yanından 380 bin uluslararası öğrencimiz Türkiye'de yükseköğrenim görüyor\" dedi.",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-kacir-ilim-kervaninin-21-yuzyilda-bulusma-adresi-turkiye-964737.html",
+      "source": "TRT Haber",
+      "published_at": "2026-11-28T12:46:00+03:00",
+      "fingerprint": "3fe30aaaa6fbc64e4592a3f4a5ff50e041ed8a89",
+      "viral_score": 72.73,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-11-28T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/4hYZjj-XSCc",
+      "video_id": "4hYZjj-XSCc",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-11-28T19:23:52.693918+03:00",
+      "publish_at_utc": "2026-11-28T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Bakan Kacır: İlim kervanının 21. yüzyılda buluşma adresi Türkiye",
+      "resolved_url": "https://www.trthaber.com/haber/gundem/bakan-kacir-ilim-kervaninin-21-yuzyilda-bulusma-adresi-turkiye-964737.html",
+      "source_modified_at": "",
+      "audience_bucket": "technology_science",
+      "hook_style": "direct_change"
     }
   ]
 }

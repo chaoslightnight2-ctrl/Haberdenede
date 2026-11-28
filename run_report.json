@@ -1,11 +1,39 @@
 {
-  "run_id": "46101585423",
-  "generated_at": "2026-11-28T06:11:44.323152+03:00",
+  "run_id": "46163609638",
+  "generated_at": "2026-11-28T19:10:02.051432+03:00",
   "target_count": 1,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
-  "videos": [],
+  "videos": [
+    {
+      "video_id": "4hYZjj-XSCc",
+      "youtube_url": "https://youtu.be/4hYZjj-XSCc",
+      "publish_at_local": "2026-11-28T23:00:00+03:00",
+      "publish_at_utc": "2026-11-28T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 4,
+      "title": "Bakan Kacır: Türkiye 21. yüzyılda bilim merkezi",
+      "narration": "Bakan Kacır Türkiyeyi 21 yüzyılda bilim merkezi ilan etti Kacır Uluslararası Öğrenci Dernekleri Federasyonu UDEF tarafından Fatih Sultan Mehmet Vakıf Üniversitesi Haliç Yerleşkesinde düzenlenen 12 Uluslararası Öğrenci Sempozyumunda konuştu Konuşmasında Türkiyede 380 bin uluslararası öğrencinin yükseköğrenim gördüğünü ve 2 milyara yakın insanın güvenli içme suyuna hâlâ erişemediğini vurguladı Ayrıca yapay zeka genetik ve kuantum teknolojilerindeki ilerlemelere değinerek bu gelişmelerin adaletsizliği artırma riskine dikkat çekti Türkiyeden Haber kanalına abone ol",
+      "description": "Bakan Kacır, Türkiye'nin 21. yüzyılda bilim merkezi olma vizyonunu açıkladı. Sizce bu hedef ülkemizin geleceğini nasıl şekillendirir?",
+      "visual_query": "bakan giving speech",
+      "tags": [
+        "bilim",
+        "teknoloji",
+        "uluslararasıöğrenci",
+        "yapayzeka",
+        "genetik"
+      ],
+      "video_path": "output/short_4.mp4",
+      "source_headline": "Bakan Kacır: İlim kervanının 21. yüzyılda buluşma adresi Türkiye",
+      "audience_bucket": "technology_science",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-11-28T16:11:19.238729+00:00",
+      "source_modified_at": "",
+      "run_id": "46163609638"
+    }
+  ],
   "errors": [
     {
       "index": 1,
@@ -21,11 +49,6 @@
       "index": 3,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: minister denying allegations"
-    },
-    {
-      "source": "DEİK, Helal Expo 2026da TürkiyeYemen İş Forumu düzenledi",
-      "stage": "generation",
-      "error": "visual_query 2-7 İngilizce kelime olmalı"
     }
   ],
   "daily_existing_count": 2
