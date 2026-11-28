@@ -1,10 +1,39 @@
 {
-  "source_run": "46101585423",
-  "verified_at": "2026-11-28T03:16:48.702905+00:00",
-  "videos": [],
+  "source_run": "46163609638",
+  "verified_at": "2026-11-28T16:24:38.211235+00:00",
+  "videos": [
+    {
+      "index": 4,
+      "video_id": "4hYZjj-XSCc",
+      "youtube_url": "https://youtu.be/4hYZjj-XSCc",
+      "title": "Bakan Kacır: Türkiye 21. yüzyılda bilim merkezi",
+      "narration": "Bakan Kacır Türkiyeyi 21 yüzyılda bilim merkezi ilan etti Kacır Uluslararası Öğrenci Dernekleri Federasyonu UDEF tarafından Fatih Sultan Mehmet Vakıf Üniversitesi Haliç Yerleşkesinde düzenlenen 12 Uluslararası Öğrenci Sempozyumunda konuştu Konuşmasında Türkiyede 380 bin uluslararası öğrencinin yükseköğrenim gördüğünü ve 2 milyara yakın insanın güvenli içme suyuna hâlâ erişemediğini vurguladı Ayrıca yapay zeka genetik ve kuantum teknolojilerindeki ilerlemelere değinerek bu gelişmelerin adaletsizliği artırma riskine dikkat çekti Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-11-28T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-11-28T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 40.466667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/4hYZjj-XSCc.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
   "generation_errors": [
     {
@@ -21,14 +50,9 @@
       "index": 3,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: minister denying allegations"
-    },
-    {
-      "source": "DEİK, Helal Expo 2026da TürkiyeYemen İş Forumu düzenledi",
-      "stage": "generation",
-      "error": "visual_query 2-7 İngilizce kelime olmalı"
     }
   ],
   "target_count": 1,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
