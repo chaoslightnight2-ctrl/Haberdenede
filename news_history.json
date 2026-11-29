@@ -6205,6 +6205,28 @@
       "audience_bucket": "health_education",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Türkiye ekonomisi %2,3 büyüdü, enflasyon %29,77",
+      "summary": "Türkiye'nin ekonomi ajandası yılın son ayında yoğun olacak, gözler Türkiye Büyük Millet Meclisi TBMM Genel Kurulu'na taşınacak 2027 Bütçesi'nin yanı sıra asgari ücret görüşmelerine ve emeklilere ilişkin iyileştirme çalışmalarına odaklanacak.",
+      "url": "https://www.trthaber.com/haber/ekonomi/ekonomide-aralik-ayi-yogun-gececek-964784.html",
+      "source": "TRT Haber",
+      "published_at": "2026-11-29T11:38:00+03:00",
+      "fingerprint": "f0a5100fe0f9bf037c9a3ba50c9f56d5b7d997d8",
+      "viral_score": 61.79,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-11-29T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/P0L3x94E85o",
+      "video_id": "P0L3x94E85o",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-11-29T19:18:43.579305+03:00",
+      "publish_at_utc": "2026-11-29T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Ekonomide aralık ayı yoğun geçecek",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/ekonomide-aralik-ayi-yogun-gececek-964784.html",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }
