@@ -6226,7 +6226,30 @@
       "resolved_url": "https://www.trthaber.com/haber/ekonomi/ekonomide-aralik-ayi-yogun-gececek-964784.html",
       "source_modified_at": "",
       "audience_bucket": "economy_life",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Şirintepe'de Beton Mikseri Kontrolden Çıktı, Devrildi",
+      "summary": "İstanbul Kağıthanede yokuşta geri manevra yapan beton mikseri elektrik direğine çarparak devrildi. Yaralanan sürücüye sağlık ekipleri olay yerinde müdahale ederken, kaza anı ve otomobildekilerin yaşadığı panik anları araç kamerasına yansıdı.",
+      "url": "https://www.trthaber.com/haber/turkiye/yokusta-kontrolden-cikan-beton-mikseri-devrildi-o-anlar-kamerada-964774.html",
+      "source": "TRT Haber",
+      "published_at": "2026-11-29T10:15:00+03:00",
+      "fingerprint": "5f47f3f8a7bc4dcfed3c2e2f240d89333a169b52",
+      "viral_score": 59.58,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-11-29T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/bE9MbH8_X3Y",
+      "video_id": "bE9MbH8_X3Y",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-11-29T19:22:59.072716+03:00",
+      "publish_at_utc": "2026-11-29T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Yokuşta kontrolden çıkan beton mikseri devrildi: O anlar kamerada",
+      "resolved_url": "https://www.trthaber.com/haber/turkiye/yokusta-kontrolden-cikan-beton-mikseri-devrildi-o-anlar-kamerada-964774.html",
+      "source_modified_at": "",
+      "audience_bucket": "other",
+      "hook_style": "concrete_question"
     }
   ]
 }

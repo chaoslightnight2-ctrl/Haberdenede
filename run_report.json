@@ -31,6 +31,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-11-29T16:15:45.798201+00:00",
       "source_modified_at": "",
+      "run_id": "46282800861",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "bE9MbH8_X3Y",
+      "youtube_url": "https://youtu.be/bE9MbH8_X3Y",
+      "publish_at_local": "2026-11-29T23:00:00+03:00",
+      "publish_at_utc": "2026-11-29T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 5,
+      "title": "Şirintepe'de Beton Mikseri Kontrolden Çıktı, Devrildi",
+      "narration": "Beton mikseri yokuşta kontrolden çıktı devrildi Şirintepe Mahallesinde Yunus K yönetimindeki beton mikseri yokuşta geri manevra yaparken direksiyon hakimiyetini kaybetti Araç elektrik direğine ve bir evin balkonuna çarparak devrildi olay anı kamerada kaydedildi Sağlık ve polis ekipleri olay yerine sevk edildi sürücüye müdahale edildi ve vinçle mikser kaldırıldı Türkiyeden Haber kanalına abone ol",
+      "description": "Şirintepe Mahallesi'nde bir beton mikseri yokuşta kontrolünü kaybederek elektrik direğine ve bir evin balkonuna çarptı, olay anı kamerada kaydedildi. Sizce bu tür kazaların önlenmesi için ne gibi önlemler alınmalı?",
+      "visual_query": "concrete mixer crash",
+      "tags": [
+        "beton mikseri kazası",
+        "Şirintepe",
+        "trafik kazası",
+        "Antalya",
+        "polis müdahalesi"
+      ],
+      "video_path": "output/short_5.mp4",
+      "source_headline": "Yokuşta kontrolden çıkan beton mikseri devrildi: O anlar kamerada",
+      "audience_bucket": "other",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-11-29T16:18:46.050991+00:00",
+      "source_modified_at": "",
       "run_id": "46282800861"
     }
   ],
