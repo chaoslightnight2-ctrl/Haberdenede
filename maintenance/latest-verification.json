@@ -1,67 +1,10 @@
 {
-  "source_run": "46282800861",
-  "verified_at": "2026-11-29T16:23:48.194207+00:00",
-  "videos": [
-    {
-      "index": 4,
-      "video_id": "P0L3x94E85o",
-      "youtube_url": "https://youtu.be/P0L3x94E85o",
-      "title": "Türkiye ekonomisi %2,3 büyüdü, enflasyon %29,77",
-      "narration": "Ekonomik büyüme yüzde 2 virgül 3 enflasyon yükselişte Türkiye ekonomisi ikinci çeyrekte bir önceki yılın aynı dönemine göre yüzde 2 virgül 3 büyüdü İlk altı ayda ihracat eylül ayında yıllık bazda yüzde 8 virgül 1 artarak 25 virgül 9 milyar dolar seviyesine ulaştı Ekim ayında enflasyon aylık yüzde 2 virgül 58 yıllık yüzde 29 virgül 77 olarak kaydedildi ve yeni veri açıklamaları 3 Aralıkta bekleniyor Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-11-29T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-11-29T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 34.6,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/P0L3x94E85o.jpg"
-    },
-    {
-      "index": 5,
-      "video_id": "bE9MbH8_X3Y",
-      "youtube_url": "https://youtu.be/bE9MbH8_X3Y",
-      "title": "Şirintepe'de Beton Mikseri Kontrolden Çıktı, Devrildi",
-      "narration": "Beton mikseri yokuşta kontrolden çıktı devrildi Şirintepe Mahallesinde Yunus K yönetimindeki beton mikseri yokuşta geri manevra yaparken direksiyon hakimiyetini kaybetti Araç elektrik direğine ve bir evin balkonuna çarparak devrildi olay anı kamerada kaydedildi Sağlık ve polis ekipleri olay yerine sevk edildi sürücüye müdahale edildi ve vinçle mikser kaldırıldı Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-11-29T20:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-11-29T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 29.166667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/bE9MbH8_X3Y.jpg"
-    }
-  ],
+  "source_run": "46319062411",
+  "verified_at": "2026-11-29T22:43:01.782680+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 2,
-  "processed_count": 2,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
   "generation_errors": [
     {
@@ -80,7 +23,7 @@
       "error": "No described asset matches scene 0: minister denying allegations"
     }
   ],
-  "target_count": 2,
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
