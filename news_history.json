@@ -6203,7 +6203,8 @@
       "resolved_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3l6SDd6T1ZEODNhM0pFSUVIQnFRc00tY2xKR1dseTJDYXh6eDlHblFxeTQzWW9PY00wQnFzeVJIZU54VmI1QUhkRVFhM2VZSnVNOXN4c3MxaUhtZ2JyR2ViOGFZTy1UZUZLR19yZUlPQVU3Y0FfaTJNXzZyZzM3eXpJNWxKTElNY2lIYjMzRUZteVpHa2ZpcnE4TGxzMVItdnNPbkw2WHR5RFRjZzRPU3NqSkc?oc=5&hl=tr&gl=TR&ceid=TR:tr",
       "source_modified_at": "",
       "audience_bucket": "health_education",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }

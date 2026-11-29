@@ -31,7 +31,8 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-11-29T01:58:03.032094+00:00",
       "source_modified_at": "",
-      "run_id": "46213410644"
+      "run_id": "46213410644",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
   "errors": [
@@ -49,6 +50,11 @@
       "index": 3,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: minister denying allegations"
+    },
+    {
+      "source": "Kademeli emeklilik çıkacak mı, ne zaman çıkacak? 2026 son dakika gelişmeleri - Yeni Şafak",
+      "stage": "generation",
+      "error": "Updated publisher article unavailable; stale RSS cannot replace it"
     }
   ],
   "daily_existing_count": 0
