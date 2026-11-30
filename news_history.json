@@ -6251,6 +6251,28 @@
       "audience_bucket": "other",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Türkiye ekonomisi ikinci çeyrekte %2,3 büyüdü",
+      "summary": "Türkiye'nin ekonomi ajandası yılın son ayında yoğun olacak, gözler Türkiye Büyük Millet Meclisi (TBMM) Genel Kurulu'na taşınacak 2027 Bütçesi'nin yanı sıra asgari ücret görüşmelerine ve emeklilere ilişkin iyileştirme çalışmalarına odaklanacak.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/ekonomide-yilin-son-ayi-yogun-gececek/4141840",
+      "source": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-11-29T11:01:12+03:00",
+      "fingerprint": "5d85f383fecf7bce265c5f35b7d13e376ae2e08c",
+      "viral_score": 57.28,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-11-30T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/4dt2ON8jaP0",
+      "video_id": "4dt2ON8jaP0",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-11-30T05:43:55.651817+03:00",
+      "publish_at_utc": "2026-11-30T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Ekonomide yılın son ayı yoğun geçecek",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/ekonomide-yilin-son-ayi-yogun-gececek/4141840",
+      "source_modified_at": "2026-11-29T11:04:41.557",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }

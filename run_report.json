@@ -1,11 +1,39 @@
 {
-  "run_id": "46319062411",
-  "generated_at": "2026-11-30T01:41:23.271107+03:00",
+  "run_id": "46341652106",
+  "generated_at": "2026-11-30T05:34:41.238077+03:00",
   "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
-  "videos": [],
+  "videos": [
+    {
+      "video_id": "4dt2ON8jaP0",
+      "youtube_url": "https://youtu.be/4dt2ON8jaP0",
+      "publish_at_local": "2026-11-30T19:00:00+03:00",
+      "publish_at_utc": "2026-11-30T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 4,
+      "title": "Türkiye ekonomisi ikinci çeyrekte %2,3 büyüdü",
+      "narration": "İkinci çeyrek büyümesi yüzde 2 virgül 3 olan ekonomi ne anlama geliyor Türkiye ekonomisi yılın ikinci çeyreğinde geçen yılın aynı dönemine kıyasla yüzde 2 virgül 3 büyümüştü Bu büyüme ekonomi üst üste 24 çeyrek büyüme başarısı göstermesini sağladı TÜİK yılın üçüncü çeyreğine ilişkin büyüme verilerini 1 Aralıkta kamuoyuyla paylaşacak Türkiyeden Haber kanalına abone ol",
+      "description": "Ekonomimiz ikinci çeyrekte %2,3 büyüme kaydetti. Bu büyüme sizce sürdürülebilir mi?",
+      "visual_query": "chart showing growth",
+      "tags": [
+        "ekonomi",
+        "büyüme",
+        "TÜİK",
+        "enflasyon",
+        "döviz"
+      ],
+      "video_path": "output/short_4.mp4",
+      "source_headline": "Ekonomide yılın son ayı yoğun geçecek",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-11-30T02:35:55.245202+00:00",
+      "source_modified_at": "2026-11-29T11:04:41.557",
+      "run_id": "46341652106"
+    }
+  ],
   "errors": [
     {
       "index": 1,
