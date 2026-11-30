@@ -6272,7 +6272,30 @@
       "resolved_url": "https://www.aa.com.tr/tr/ekonomi/ekonomide-yilin-son-ayi-yogun-gececek/4141840",
       "source_modified_at": "2026-11-29T11:04:41.557",
       "audience_bucket": "economy_life",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "TSB'den Sigorta Veri Paylaşımı Açıklaması",
+      "summary": "Türkiye Sigorta Birliği (TSB), sigortacılık veri paylaşım sisteminin, somut ve hukuken ortaya konulmuş bir tespit olmaksızın \"yasa dışı bilgi ağı\" olarak nitelendirilmesini kabul etmediklerini bildirdi.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/tsbden-sigorta-sektorunde-veri-paylasimi-iddialarina-iliskin-aciklama/4141892",
+      "source": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-11-29T11:49:16+03:00",
+      "fingerprint": "6ae318ec3a3aa1618b42c10f7c51383efeeecd61",
+      "viral_score": 56.56,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-11-30T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/PwewD-POAsM",
+      "video_id": "PwewD-POAsM",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-11-30T05:51:38.086454+03:00",
+      "publish_at_utc": "2026-11-30T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "TSB'den \"sigorta sektöründe veri paylaşımı\" iddialarına ilişkin açıklama",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/tsbden-sigorta-sektorunde-veri-paylasimi-iddialarina-iliskin-aciklama/4141892",
+      "source_modified_at": "2026-11-29T11:58:24.24",
+      "audience_bucket": "other",
+      "hook_style": "concrete_question"
     }
   ]
 }

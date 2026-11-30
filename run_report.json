@@ -31,6 +31,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-11-30T02:35:55.245202+00:00",
       "source_modified_at": "2026-11-29T11:04:41.557",
+      "run_id": "46341652106",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "PwewD-POAsM",
+      "youtube_url": "https://youtu.be/PwewD-POAsM",
+      "publish_at_local": "2026-11-30T21:00:00+03:00",
+      "publish_at_utc": "2026-11-30T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 5,
+      "title": "TSB'den Sigorta Veri Paylaşımı Açıklaması",
+      "narration": "TSB sigorta veri paylaşımını yasal açıkladı TSB sigorta sektöründe veri paylaşımının kanuni bir çerçeveye dayandığını ve SBM aracılığıyla gerçekleştiğini açıkladı Açıklamada veri paylaşımının yasa dışı bir bilgi ağı olarak nitelendirilmesinin hukuki temeli olmadığını vurgulandı TSB hukuki sürecin devam edeceğini söz verdi Türkiyeden Haber kanalına abone ol",
+      "description": "TSB, sigorta veri paylaşımının kanuni bir sistem olduğunu ve yasa dışı bir ağ olmadığını belirtti. Sizce bu açıklama sektöre güveni artırır mı?",
+      "visual_query": "insurance data sharing",
+      "tags": [
+        "sigorta",
+        "veri_paylasimi",
+        "TSB",
+        "kisisel_veri",
+        "sigortacilik"
+      ],
+      "video_path": "output/short_5.mp4",
+      "source_headline": "TSB'den \"sigorta sektöründe veri paylaşımı\" iddialarına ilişkin açıklama",
+      "audience_bucket": "other",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-11-30T02:43:59.512896+00:00",
+      "source_modified_at": "2026-11-29T11:58:24.24",
       "run_id": "46341652106"
     }
   ],
