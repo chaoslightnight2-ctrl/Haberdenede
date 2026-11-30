@@ -59,6 +59,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-11-30T02:43:59.512896+00:00",
       "source_modified_at": "2026-11-29T11:58:24.24",
+      "run_id": "46341652106",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "OKl_KEppakQ",
+      "youtube_url": "https://youtu.be/OKl_KEppakQ",
+      "publish_at_local": "2026-11-30T23:00:00+03:00",
+      "publish_at_utc": "2026-11-30T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 6,
+      "title": "Yumurta ihracatı 469 milyon dolara çıktı, genişledi",
+      "narration": "Türkiyenin yumurta ihracatı 469 milyon dolara ulaştı Ticaret Bakan Yardımcısı Mahmut Gürcan 1 Ocak 14 Kasım döneminde Türkiyenin yumurta ihracatının 469 milyon dolar olduğunu açıkladı İhracat Kuzey Afrika Orta Doğu ABD ve Avrupa Birliği ülkelerine yöneliyor ve geçen yıla göre ciddi bir artış gösterdi Gürcan önceki yıl kuş gribi nedeniyle getirilen sınırlamaların kaldırılmasıyla ihracatta sıkıntı kalmadığını belirtti Türkiyeden Haber kanalına abone ol",
+      "description": "Türkiye, 1 Ocak‑14 Kasım döneminde yumurta ihracatını 469 milyon dolara yükseltti. Sizce bu artış yerli üreticileri nasıl etkiler?",
+      "visual_query": "eggs cargo ship",
+      "tags": [
+        "yumurta ihracatı",
+        "Türkiye ekonomisi",
+        "tarım sektörü",
+        "uluslararası ticaret",
+        "gıda ihracatı"
+      ],
+      "video_path": "output/short_6.mp4",
+      "source_headline": "Türkiye'nin yumurta ihracatı 10,5 ayda 469 milyon dolara ulaştı",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-11-30T02:51:42.126047+00:00",
+      "source_modified_at": "2026-11-29T10:00:09.49",
       "run_id": "46341652106"
     }
   ],
