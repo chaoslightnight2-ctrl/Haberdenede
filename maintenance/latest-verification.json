@@ -1,10 +1,95 @@
 {
-  "source_run": "46319062411",
-  "verified_at": "2026-11-29T22:43:01.782680+00:00",
-  "videos": [],
+  "source_run": "46341652106",
+  "verified_at": "2026-11-30T03:01:32.572604+00:00",
+  "videos": [
+    {
+      "index": 4,
+      "video_id": "4dt2ON8jaP0",
+      "youtube_url": "https://youtu.be/4dt2ON8jaP0",
+      "title": "Türkiye ekonomisi ikinci çeyrekte %2,3 büyüdü",
+      "narration": "İkinci çeyrek büyümesi yüzde 2 virgül 3 olan ekonomi ne anlama geliyor Türkiye ekonomisi yılın ikinci çeyreğinde geçen yılın aynı dönemine kıyasla yüzde 2 virgül 3 büyümüştü Bu büyüme ekonomi üst üste 24 çeyrek büyüme başarısı göstermesini sağladı TÜİK yılın üçüncü çeyreğine ilişkin büyüme verilerini 1 Aralıkta kamuoyuyla paylaşacak Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-11-30T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-11-30T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 28.266667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/4dt2ON8jaP0.jpg"
+    },
+    {
+      "index": 5,
+      "video_id": "PwewD-POAsM",
+      "youtube_url": "https://youtu.be/PwewD-POAsM",
+      "title": "TSB'den Sigorta Veri Paylaşımı Açıklaması",
+      "narration": "TSB sigorta veri paylaşımını yasal açıkladı TSB sigorta sektöründe veri paylaşımının kanuni bir çerçeveye dayandığını ve SBM aracılığıyla gerçekleştiğini açıkladı Açıklamada veri paylaşımının yasa dışı bir bilgi ağı olarak nitelendirilmesinin hukuki temeli olmadığını vurgulandı TSB hukuki sürecin devam edeceğini söz verdi Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-11-30T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-11-30T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 27.9,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/PwewD-POAsM.jpg"
+    },
+    {
+      "index": 6,
+      "video_id": "OKl_KEppakQ",
+      "youtube_url": "https://youtu.be/OKl_KEppakQ",
+      "title": "Yumurta ihracatı 469 milyon dolara çıktı, genişledi",
+      "narration": "Türkiyenin yumurta ihracatı 469 milyon dolara ulaştı Ticaret Bakan Yardımcısı Mahmut Gürcan 1 Ocak 14 Kasım döneminde Türkiyenin yumurta ihracatının 469 milyon dolar olduğunu açıkladı İhracat Kuzey Afrika Orta Doğu ABD ve Avrupa Birliği ülkelerine yöneliyor ve geçen yıla göre ciddi bir artış gösterdi Gürcan önceki yıl kuş gribi nedeniyle getirilen sınırlamaların kaldırılmasıyla ihracatta sıkıntı kalmadığını belirtti Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-11-30T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-11-30T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 36.0,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/OKl_KEppakQ.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 3,
+  "processed_count": 3,
   "complete": false,
   "generation_errors": [
     {
@@ -25,5 +110,5 @@
   ],
   "target_count": 3,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
