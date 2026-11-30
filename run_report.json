@@ -1,112 +1,12 @@
 {
-  "run_id": "46341652106",
-  "generated_at": "2026-11-30T05:34:41.238077+03:00",
-  "target_count": 3,
+  "run_id": "46503643306",
+  "generated_at": "2026-11-30T23:13:42.432557+03:00",
+  "target_count": 0,
   "dry_run": false,
   "private_recovery": false,
   "complete": true,
-  "videos": [
-    {
-      "video_id": "4dt2ON8jaP0",
-      "youtube_url": "https://youtu.be/4dt2ON8jaP0",
-      "publish_at_local": "2026-11-30T19:00:00+03:00",
-      "publish_at_utc": "2026-11-30T16:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "private_recovery": false,
-      "index": 4,
-      "title": "Türkiye ekonomisi ikinci çeyrekte %2,3 büyüdü",
-      "narration": "İkinci çeyrek büyümesi yüzde 2 virgül 3 olan ekonomi ne anlama geliyor Türkiye ekonomisi yılın ikinci çeyreğinde geçen yılın aynı dönemine kıyasla yüzde 2 virgül 3 büyümüştü Bu büyüme ekonomi üst üste 24 çeyrek büyüme başarısı göstermesini sağladı TÜİK yılın üçüncü çeyreğine ilişkin büyüme verilerini 1 Aralıkta kamuoyuyla paylaşacak Türkiyeden Haber kanalına abone ol",
-      "description": "Ekonomimiz ikinci çeyrekte %2,3 büyüme kaydetti. Bu büyüme sizce sürdürülebilir mi?",
-      "visual_query": "chart showing growth",
-      "tags": [
-        "ekonomi",
-        "büyüme",
-        "TÜİK",
-        "enflasyon",
-        "döviz"
-      ],
-      "video_path": "output/short_4.mp4",
-      "source_headline": "Ekonomide yılın son ayı yoğun geçecek",
-      "audience_bucket": "economy_life",
-      "hook_style": "direct_change",
-      "source_checked_at": "2026-11-30T02:35:55.245202+00:00",
-      "source_modified_at": "2026-11-29T11:04:41.557",
-      "run_id": "46341652106",
-      "processing_status": "readback_scope_unavailable"
-    },
-    {
-      "video_id": "PwewD-POAsM",
-      "youtube_url": "https://youtu.be/PwewD-POAsM",
-      "publish_at_local": "2026-11-30T21:00:00+03:00",
-      "publish_at_utc": "2026-11-30T18:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "private_recovery": false,
-      "index": 5,
-      "title": "TSB'den Sigorta Veri Paylaşımı Açıklaması",
-      "narration": "TSB sigorta veri paylaşımını yasal açıkladı TSB sigorta sektöründe veri paylaşımının kanuni bir çerçeveye dayandığını ve SBM aracılığıyla gerçekleştiğini açıkladı Açıklamada veri paylaşımının yasa dışı bir bilgi ağı olarak nitelendirilmesinin hukuki temeli olmadığını vurgulandı TSB hukuki sürecin devam edeceğini söz verdi Türkiyeden Haber kanalına abone ol",
-      "description": "TSB, sigorta veri paylaşımının kanuni bir sistem olduğunu ve yasa dışı bir ağ olmadığını belirtti. Sizce bu açıklama sektöre güveni artırır mı?",
-      "visual_query": "insurance data sharing",
-      "tags": [
-        "sigorta",
-        "veri_paylasimi",
-        "TSB",
-        "kisisel_veri",
-        "sigortacilik"
-      ],
-      "video_path": "output/short_5.mp4",
-      "source_headline": "TSB'den \"sigorta sektöründe veri paylaşımı\" iddialarına ilişkin açıklama",
-      "audience_bucket": "other",
-      "hook_style": "concrete_question",
-      "source_checked_at": "2026-11-30T02:43:59.512896+00:00",
-      "source_modified_at": "2026-11-29T11:58:24.24",
-      "run_id": "46341652106",
-      "processing_status": "readback_scope_unavailable"
-    },
-    {
-      "video_id": "OKl_KEppakQ",
-      "youtube_url": "https://youtu.be/OKl_KEppakQ",
-      "publish_at_local": "2026-11-30T23:00:00+03:00",
-      "publish_at_utc": "2026-11-30T20:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "private_recovery": false,
-      "index": 6,
-      "title": "Yumurta ihracatı 469 milyon dolara çıktı, genişledi",
-      "narration": "Türkiyenin yumurta ihracatı 469 milyon dolara ulaştı Ticaret Bakan Yardımcısı Mahmut Gürcan 1 Ocak 14 Kasım döneminde Türkiyenin yumurta ihracatının 469 milyon dolar olduğunu açıkladı İhracat Kuzey Afrika Orta Doğu ABD ve Avrupa Birliği ülkelerine yöneliyor ve geçen yıla göre ciddi bir artış gösterdi Gürcan önceki yıl kuş gribi nedeniyle getirilen sınırlamaların kaldırılmasıyla ihracatta sıkıntı kalmadığını belirtti Türkiyeden Haber kanalına abone ol",
-      "description": "Türkiye, 1 Ocak‑14 Kasım döneminde yumurta ihracatını 469 milyon dolara yükseltti. Sizce bu artış yerli üreticileri nasıl etkiler?",
-      "visual_query": "eggs cargo ship",
-      "tags": [
-        "yumurta ihracatı",
-        "Türkiye ekonomisi",
-        "tarım sektörü",
-        "uluslararası ticaret",
-        "gıda ihracatı"
-      ],
-      "video_path": "output/short_6.mp4",
-      "source_headline": "Türkiye'nin yumurta ihracatı 10,5 ayda 469 milyon dolara ulaştı",
-      "audience_bucket": "economy_life",
-      "hook_style": "direct_change",
-      "source_checked_at": "2026-11-30T02:51:42.126047+00:00",
-      "source_modified_at": "2026-11-29T10:00:09.49",
-      "run_id": "46341652106",
-      "processing_status": "readback_scope_unavailable"
-    }
-  ],
-  "errors": [
-    {
-      "index": 1,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: minibus crash tem"
-    },
-    {
-      "index": 2,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: court decision review"
-    },
-    {
-      "index": 3,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: minister denying allegations"
-    }
-  ],
-  "daily_existing_count": 0
+  "videos": [],
+  "errors": [],
+  "daily_existing_count": 3,
+  "daily_target_satisfied": true
 }
