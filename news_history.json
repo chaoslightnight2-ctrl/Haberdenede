@@ -6320,6 +6320,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "direct_change",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Türkiye, Göz Hastalıklarında Tedavi ve Eğitim Merkezi",
+      "summary": "Türk Oftalmoloji Derneği Genel Başkanı Prof. Dr. Kıvanç Güngör, Türkiye'nin göz hastalıklarının tedavisi ve oftalmoloji eğitiminde uluslararası alanda önemli bir merkez haline geldiğini belirterek, dünyanın farklı bölgelerinden hem hastaların hem de hekimlerin ülkeyi tercih ettiğini söyledi.",
+      "url": "https://www.trthaber.com/haber/saglik/turkiye-goz-hastaliklarinda-hem-tedavi-hem-egitim-merkezi-oldu-965003.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-01T11:18:00+03:00",
+      "fingerprint": "3f0d9f04a2ee98c0c1dd9757464ccbbb28784cfd",
+      "viral_score": 70.58,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-01T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/ie_3AmVVo9g",
+      "video_id": "ie_3AmVVo9g",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-01T12:58:14.427328+03:00",
+      "publish_at_utc": "2026-12-01T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Türkiye, göz hastalıklarında hem tedavi hem eğitim merkezi oldu",
+      "resolved_url": "https://www.trthaber.com/haber/saglik/turkiye-goz-hastaliklarinda-hem-tedavi-hem-egitim-merkezi-oldu-965003.html",
+      "source_modified_at": "",
+      "audience_bucket": "health_education",
+      "hook_style": "concrete_question"
     }
   ]
 }

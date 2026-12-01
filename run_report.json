@@ -1,12 +1,39 @@
 {
-  "run_id": "46503643306",
-  "generated_at": "2026-11-30T23:13:42.432557+03:00",
-  "target_count": 0,
+  "run_id": "46620035930",
+  "generated_at": "2026-12-01T12:48:18.704550+03:00",
+  "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
-  "complete": true,
-  "videos": [],
+  "complete": false,
+  "videos": [
+    {
+      "video_id": "ie_3AmVVo9g",
+      "youtube_url": "https://youtu.be/ie_3AmVVo9g",
+      "publish_at_local": "2026-12-01T19:00:00+03:00",
+      "publish_at_utc": "2026-12-01T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 1,
+      "title": "Türkiye, Göz Hastalıklarında Tedavi ve Eğitim Merkezi",
+      "narration": "Türkiye göz tedavisinde ve eğitiminde dünya çapında tercih ediliyor Güngör Antalyada düzenlenen sağlık kongresinde Türk oftalmolojisinin uluslararası hastalar ve hekimler için tedavi ve eğitim merkezi olduğunu vurguladı Türk Oftalmoloji Derneğinin 8 bin üyeliği ve İstanbul Ankara İzmir Bursa Adanada bulunan beş eğitim merkezinin yabancı doktorlar tarafından yoğun şekilde tercih edildiği bildirildi Sağlık turizmi kapsamında gelen hastalar bu merkezlerdeki kapsamlı cerrahi ve seminer programları sayesinde Türkiyeye elçi olarak dönüş yapıyor Türkiyeden Haber kanalına abone ol",
+      "description": "Türk oftalmolojisi, hem tedavi hem de eğitimde uluslararası bir çekim merkezi haline geldi. Siz de göz sağlığı için Türkiye'yi tercih eder miydiniz?",
+      "visual_query": "doctor performing surgery",
+      "tags": [
+        "göz hastalıkları",
+        "tıp turizmi",
+        "oftalmoloji",
+        "sağlık eğitimi",
+        "Türk Oftalmoloji Derneği"
+      ],
+      "video_path": "output/short_1.mp4",
+      "source_headline": "Türkiye, göz hastalıklarında hem tedavi hem eğitim merkezi oldu",
+      "audience_bucket": "health_education",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-01T09:48:46.136131+00:00",
+      "source_modified_at": "",
+      "run_id": "46620035930"
+    }
+  ],
   "errors": [],
-  "daily_existing_count": 3,
-  "daily_target_satisfied": true
+  "daily_existing_count": 0
 }
