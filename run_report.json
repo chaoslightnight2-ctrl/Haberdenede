@@ -31,6 +31,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-01T09:48:46.136131+00:00",
       "source_modified_at": "",
+      "run_id": "46620035930",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "Jb5Bc1nG-3s",
+      "youtube_url": "https://youtu.be/Jb5Bc1nG-3s",
+      "publish_at_local": "2026-12-01T21:00:00+03:00",
+      "publish_at_utc": "2026-12-01T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 2,
+      "title": "Türkiye ekonomisi 25 çeyrek artışla %3 büyüdü",
+      "narration": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü Ticaret Bakanı Ömer Bolat 2026 yılının üçüncü çeyreğinde Türkiye ekonomisinin yüzde 3 büyüdüğünü duyurdu Bu çeyrek Türkiyenin 25 çeyrek boyunca kesintisiz büyüme serisini sürdürdüğünü gösterdi İşsizlik oranı yüzde 8 virgül 1e yükseldi ve cari işlemler açığı yüzde 2 virgül 2 seviyesinde seyretti Türkiyeden Haber kanalına abone ol",
+      "description": "Bakan Bolat, üçüncü çeyrekte %3 büyüme ve %8,1 işsizlik oranını açıkladı. Sizce bu büyüme sürdürülebilir mi?",
+      "visual_query": "chart showing gdp growth",
+      "tags": [
+        "ekonomi",
+        "GSYH",
+        "işsizlik",
+        "büyüme",
+        "cari işlemler"
+      ],
+      "video_path": "output/short_2.mp4",
+      "source_headline": "Bakan Bolat: Türkiye ekonomisi 25 çeyrektir büyüyor",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-01T09:58:17.324678+00:00",
+      "source_modified_at": "",
       "run_id": "46620035930"
     }
   ],
