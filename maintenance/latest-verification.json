@@ -1,13 +1,104 @@
 {
-  "source_run": "46503643306",
-  "verified_at": "2026-11-30T20:15:10.356796+00:00",
-  "videos": [],
+  "source_run": "46620035930",
+  "verified_at": "2026-12-01T10:26:45.280689+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "ie_3AmVVo9g",
+      "youtube_url": "https://youtu.be/ie_3AmVVo9g",
+      "title": "Türkiye, Göz Hastalıklarında Tedavi ve Eğitim Merkezi",
+      "narration": "Türkiye göz tedavisinde ve eğitiminde dünya çapında tercih ediliyor Güngör Antalyada düzenlenen sağlık kongresinde Türk oftalmolojisinin uluslararası hastalar ve hekimler için tedavi ve eğitim merkezi olduğunu vurguladı Türk Oftalmoloji Derneğinin 8 bin üyeliği ve İstanbul Ankara İzmir Bursa Adanada bulunan beş eğitim merkezinin yabancı doktorlar tarafından yoğun şekilde tercih edildiği bildirildi Sağlık turizmi kapsamında gelen hastalar bu merkezlerdeki kapsamlı cerrahi ve seminer programları sayesinde Türkiyeye elçi olarak dönüş yapıyor Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-01T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-01T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 39.966667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/ie_3AmVVo9g.jpg"
+    },
+    {
+      "index": 2,
+      "video_id": "Jb5Bc1nG-3s",
+      "youtube_url": "https://youtu.be/Jb5Bc1nG-3s",
+      "title": "Türkiye ekonomisi 25 çeyrek artışla %3 büyüdü",
+      "narration": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü Ticaret Bakanı Ömer Bolat 2026 yılının üçüncü çeyreğinde Türkiye ekonomisinin yüzde 3 büyüdüğünü duyurdu Bu çeyrek Türkiyenin 25 çeyrek boyunca kesintisiz büyüme serisini sürdürdüğünü gösterdi İşsizlik oranı yüzde 8 virgül 1e yükseldi ve cari işlemler açığı yüzde 2 virgül 2 seviyesinde seyretti Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-01T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-01T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 30.2,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/Jb5Bc1nG-3s.jpg"
+    },
+    {
+      "index": 4,
+      "video_id": "yl_CqjitGAA",
+      "youtube_url": "https://youtu.be/yl_CqjitGAA",
+      "title": "Türkiye ekonomisi Q3'te %3 büyüdü, 25 çeyrek artış",
+      "narration": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü Türkiye İstatistik Kurumu 2026 üçüncü çeyrekte GSYHnin bir önceki yıl aynı dönemine göre yüzde 3 arttığını açıkladı Bu dönemde GSYH cari fiyatlarla 23285985 trilyon TL ve 491803 milyar dolar seviyesine ulaştı Tarım ormancılık ve balıkçılık sektörü yüzde 19 bilgi ve iletişim yüzde 7 virgül 7 oranında büyürken sanayi sadece yüzde 1 virgül 8 artış gösterdi Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-01T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-01T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 37.533333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/yl_CqjitGAA.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
-  "complete": true,
-  "generation_errors": [],
-  "target_count": 0,
+  "accepted_count": 3,
+  "processed_count": 3,
+  "complete": false,
+  "generation_errors": [
+    {
+      "index": 3,
+      "stage": "render_or_upload",
+      "error": "No described asset matches scene 0: people arrest data"
+    }
+  ],
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": true
 }
