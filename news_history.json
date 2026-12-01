@@ -6364,7 +6364,30 @@
       "resolved_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZTZJNEZOV2J2aFJ5aEJ1M3NrX0pNRWF2R3BlWDZBV09QX2xnX3E1b3VlZmFKTmFrZVNoYTB2Z0hsVDBhN1dEUk5EVnFONU0wcVA2am1peFNxd3VlVGpKaG1FMmtXcEVoVzVCX3MyM3h3UXluSjZ3SG5vTzVZUlQ0djRNQkRxUkhaejhGcmlmYkpUTXBuVUHSAZgBQVVfeXFMTk9Fa2hNTElkYUh4LXVtYno0TkJCdXFaRG1FOU9VS3JqTW1OYnk3dnFZdjZudHE2T0JVYk8zZXpnTnpacDRqTWNXcTVrNVp4ZnJNeVdoMWhSdTNFN3lfenRoY1RQRGtiWC1CM1BMRU91S081TjRlNkJ5UTdpSDdDQklobFl6bF9hQ1NGTzFJMGJ4SmNYMWR0ZDk?oc=5&hl=tr&gl=TR&ceid=TR:tr",
       "source_modified_at": "",
       "audience_bucket": "economy_life",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Türkiye ekonomisi Q3'te %3 büyüdü, 25 çeyrek artış",
+      "summary": "Gayrisafi Yurt İçi Hasıla GSYH 2026 yılı üçüncü çeyreğinde yüzde 3 arttı. Böylece Türkiye ekonomisi art arda 25 çeyrektir büyümüş oldu.",
+      "url": "https://www.trthaber.com/haber/ekonomi/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu-964978.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-01T10:00:00+03:00",
+      "fingerprint": "8130952e21e3ead1798029e063138e29b30d6bf9",
+      "viral_score": 87.5,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-01T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/yl_CqjitGAA",
+      "video_id": "yl_CqjitGAA",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-01T13:25:42.875159+03:00",
+      "publish_at_utc": "2026-12-01T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu-964978.html",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question"
     }
   ]
 }

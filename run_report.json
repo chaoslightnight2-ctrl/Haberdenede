@@ -59,9 +59,43 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-01T09:58:17.324678+00:00",
       "source_modified_at": "",
+      "run_id": "46620035930",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "yl_CqjitGAA",
+      "youtube_url": "https://youtu.be/yl_CqjitGAA",
+      "publish_at_local": "2026-12-01T23:00:00+03:00",
+      "publish_at_utc": "2026-12-01T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 4,
+      "title": "Türkiye ekonomisi Q3'te %3 büyüdü, 25 çeyrek artış",
+      "narration": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü Türkiye İstatistik Kurumu 2026 üçüncü çeyrekte GSYHnin bir önceki yıl aynı dönemine göre yüzde 3 arttığını açıkladı Bu dönemde GSYH cari fiyatlarla 23285985 trilyon TL ve 491803 milyar dolar seviyesine ulaştı Tarım ormancılık ve balıkçılık sektörü yüzde 19 bilgi ve iletişim yüzde 7 virgül 7 oranında büyürken sanayi sadece yüzde 1 virgül 8 artış gösterdi Türkiyeden Haber kanalına abone ol",
+      "description": "Türkiye, temmuz‑eylül döneminde GSYH'sini %3 artırarak 25 çeyrek artış serisini sürdürdü. Sizce bu büyüme sürdürülebilir mi?",
+      "visual_query": "economy growth chart",
+      "tags": [
+        "Türkiye ekonomisi",
+        "GSYH 2026",
+        "çeyrek büyüme",
+        "tarım sektörü",
+        "iş gücü ödemeleri"
+      ],
+      "video_path": "output/short_4.mp4",
+      "source_headline": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-01T10:16:32.201049+00:00",
+      "source_modified_at": "",
       "run_id": "46620035930"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "index": 3,
+      "stage": "render_or_upload",
+      "error": "No described asset matches scene 0: people arrest data"
+    }
+  ],
   "daily_existing_count": 0
 }
