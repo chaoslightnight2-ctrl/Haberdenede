@@ -156,7 +156,53 @@
       "audience_bucket": "other",
       "hook_style": "concrete_question",
       "generation_mode": "prompt_first_v1",
-      "script": "12 kişi kişisel veri satışından gözaltına alındı İstanbul Anadolu Cumhuriyet Başsavcılığı yasa dışı sorgu sistemi üzerinden kişisel ve kurumsal verileri satan 12 şüpheli hakkında soruşturma başlattı Operasyon İstanbul Giresun Konya Sakarya ve Mardinde eş zamanlı olarak gerçekleştirildi ve 2si adli süreçteki çocuk olmak üzere tüm şüpheliler gözaltına alındı Sistemin Telegram ve internet üzerinden tanıtım satışının farklı kişiler ve hesaplar aracılığıyla yürütüldüğü tespit edildi Türkiyeden Haber kanalına abone ol"
+      "script": "12 kişi kişisel veri satışından gözaltına alındı İstanbul Anadolu Cumhuriyet Başsavcılığı yasa dışı sorgu sistemi üzerinden kişisel ve kurumsal verileri satan 12 şüpheli hakkında soruşturma başlattı Operasyon İstanbul Giresun Konya Sakarya ve Mardinde eş zamanlı olarak gerçekleştirildi ve 2si adli süreçteki çocuk olmak üzere tüm şüpheliler gözaltına alındı Sistemin Telegram ve internet üzerinden tanıtım satışının farklı kişiler ve hesaplar aracılığıyla yürütüldüğü tespit edildi Türkiyeden Haber kanalına abone ol",
+      "scheduled_slot": "23:00"
+    },
+    {
+      "title": "Türkiye ekonomisi Q3'te %3 büyüdü, 25 çeyrek artış",
+      "summary": "Gayrisafi Yurt İçi Hasıla GSYH 2026 yılı üçüncü çeyreğinde yüzde 3 arttı. Böylece Türkiye ekonomisi art arda 25 çeyrektir büyümüş oldu.",
+      "url": "https://www.trthaber.com/haber/ekonomi/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu-964978.html",
+      "source": "TRT Haber",
+      "source_name": "",
+      "query": "TRT Haber",
+      "published_at": "2026-12-01T10:00:00+03:00",
+      "fingerprint": "8130952e21e3ead1798029e063138e29b30d6bf9",
+      "direct_source": true,
+      "viral_score": 87.5,
+      "topic_bucket": "ekonomi_yasam",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu-964978.html",
+      "source_headline": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü",
+      "source_modified_at": "",
+      "source_checked_at": "2026-12-01T10:16:32.201049+00:00",
+      "article_score": 122,
+      "article_text": "Türkiye İstatistik Kurumu (TÜİK), bu yılın üçüncü çeyreğine (temmuz-eylül dönemi) ilişkin Gayri Safi Yurt İçi Hasıla (GSYH) sonuçlarını açıkladı Buna göre, GSYH 2026 yılı üçüncü çeyrek ilk tahmini, zincirlenmiş hacim endeksi olarak geçen yılın aynı çeyreğine kıyasla yüzde 3 arttı. Böylece, Türkiye ekonomisi art arda 25 çeyrektir büyüdü Üretim yöntemine göre cari fiyatlarla GSYH tahmini, yılın üçüncü çeyreğinde geçen yılın aynı çeyreğine göre yüzde 32,8 artarak, 23 trilyon 285 milyar 985 milyon lira oldu. GSYH'nin üçüncü çeyrek değeri cari fiyatlarla dolar bazında 491 milyar 803 milyon dolar olarak gerçekleşti GSYH'yi oluşturan faaliyetler incelendiğinde, yılın üçüncü çeyreğinde geçen yıla göre zincirlenmiş hacim endeksi olarak tarım, ormancılık ve balıkçılık sektörü yüzde 19, bilgi ve iletişim faaliyetleri yüzde 7,7, diğer hizmet faaliyetleri yüzde 4,4, gayrimenkul faaliyetleri yüzde 2,7, kamu yönetimi, eğitim, insan sağlığı ve sosyal hizmet faaliyetleri yüzde 2,3, sanayi sektörü yüzde 1,8, ticaret, ulaştırma, konaklama ve yiyecek hizmetleri yüzde 1,4, mesleki, idari ve destek hizmet faaliyetleri yüzde 1 arttı. Finans ve sigorta faaliyetleri yüzde 2,3, inşaat sektörü yüzde 2, ürün üzerindeki vergiler eksi sübvansiyonlar ise yüzde 0,7 azaldı AA Finans Büyüme Beklenti Anketi'ne katılan ekonomistler, yılın üçüncü çeyreğinde yıllık bazda Türkiye ekonomisinin yüzde 2,7 büyümesini öngörmüştü. Böylece, Türkiye ekonomisi yılın üçüncü çeyreğinde beklentilerin üzerinde büyüme gösterdi Öte yandan, TÜİK geçmiş çeyreklere ilişkin büyüme verilerinde revizyona gitti Türkiye ekonomisinin 2022'den bu yana büyüme hızı, yıllar ve çeyrekler itibarıyla şöyle Buna göre mevsim ve takvim etkilerinden arındırılmış GSYH zincirlenmiş hacim endeksi, yılın üçüncü çeyreğinde bir önceki çeyreğe kıyasla yüzde 0,6 yükseldi Takvim etkisinden arındırılmış GSYH zincirlenmiş hacim endeksi, üçüncü çeyrekte geçen yılın aynı çeyreğine göre ise yüzde 3 artış gösterdi Yerleşik hane halklarının tüketim harcamaları, aynı dönemde zincirlenmiş hacim endeksi olarak yüzde 2,9 yükseliş kaydetti. Devletin nihai tüketim harcamaları yüzde 0,2 artarken gayrisafi sabit sermaye oluşumu yüzde 1 azaldı Mal ve hizmet ihracatı, yılın üçüncü çeyreğinde geçen yılın aynı çeyreğine göre zincirlenmiş hacim endeksi olarak yüzde 0,6, ithalatı yüzde 4,9 geriledi İş gücü ödemeleri söz konusu dönemde yüzde 35,3, net işletme artığı/karma gelir yüzde 33,6 artış gösterdi İş gücü ödemelerinin cari fiyatlarla gayrisafi katma değer içindeki payı, geçen yılın üçüncü çeyreğinde yüzde 34,3 iken bu oran bu yılın aynı döneminde yüzde 34,5 oldu. Net işletme artığı/karma gelirin payı da yüzde 47,4 iken temmuz-eylül döneminde yüzde 47,1 olarak hesaplandı",
+      "model_source_context": "Türkiye İstatistik Kurumu (TÜİK), bu yılın üçüncü çeyreğine (temmuz-eylül dönemi) ilişkin Gayri Safi Yurt İçi Hasıla (GSYH) sonuçlarını açıkladı Buna göre, GSYH 2026 yılı üçüncü çeyrek ilk tahmini, zincirlenmiş hacim endeksi olarak geçen yılın aynı çeyreğine kıyasla yüzde 3 arttı. Böylece, Türkiye ekonomisi art arda 25 çeyrektir büyüdü Üretim yöntemine göre cari fiyatlarla GSYH tahmini, yılın üçüncü çeyreğinde geçen yılın aynı çeyreğine göre yüzde 32,8 artarak, 23 trilyon 285 milyar 985 milyon lira oldu. GSYH'nin üçüncü çeyrek değeri cari fiyatlarla dolar bazında 491 milyar 803 milyon dolar olarak gerçekleşti GSYH'yi oluşturan faaliyetler incelendiğinde, yılın üçüncü çeyreğinde geçen yıla göre zincirlenmiş hacim endeksi olarak tarım, ormancılık ve balıkçılık sektörü yüzde 19, bilgi ve iletişim faaliyetleri yüzde 7,7, diğer hizmet faaliyetleri yüzde 4,4, gayrimenkul faaliyetleri yüzde 2,7, kamu yönetimi, eğitim, insan sağlığı ve sosyal hizmet faaliyetleri yüzde 2,3, sanayi sektörü yüzde 1,8, ticaret, ulaştırma, konaklama ve yiyecek hizmetleri yüzde 1,4, mesleki, idari ve destek hizmet faaliyetleri yüzde 1 arttı. Finans ve sigorta faaliyetleri yüzde 2,3, inşaat sektörü yüzde 2, ürün üzerindeki vergiler eksi sübvansiyonlar ise yüzde 0,7 azaldı AA Finans Büyüme Beklenti Anketi'ne katılan ekonomistler, yılın üçüncü çeyreğinde yıllık bazda Türkiye ekonomisinin yüzde 2,7 büyümesini öngörmüştü. Böylece, Türkiye ekonomisi yılın üçüncü çeyreğinde beklentilerin üzerinde büyüme gösterdi Öte yandan, TÜİK geçmiş çeyreklere ilişkin büyüme verilerinde revizyona gitti Türkiye ekonomisinin 2022'den bu yana büyüme hızı, yıllar ve çeyrekler itibarıyla şöyle Buna göre mevsim ve takvim etkilerinden arındırılmış GSYH zincirlenmiş hacim endeksi, yılın üçüncü çeyreğinde bir önceki çeyreğe kıyasla yüzde 0,6 yükseldi Takvim etkisinden arındırılmış GSYH zincirlenmiş hacim endeksi, üçüncü çeyrekte geçen yılın aynı çeyreğine göre ise yüzde 3 artış gösterdi Yerleşik hane halklarının tüketim harcamaları, aynı dönemde zincirlenmiş hacim endeksi olarak yüzde 2,9 yükseliş kaydetti. Devletin nihai tüketim harcamaları yüzde 0,2 artarken gayrisafi sabit sermaye oluşumu yüzde 1 azaldı Mal ve hizmet ihracatı, yılın üçüncü çeyreğinde geçen yılın aynı çeyreğine göre zincirlenmiş hacim endeksi olarak yüzde 0,6, ithalatı yüzde 4,9 geriledi İş gücü ödemeleri söz konusu dönemde yüzde 35,3, net işletme artığı/karma gelir yüzde 33,6 artış gösterdi İş gücü ödemelerinin cari fiyatlarla gayrisafi katma değer içindeki payı, geçen yılın üçüncü çeyreğinde yüzde 34,3 iken bu oran bu yılın aynı döneminde yüzde 34,5 oldu. Net işletme artığı/karma gelirin payı da yüzde 47,4 iken temmuz-eylül döneminde yüzde 47,1 olarak hesaplandı",
+      "shorts_hook": "Türkiye ekonomisi üçüncü çeyrekte %3 büyüdü",
+      "quality_hook": "Türkiye ekonomisi üçüncü çeyrekte %3 büyüdü",
+      "quality_narration": "Türkiye İstatistik Kurumu, 2026 üçüncü çeyrekte GSYH'nin bir önceki yıl aynı dönemine göre %3 arttığını açıkladı. Bu dönemde GSYH, cari fiyatlarla 23,285,985 trilyon TL ve 491,803 milyar dolar seviyesine ulaştı. Tarım, ormancılık ve balıkçılık sektörü %19, bilgi ve iletişim %7,7 oranında büyürken sanayi sadece %1,8 artış gösterdi.",
+      "quality_cta": "Türkiyeden Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "Türkiye İstatistik Kurumu, 2026 üçüncü çeyrekte GSYH'nin bir önceki yıl aynı dönemine göre %3 arttığını açıkladı.",
+        "Bu dönemde GSYH, cari fiyatlarla 23,285,985 trilyon TL ve 491,803 milyar dolar seviyesine ulaştı.",
+        "Tarım, ormancılık ve balıkçılık sektörü %19, bilgi ve iletişim %7,7 oranında büyürken sanayi sadece %1,8 artış gösterdi."
+      ],
+      "youtube_description": "Türkiye, temmuz‑eylül döneminde GSYH'sini %3 artırarak 25 çeyrek artış serisini sürdürdü. Sizce bu büyüme sürdürülebilir mi?",
+      "visual_query": "economy growth chart",
+      "spoken_text": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü Türkiye İstatistik Kurumu 2026 üçüncü çeyrekte GSYHnin bir önceki yıl aynı dönemine göre yüzde 3 arttığını açıkladı Bu dönemde GSYH cari fiyatlarla 23285985 trilyon TL ve 491803 milyar dolar seviyesine ulaştı Tarım ormancılık ve balıkçılık sektörü yüzde 19 bilgi ve iletişim yüzde 7 virgül 7 oranında büyürken sanayi sadece yüzde 1 virgül 8 artış gösterdi Türkiyeden Haber kanalına abone ol",
+      "tts_text": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü. Türkiye İstatistik Kurumu 2026 üçüncü çeyrekte GSYHnin bir önceki yıl aynı dönemine göre yüzde 3 arttığını açıkladı. Bu dönemde GSYH cari fiyatlarla 23285985 trilyon TL ve 491803 milyar dolar seviyesine ulaştı. Tarım ormancılık ve balıkçılık sektörü yüzde 19 bilgi ve iletişim yüzde 7 virgül 7 oranında büyürken sanayi sadece yüzde 1 virgül 8 artış gösterdi. Türkiyeden Haber kanalına abone ol.",
+      "youtube_tags": [
+        "Türkiye ekonomisi",
+        "GSYH 2026",
+        "çeyrek büyüme",
+        "tarım sektörü",
+        "iş gücü ödemeleri"
+      ],
+      "youtube_hashtags": "#shorts #ekonomi #büyüme",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "generation_mode": "prompt_first_v1",
+      "script": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü Türkiye İstatistik Kurumu 2026 üçüncü çeyrekte GSYHnin bir önceki yıl aynı dönemine göre yüzde 3 arttığını açıkladı Bu dönemde GSYH cari fiyatlarla 23285985 trilyon TL ve 491803 milyar dolar seviyesine ulaştı Tarım ormancılık ve balıkçılık sektörü yüzde 19 bilgi ve iletişim yüzde 7 virgül 7 oranında büyürken sanayi sadece yüzde 1 virgül 8 artış gösterdi Türkiyeden Haber kanalına abone ol"
     }
   ]
 }
