@@ -6456,7 +6456,8 @@
       "resolved_url": "https://www.trthaber.com/haber/egitim/turkiyenin-ilk-engelli-okulunda-ogrenciler-gelecege-hazirlaniyor-965213.html",
       "source_modified_at": "",
       "audience_bucket": "health_education",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
