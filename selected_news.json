@@ -46,7 +46,53 @@
       "hook_style": "concrete_question",
       "generation_mode": "prompt_first_v1",
       "script": "12 kişi kişisel veri satışından gözaltına alındı İstanbul Anadolu Cumhuriyet Başsavcılığı yasa dışı sorgu sistemi üzerinden kişisel ve kurumsal verileri satan 12 şüpheli hakkında soruşturma başlattı Operasyon İstanbul Giresun Konya Sakarya ve Mardinde eş zamanlı olarak gerçekleştirildi ve 2si adli süreçteki çocuk olmak üzere tüm şüpheliler gözaltına alındı Sistemin Telegram ve internet üzerinden tanıtım satışının farklı kişiler ve hesaplar aracılığıyla yürütüldüğü tespit edildi Türkiyeden Haber kanalına abone ol",
-      "scheduled_slot": "23:00"
+      "scheduled_slot": "19:00"
+    },
+    {
+      "title": "Marmara’da Şiddetli Yağış BUDO’nun 36 Seferini İptal Etti",
+      "summary": "Hava koşulları nedeniyle, Bursa Deniz Otobüsleri BUDO ile Gökçeada ve Bozcaada hatlarında bazı seferler iptal edildi.",
+      "url": "https://www.trthaber.com/haber/turkiye/deniz-ulasiminda-hava-engeli-cok-sayida-sefer-yapilamayacak-965109.html",
+      "source": "TRT Haber",
+      "source_name": "",
+      "query": "TRT Haber",
+      "published_at": "2026-12-02T06:25:00+03:00",
+      "fingerprint": "58a4c5ca0ebafc9b6d10c030ba196f1244b98eae",
+      "direct_source": true,
+      "viral_score": 71.33,
+      "topic_bucket": "ulaşım_şehir",
+      "resolved_url": "https://www.trthaber.com/haber/turkiye/deniz-ulasiminda-hava-engeli-cok-sayida-sefer-yapilamayacak-965109.html",
+      "source_headline": "Deniz ulaşımında hava engeli: Çok sayıda sefer yapılamayacak",
+      "source_modified_at": "",
+      "source_checked_at": "2026-12-02T04:27:40.961989+00:00",
+      "article_score": 28,
+      "article_text": "Kuvvetli yağış ve rüzgar, deniz ulaşımını aksatıyor BUDO'nun iptal seferleri şunlar 07.00 Bursa (Mudanya) - İstanbul (Kabataş) 08.00 İstanbul (Kabataş) - Bursa (Mudanya) 09.30 Bursa (Mudanya) - İstanbul (Kabataş) 09.30 Bursa (Mudanya) - Armutlu (İhlas) 10.00 Armutlu (İhlas) - İstanbul (Kabataş) 11.30 İstanbul (Kabataş) - Armutlu (İhlas) 11.30 İstanbul (Kabataş) - Bursa (Mudanya) 13.00 Armutlu (İhlas) - Bursa (Mudanya) 16.00 Bursa (Mudanya) - İstanbul (Kabataş) 16.30 İstanbul (Kabataş) - Bursa (Mudanya) 19.00 Bursa (Mudanya) - İstanbul (Kabataş) 19.30 İstanbul (Kabataş) - Bursa (Mudanya) Adalar hattında iptal olan seferler de şu şekilde Kabatepe'den saat 09.00 / 17.00 / 21.00, Gökçeada'dan saat 07.00 / 11.00 / 19.00 seferleri olumsuz hava şartlarından dolayı iptal edildi Geyikli'den saat 08.00 / 11.00 / 19.00, Bozcaada'dan saat 07.00 / 10.00 / 18.00 seferleri yapılamayacak Avşa'dan saat 06.00 / 13.00 / 16.45, Marmara'dan saat 06.45 / 16.00 / 21.15, Balıklı'dan saat 07.45 / 12.00 / 17.45, Erdek'ten saat 11.00 / 19.15 seferleri (tüm seferler) de iptal edildi",
+      "content_quality": "article_text",
+      "model_source_context": "Kuvvetli yağış ve rüzgar, deniz ulaşımını aksatıyor BUDO'nun iptal seferleri şunlar 07.00 Bursa (Mudanya) - İstanbul (Kabataş) 08.00 İstanbul (Kabataş) - Bursa (Mudanya) 09.30 Bursa (Mudanya) - İstanbul (Kabataş) 09.30 Bursa (Mudanya) - Armutlu (İhlas) 10.00 Armutlu (İhlas) - İstanbul (Kabataş) 11.30 İstanbul (Kabataş) - Armutlu (İhlas) 11.30 İstanbul (Kabataş) - Bursa (Mudanya) 13.00 Armutlu (İhlas) - Bursa (Mudanya) 16.00 Bursa (Mudanya) - İstanbul (Kabataş) 16.30 İstanbul (Kabataş) - Bursa (Mudanya) 19.00 Bursa (Mudanya) - İstanbul (Kabataş) 19.30 İstanbul (Kabataş) - Bursa (Mudanya) Adalar hattında iptal olan seferler de şu şekilde Kabatepe'den saat 09.00 / 17.00 / 21.00, Gökçeada'dan saat 07.00 / 11.00 / 19.00 seferleri olumsuz hava şartlarından dolayı iptal edildi Geyikli'den saat 08.00 / 11.00 / 19.00, Bozcaada'dan saat 07.00 / 10.00 / 18.00 seferleri yapılamayacak Avşa'dan saat 06.00 / 13.00 / 16.45, Marmara'dan saat 06.45 / 16.00 / 21.15, Balıklı'dan saat 07.45 / 12.00 / 17.45, Erdek'ten saat 11.00 / 19.15 seferleri (tüm seferler) de iptal edildi",
+      "shorts_hook": "Marmara’da yoğun yağış deniz seferlerini felç etti",
+      "quality_hook": "Marmara’da yoğun yağış deniz seferlerini felç etti",
+      "quality_narration": "Kuvvetli yağış ve rüzgar, Marmara bölgesinde deniz ulaşımını aksatıyor. BUDO, 07.00'da başlayan ve 19.30'a kadar süren 13 ana seferi ile adalar hattında 23 seferi iptal ederek toplam 36 seferi durdurdu. Bu iptaller, yolcuların planlarını olumsuz etkiledi.",
+      "quality_cta": "Türkiyeden Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "Kuvvetli yağış ve rüzgar, Marmara bölgesinde deniz ulaşımını aksatıyor.",
+        "BUDO, 07.00'da başlayan ve 19.30'a kadar süren 13 ana seferi ile adalar hattında 23 seferi iptal ederek toplam 36 seferi durdurdu.",
+        "Bu iptaller, yolcuların planlarını olumsuz etkiledi."
+      ],
+      "youtube_description": "Kuvvetli yağış ve rüzgar, BUDO'nun 07.00-19.30 saatleri arasında 13 ana ve 23 adalar seferini iptal ederek toplam 36 seferi durdurdu. Bu durum Marmara yolcularını nasıl etkiliyor? Siz de benzer bir sorunla karşılaştınız mı?",
+      "visual_query": "ferry cancellation storm",
+      "spoken_text": "Marmarada yoğun yağış deniz seferlerini felç etti Kuvvetli yağış ve rüzgar Marmara bölgesinde deniz ulaşımını aksatıyor BUDO 07 virgül 00da başlayan ve 19 virgül 30a kadar süren 13 ana seferi ile adalar hattında 23 seferi iptal ederek toplam 36 seferi durdurdu Bu iptaller yolcuların planlarını olumsuz etkiledi Türkiyeden Haber kanalına abone ol",
+      "tts_text": "Marmarada yoğun yağış deniz seferlerini felç etti. Kuvvetli yağış ve rüzgar Marmara bölgesinde deniz ulaşımını aksatıyor. BUDO 07 virgül 00da başlayan ve 19 virgül 30a kadar süren 13 ana seferi ile adalar hattında 23 seferi iptal ederek toplam 36 seferi durdurdu. Bu iptaller yolcuların planlarını olumsuz etkiledi. Türkiyeden Haber kanalına abone ol.",
+      "youtube_tags": [
+        "deniz ulaşımı",
+        "BUDO iptali",
+        "Marmara seferleri",
+        "yağışlı hava",
+        "seyahat aksaklığı"
+      ],
+      "youtube_hashtags": "#shorts #deniz #ulaşım",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change",
+      "generation_mode": "prompt_first_v1",
+      "script": "Marmarada yoğun yağış deniz seferlerini felç etti Kuvvetli yağış ve rüzgar Marmara bölgesinde deniz ulaşımını aksatıyor BUDO 07 virgül 00da başlayan ve 19 virgül 30a kadar süren 13 ana seferi ile adalar hattında 23 seferi iptal ederek toplam 36 seferi durdurdu Bu iptaller yolcuların planlarını olumsuz etkiledi Türkiyeden Haber kanalına abone ol"
     }
   ]
 }
