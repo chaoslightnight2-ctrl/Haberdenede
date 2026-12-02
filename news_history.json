@@ -6433,7 +6433,8 @@
       "resolved_url": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi/4144059",
       "source_modified_at": "2026-12-01T16:37:45.26",
       "audience_bucket": "economy_life",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
