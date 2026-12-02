@@ -6410,7 +6410,30 @@
       "resolved_url": "https://www.trthaber.com/haber/turkiye/deniz-ulasiminda-hava-engeli-cok-sayida-sefer-yapilamayacak-965109.html",
       "source_modified_at": "",
       "audience_bucket": "transport_cities",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Tarım Bakanı Yumaklı: %19 Büyüme ve Rekor Üretim",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Türkiye'nin çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesini yakaladığını belirterek, \"Yüzde 19'luk büyüme tarım sektörünün yapısal olarak ne kadar güçlü olduğunu da gösteriyor.\" dedi.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi/4144059",
+      "source": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-12-01T15:23:42+03:00",
+      "fingerprint": "71d23e7ead328fac0b503165f5116a885c2b579c",
+      "viral_score": 58.3,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-02T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/UGvPVq8QM7I",
+      "video_id": "UGvPVq8QM7I",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-02T07:50:38.423828+03:00",
+      "publish_at_utc": "2026-12-02T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Tarım ve Orman Bakanı Yumaklı: Ülkemiz, çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesini yakaladı",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi/4144059",
+      "source_modified_at": "2026-12-01T16:37:45.26",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question"
     }
   ]
 }

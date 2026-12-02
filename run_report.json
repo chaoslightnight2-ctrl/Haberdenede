@@ -31,6 +31,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-02T04:27:40.961989+00:00",
       "source_modified_at": "",
+      "run_id": "46809806094",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "UGvPVq8QM7I",
+      "youtube_url": "https://youtu.be/UGvPVq8QM7I",
+      "publish_at_local": "2026-12-02T21:00:00+03:00",
+      "publish_at_utc": "2026-12-02T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 3,
+      "title": "Tarım Bakanı Yumaklı: %19 Büyüme ve Rekor Üretim",
+      "narration": "Tarımda yüzde 19 büyüme rekor üretim kaydedildi Tarım ve Orman Bakanı İbrahim Yumaklı çeyreklik verilerde son 24 yılın en yüksek yüzde 19 tarımsal büyümesini duyurdu Bakan 143 milyon tonun üzerindeki üretimle rekor kırıldığını ve ihracatın 32 milyar doların üzerine çıktığını belirtti Türkiyeden Haber kanalına abone ol",
+      "description": "Tarımda %19 büyüme ve rekor üretim kaydedildi. Sizce bu artış gıda güvenliğimizi nasıl etkiler?",
+      "visual_query": "farmer harvesting crops",
+      "tags": [
+        "tarım",
+        "tarımsal büyüme",
+        "gıda güvenliği",
+        "ekonomik istihdam",
+        "ihracat"
+      ],
+      "video_path": "output/short_3.mp4",
+      "source_headline": "Tarım ve Orman Bakanı Yumaklı: Ülkemiz, çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesini yakaladı",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-02T04:39:18.675706+00:00",
+      "source_modified_at": "2026-12-01T16:37:45.26",
       "run_id": "46809806094"
     }
   ],
