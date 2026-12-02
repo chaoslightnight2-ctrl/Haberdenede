@@ -6389,6 +6389,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Marmara’da Şiddetli Yağış BUDO’nun 36 Seferini İptal Etti",
+      "summary": "Hava koşulları nedeniyle, Bursa Deniz Otobüsleri BUDO ile Gökçeada ve Bozcaada hatlarında bazı seferler iptal edildi.",
+      "url": "https://www.trthaber.com/haber/turkiye/deniz-ulasiminda-hava-engeli-cok-sayida-sefer-yapilamayacak-965109.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-02T06:25:00+03:00",
+      "fingerprint": "58a4c5ca0ebafc9b6d10c030ba196f1244b98eae",
+      "viral_score": 71.33,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-02T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/KS4bYYtppWw",
+      "video_id": "KS4bYYtppWw",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-02T07:39:13.599064+03:00",
+      "publish_at_utc": "2026-12-02T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Deniz ulaşımında hava engeli: Çok sayıda sefer yapılamayacak",
+      "resolved_url": "https://www.trthaber.com/haber/turkiye/deniz-ulasiminda-hava-engeli-cok-sayida-sefer-yapilamayacak-965109.html",
+      "source_modified_at": "",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change"
     }
   ]
 }
