@@ -6435,6 +6435,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Engelli Okulu: 140 Öğrenci, Liftli Ulaşım ve Spor",
+      "summary": "Türkiye'de yalnızca bedensel engelli öğrencilere eğitim veren ilk okul olan Doğan Çağlar Özel Eğitim Meslek Lisesi, eğitimden spora, sanattan mesleki gelişime uzanan imkanlarıyla öğrencilerin yeteneklerini geliştirmelerine ve bağımsız yaşam becerileri kazanmalarına katkı sağlıyor.",
+      "url": "https://www.trthaber.com/haber/egitim/turkiyenin-ilk-engelli-okulunda-ogrenciler-gelecege-hazirlaniyor-965213.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-02T15:25:00+03:00",
+      "fingerprint": "26d99d84eeced1e62c3e5a149f3596ac37e83a80",
+      "viral_score": 81.18,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-02T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/_LeNvHwIR0A",
+      "video_id": "_LeNvHwIR0A",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-02T19:52:21.419334+03:00",
+      "publish_at_utc": "2026-12-02T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Türkiye'nin ilk engelli okulunda öğrenciler geleceğe hazırlanıyor",
+      "resolved_url": "https://www.trthaber.com/haber/egitim/turkiyenin-ilk-engelli-okulunda-ogrenciler-gelecege-hazirlaniyor-965213.html",
+      "source_modified_at": "",
+      "audience_bucket": "health_education",
+      "hook_style": "direct_change"
     }
   ]
 }
