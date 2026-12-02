@@ -1,19 +1,19 @@
 {
-  "source_run": "46809806094",
-  "verified_at": "2026-12-02T04:53:16.781043+00:00",
+  "source_run": "46927509072",
+  "verified_at": "2026-12-02T17:07:11.183102+00:00",
   "videos": [
     {
       "index": 2,
-      "video_id": "KS4bYYtppWw",
-      "youtube_url": "https://youtu.be/KS4bYYtppWw",
-      "title": "Marmara’da Şiddetli Yağış BUDO’nun 36 Seferini İptal Etti",
-      "narration": "Marmarada yoğun yağış deniz seferlerini felç etti Kuvvetli yağış ve rüzgar Marmara bölgesinde deniz ulaşımını aksatıyor BUDO 07 virgül 00da başlayan ve 19 virgül 30a kadar süren 13 ana seferi ile adalar hattında 23 seferi iptal ederek toplam 36 seferi durdurdu Bu iptaller yolcuların planlarını olumsuz etkiledi Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-02T16:00:00Z",
+      "video_id": "_LeNvHwIR0A",
+      "youtube_url": "https://youtu.be/_LeNvHwIR0A",
+      "title": "Engelli Okulu: 140 Öğrenci, Liftli Ulaşım ve Spor",
+      "narration": "Engelli öğrenciler için tam kampüs liftli ulaşım ve spor imkanı Ankara Altındağda 1974ten beri hizmet veren ilk engelli okulu ilkokuldan meslek lisesine kadar eğitim sunuyor Okulda 140 öğrenci yaklaşık 60 öğretmen ve 60 personel liftli araçlarla ulaşım sağlanıyor Öğrenciler ortopedik engellilere yönelik spor salonunda masa tenisi ve paralimpik kayak eğitimi alıyor Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-02T20:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-02T16:00:00Z",
+        "publishAt": "2026-12-02T20:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,59 +23,26 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 29.233333,
+        "duration": 31.766667,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/KS4bYYtppWw.jpg"
-    },
-    {
-      "index": 3,
-      "video_id": "UGvPVq8QM7I",
-      "youtube_url": "https://youtu.be/UGvPVq8QM7I",
-      "title": "Tarım Bakanı Yumaklı: %19 Büyüme ve Rekor Üretim",
-      "narration": "Tarımda yüzde 19 büyüme rekor üretim kaydedildi Tarım ve Orman Bakanı İbrahim Yumaklı çeyreklik verilerde son 24 yılın en yüksek yüzde 19 tarımsal büyümesini duyurdu Bakan 143 milyon tonun üzerindeki üretimle rekor kırıldığını ve ihracatın 32 milyar doların üzerine çıktığını belirtti Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-02T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-02T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 24.6,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/UGvPVq8QM7I.jpg"
+      "preview": "maintenance/previews/_LeNvHwIR0A.jpg"
     }
   ],
   "errors": [],
-  "accepted_count": 2,
-  "processed_count": 2,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
   "generation_errors": [
     {
       "index": 1,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: people arrest data"
-    },
-    {
-      "source": "Borsa günü yükselişle tamamladı",
-      "stage": "generation",
-      "error": "visual_query 2-7 İngilizce kelime olmalı"
     }
   ],
-  "target_count": 3,
+  "target_count": 1,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
