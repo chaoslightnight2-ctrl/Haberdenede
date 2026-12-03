@@ -1,39 +1,10 @@
 {
-  "source_run": "46927509072",
-  "verified_at": "2026-12-02T17:07:11.183102+00:00",
-  "videos": [
-    {
-      "index": 2,
-      "video_id": "_LeNvHwIR0A",
-      "youtube_url": "https://youtu.be/_LeNvHwIR0A",
-      "title": "Engelli Okulu: 140 Öğrenci, Liftli Ulaşım ve Spor",
-      "narration": "Engelli öğrenciler için tam kampüs liftli ulaşım ve spor imkanı Ankara Altındağda 1974ten beri hizmet veren ilk engelli okulu ilkokuldan meslek lisesine kadar eğitim sunuyor Okulda 140 öğrenci yaklaşık 60 öğretmen ve 60 personel liftli araçlarla ulaşım sağlanıyor Öğrenciler ortopedik engellilere yönelik spor salonunda masa tenisi ve paralimpik kayak eğitimi alıyor Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-02T20:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-02T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 31.766667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/_LeNvHwIR0A.jpg"
-    }
-  ],
+  "source_run": "47071610367",
+  "verified_at": "2026-12-03T09:02:29.249768+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
   "generation_errors": [
     {
@@ -42,7 +13,7 @@
       "error": "No described asset matches scene 0: people arrest data"
     }
   ],
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
