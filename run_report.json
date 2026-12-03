@@ -1,11 +1,39 @@
 {
-  "run_id": "47071610367",
-  "generated_at": "2026-12-03T12:00:21.242438+03:00",
+  "run_id": "47201268554",
+  "generated_at": "2026-12-03T23:57:13.343897+03:00",
   "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
-  "videos": [],
+  "videos": [
+    {
+      "video_id": "XZKnJMqN28M",
+      "youtube_url": "https://youtu.be/XZKnJMqN28M",
+      "publish_at_local": "2026-12-04T19:00:00+03:00",
+      "publish_at_utc": "2026-12-04T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 2,
+      "title": "Suudi Arabistan’da Eğitimde 4 Suriyeli Subay Şehit",
+      "narration": "Suudi Arabistanda ortak askeri eğitimde Suriyeli subaylar şehit Suudi Arabistanda ortak askeri eğitim programı sırasında dört Suriye savunma bakanlığı mensubu hayatını kaybetti Bu kayıplar arasında Suriye Deniz Kuvvetleri Komutanı Muhammed es Suud da bulunuyordu Türkiyeden İletişim Başkanı Burhanettin Duran sosyal medyada başsağlığı ve yaralılara şifa diledi Türkiyeden Haber kanalına abone ol",
+      "description": "Suudi Arabistan’da ortak askeri eğitim sırasında dört Suriyeli subay hayatını kaybetti. Sizce bu tür ortak eğitimler riskli mi?",
+      "visual_query": "military training accident",
+      "tags": [
+        "askeri eğitim",
+        "Suriye",
+        "Suudi Arabistan",
+        "kaza",
+        "başsağlığı"
+      ],
+      "video_path": "output/short_2.mp4",
+      "source_headline": "Türkiye kazada ölen Suriyeli askeri personel için başsağlığı diledi",
+      "audience_bucket": "culture",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-03T20:57:58.388126+00:00",
+      "source_modified_at": "",
+      "run_id": "47201268554"
+    }
+  ],
   "errors": [
     {
       "index": 1,
