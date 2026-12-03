@@ -31,6 +31,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-03T20:57:58.388126+00:00",
       "source_modified_at": "",
+      "run_id": "47201268554",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "EQoKvJstS5M",
+      "youtube_url": "https://youtu.be/EQoKvJstS5M",
+      "publish_at_local": "2026-12-04T21:00:00+03:00",
+      "publish_at_utc": "2026-12-04T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 3,
+      "title": "İstanbul Havalimanı Avrupa’nın En Yoğun Havalimanı Oldu",
+      "narration": "İstanbul Havalimanı 7 virgül 52 milyon yolcuyla Avrupa lideri İstanbul Havalimanı 7 virgül 52 milyon yolcu ile Avrupanın en yoğun havalimanı oldu Bu rakam Londra Heathrowun 7 virgül 30 milyon yolcusu ve Paris Charles de Gaulleun 6 virgül 43 milyon yolcusu üzerine kuruldu Sabiha Gökçen ise 4 virgül 69 milyon yolcuyla Avrupanın onuncu en yoğun havalimanı konumunda Türkiyeden Haber kanalına abone ol",
+      "description": "İstanbul Havalimanı’nın yolcu sayısı Avrupa’da birinci oldu. Sizce bu artış Türkiye’nin havacılık sektörüne ne gibi fırsatlar sunacak?",
+      "visual_query": "airport passengers rising",
+      "tags": [
+        "İstanbul Havalimanı",
+        "yolcu trafiği",
+        "Avrupa havalimanları",
+        "hava ulaşımı",
+        "turizm"
+      ],
+      "video_path": "output/short_3.mp4",
+      "source_headline": "İstanbul Havalimanı yolcu trafiğiyle Avrupa'nın zirvesinde",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-03T21:04:25.349995+00:00",
+      "source_modified_at": "",
       "run_id": "47201268554"
     }
   ],

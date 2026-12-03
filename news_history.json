@@ -6479,7 +6479,30 @@
       "resolved_url": "https://www.trthaber.com/haber/gundem/turkiye-kazada-olen-suriyeli-askeri-personel-icin-bassagligi-diledi-965368.html",
       "source_modified_at": "",
       "audience_bucket": "culture",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "İstanbul Havalimanı Avrupa’nın En Yoğun Havalimanı Oldu",
+      "summary": "İstanbul Havalimanı ekim ayındaki 7,52 milyon yolcu trafiğiyle Avrupa havalimanları arasında ilk sırada yer aldı.",
+      "url": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yolcu-trafigiyle-avrupanin-zirvesinde-965371.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-03T20:35:00+03:00",
+      "fingerprint": "50464f8e8a06e7fa9954c488b032f9e2dc25a6ff",
+      "viral_score": 53.59,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-04T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/EQoKvJstS5M",
+      "video_id": "EQoKvJstS5M",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-04T00:11:42.845327+03:00",
+      "publish_at_utc": "2026-12-04T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "İstanbul Havalimanı yolcu trafiğiyle Avrupa'nın zirvesinde",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yolcu-trafigiyle-avrupanin-zirvesinde-965371.html",
+      "source_modified_at": "",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change"
     }
   ]
 }
