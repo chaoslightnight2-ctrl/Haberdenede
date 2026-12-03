@@ -6502,6 +6502,29 @@
       "resolved_url": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimani-yolcu-trafigiyle-avrupanin-zirvesinde-965371.html",
       "source_modified_at": "",
       "audience_bucket": "transport_cities",
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Altın kilogram fiyatı %2,2 artarak 6,195,000 TL oldu",
+      "summary": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda KMKTP standart altının kilogram fiyatı, günün sonunda 6 milyon 195 bin liraya çıktı.",
+      "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-artisla-kapatti-965358.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-03T17:14:00+03:00",
+      "fingerprint": "4ed73f6f18e1efd7fba423fd8e234ec82162b385",
+      "viral_score": 47.23,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-04T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/PMcer22njGc",
+      "video_id": "PMcer22njGc",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-04T00:17:26.526455+03:00",
+      "publish_at_utc": "2026-12-04T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Altın günü artışla kapattı",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-artisla-kapatti-965358.html",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
       "hook_style": "direct_change"
     }
   ]

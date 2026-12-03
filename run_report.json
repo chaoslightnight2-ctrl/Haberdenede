@@ -59,6 +59,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-03T21:04:25.349995+00:00",
       "source_modified_at": "",
+      "run_id": "47201268554",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "PMcer22njGc",
+      "youtube_url": "https://youtu.be/PMcer22njGc",
+      "publish_at_local": "2026-12-04T23:00:00+03:00",
+      "publish_at_utc": "2026-12-04T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 4,
+      "title": "Altın kilogram fiyatı %2,2 artarak 6,195,000 TL oldu",
+      "narration": "Altın fiyatı yüzde 2 virgül 2 yükseldi 6195000 TLye ulaştı Altın kilogram fiyatı gün sonunda yüzde 2 virgül 2 artışla 6195000 TL oldu Fiyat gün içinde en düşük 5917000 TL en yüksek 6200000 TL seviyelerine ulaştı KMKTPde toplam işlem hacmi 8018744833 virgül 06 TL işlem miktarı 1318 virgül 38 kg gerçekleşti Türkiyeden Haber kanalına abone ol",
+      "description": "Altın fiyatı gün sonunda %2,2 artarak 6,195,000 TL'ye yükseldi. Sizce bu yükseliş yatırımcıları nasıl etkileyecek?",
+      "visual_query": "gold price rising",
+      "tags": [
+        "altın fiyatı",
+        "kg altın",
+        "piyasa artışı",
+        "ekonomi",
+        "yatırım"
+      ],
+      "video_path": "output/short_4.mp4",
+      "source_headline": "Altın günü artışla kapattı",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-03T21:11:46.348773+00:00",
+      "source_modified_at": "",
       "run_id": "47201268554"
     }
   ],
