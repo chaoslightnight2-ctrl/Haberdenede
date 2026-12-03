@@ -46,7 +46,53 @@
       "hook_style": "concrete_question",
       "generation_mode": "prompt_first_v1",
       "script": "12 kişi kişisel veri satışından gözaltına alındı İstanbul Anadolu Cumhuriyet Başsavcılığı yasa dışı sorgu sistemi üzerinden kişisel ve kurumsal verileri satan 12 şüpheli hakkında soruşturma başlattı Operasyon İstanbul Giresun Konya Sakarya ve Mardinde eş zamanlı olarak gerçekleştirildi ve 2si adli süreçteki çocuk olmak üzere tüm şüpheliler gözaltına alındı Sistemin Telegram ve internet üzerinden tanıtım satışının farklı kişiler ve hesaplar aracılığıyla yürütüldüğü tespit edildi Türkiyeden Haber kanalına abone ol",
-      "scheduled_slot": "23:00"
+      "scheduled_slot": "19:00"
+    },
+    {
+      "title": "Suudi Arabistan’da Eğitimde 4 Suriyeli Subay Şehit",
+      "summary": "Dışişleri Bakanlığı, Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada, Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesi nedeniyle Suriye halkına başsağlığı diledi.",
+      "url": "https://www.trthaber.com/haber/gundem/turkiye-kazada-olen-suriyeli-askeri-personel-icin-bassagligi-diledi-965368.html",
+      "source": "TRT Haber",
+      "source_name": "",
+      "query": "TRT Haber",
+      "published_at": "2026-12-03T19:23:00+03:00",
+      "fingerprint": "6b428165b19fea9e9b129fe681d279f7e312f404",
+      "direct_source": true,
+      "viral_score": 83.67,
+      "topic_bucket": "dünya_diplomasi",
+      "resolved_url": "https://www.trthaber.com/haber/gundem/turkiye-kazada-olen-suriyeli-askeri-personel-icin-bassagligi-diledi-965368.html",
+      "source_headline": "Türkiye kazada ölen Suriyeli askeri personel için başsağlığı diledi",
+      "source_modified_at": "",
+      "source_checked_at": "2026-12-03T20:57:58.388126+00:00",
+      "article_score": 72,
+      "article_text": "Bakanlıktan yapılan yazılı açıklamada, Suudi Arabistan'da gerçekleştirilen askeri eğitim programı esnasında yaşanan kazada, Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesinden derin üzüntü duyulduğu vurgulanarak, \"Bu elim hadise sonucunda vefat edenlere Allah'tan rahmet, yakınlarına ve kardeş Suriye halkına başsağlığı diliyoruz. Yaralılara acil şifalar temenni ediyoruz.\" ifadelerine yer verildi Suriye Savunma Bakanı Murhaf Ebu Kasra, Suudi Arabistan'daki ortak eğitim projesi sırasında aralarında Suriye Deniz Kuvvetleri Komutanı Muhammed es-Suud'un bulunduğu 4 askeri yetkilinin hayatını kaybettiğini belirtmişti İletişim Başkanı Burhanettin Duran, Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesi nedeniyle Suriye halkına başsağlığı diledi Duran, sosyal medya hesabından yaptığı açıklamada, kazada Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesinden büyük üzüntü duyduğunu belirtti Duran, \"Vefat edenlere Allah'tan rahmet, kederli ailelerine, dost ve kardeş Suriye halkına başsağlığı, yaralılara acil şifalar diliyorum.\" ifadesini kullandı Suriye Savunma Bakanı Murhaf Ebu Kasra, Suudi Arabistan'daki ortak eğitim projesi sırasında aralarında Suriye Deniz Kuvvetleri Komutanı Muhammed es-Suud'un da bulunduğu 4 askeri yetkilinin hayatını kaybettiğini belirtmişti",
+      "content_quality": "article_text",
+      "model_source_context": "Bakanlıktan yapılan yazılı açıklamada, Suudi Arabistan'da gerçekleştirilen askeri eğitim programı esnasında yaşanan kazada, Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesinden derin üzüntü duyulduğu vurgulanarak, \"Bu elim hadise sonucunda vefat edenlere Allah'tan rahmet, yakınlarına ve kardeş Suriye halkına başsağlığı diliyoruz. Yaralılara acil şifalar temenni ediyoruz.\" ifadelerine yer verildi Suriye Savunma Bakanı Murhaf Ebu Kasra, Suudi Arabistan'daki ortak eğitim projesi sırasında aralarında Suriye Deniz Kuvvetleri Komutanı Muhammed es-Suud'un bulunduğu 4 askeri yetkilinin hayatını kaybettiğini belirtmişti İletişim Başkanı Burhanettin Duran, Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesi nedeniyle Suriye halkına başsağlığı diledi Duran, sosyal medya hesabından yaptığı açıklamada, kazada Suriye Savunma Bakanlığı mensubu personelin hayatını kaybetmesinden büyük üzüntü duyduğunu belirtti Duran, \"Vefat edenlere Allah'tan rahmet, kederli ailelerine, dost ve kardeş Suriye halkına başsağlığı, yaralılara acil şifalar diliyorum.\" ifadesini kullandı Suriye Savunma Bakanı Murhaf Ebu Kasra, Suudi Arabistan'daki ortak eğitim projesi sırasında aralarında Suriye Deniz Kuvvetleri Komutanı Muhammed es-Suud'un da bulunduğu 4 askeri yetkilinin hayatını kaybettiğini belirtmişti",
+      "shorts_hook": "Suudi Arabistan’da ortak askeri eğitimde Suriyeli subaylar şehit",
+      "quality_hook": "Suudi Arabistan’da ortak askeri eğitimde Suriyeli subaylar şehit",
+      "quality_narration": "Suudi Arabistan’da ortak askeri eğitim programı sırasında dört Suriye savunma bakanlığı mensubu hayatını kaybetti. Bu kayıplar arasında Suriye Deniz Kuvvetleri Komutanı Muhammed es‑Suud da bulunuyordu. Türkiye’den İletişim Başkanı Burhanettin Duran, sosyal medyada başsağlığı ve yaralılara şifa diledi.",
+      "quality_cta": "Türkiyeden Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "Suudi Arabistan’da ortak askeri eğitim programı sırasında dört Suriye savunma bakanlığı mensubu hayatını kaybetti.",
+        "Bu kayıplar arasında Suriye Deniz Kuvvetleri Komutanı Muhammed es‑Suud da bulunuyordu.",
+        "Türkiye’den İletişim Başkanı Burhanettin Duran, sosyal medyada başsağlığı ve yaralılara şifa diledi."
+      ],
+      "youtube_description": "Suudi Arabistan’da ortak askeri eğitim sırasında dört Suriyeli subay hayatını kaybetti. Sizce bu tür ortak eğitimler riskli mi?",
+      "visual_query": "military training accident",
+      "spoken_text": "Suudi Arabistanda ortak askeri eğitimde Suriyeli subaylar şehit Suudi Arabistanda ortak askeri eğitim programı sırasında dört Suriye savunma bakanlığı mensubu hayatını kaybetti Bu kayıplar arasında Suriye Deniz Kuvvetleri Komutanı Muhammed es Suud da bulunuyordu Türkiyeden İletişim Başkanı Burhanettin Duran sosyal medyada başsağlığı ve yaralılara şifa diledi Türkiyeden Haber kanalına abone ol",
+      "tts_text": "Suudi Arabistanda ortak askeri eğitimde Suriyeli subaylar şehit. Suudi Arabistanda ortak askeri eğitim programı sırasında dört Suriye savunma bakanlığı mensubu hayatını kaybetti. Bu kayıplar arasında Suriye Deniz Kuvvetleri Komutanı Muhammed es Suud da bulunuyordu. Türkiyeden İletişim Başkanı Burhanettin Duran sosyal medyada başsağlığı ve yaralılara şifa diledi. Türkiyeden Haber kanalına abone ol.",
+      "youtube_tags": [
+        "askeri eğitim",
+        "Suriye",
+        "Suudi Arabistan",
+        "kaza",
+        "başsağlığı"
+      ],
+      "youtube_hashtags": "#shorts #askeri #Suriye",
+      "audience_bucket": "culture",
+      "hook_style": "concrete_question",
+      "generation_mode": "prompt_first_v1",
+      "script": "Suudi Arabistanda ortak askeri eğitimde Suriyeli subaylar şehit Suudi Arabistanda ortak askeri eğitim programı sırasında dört Suriye savunma bakanlığı mensubu hayatını kaybetti Bu kayıplar arasında Suriye Deniz Kuvvetleri Komutanı Muhammed es Suud da bulunuyordu Türkiyeden İletişim Başkanı Burhanettin Duran sosyal medyada başsağlığı ve yaralılara şifa diledi Türkiyeden Haber kanalına abone ol"
     }
   ]
 }
