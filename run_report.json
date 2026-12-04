@@ -1,102 +1,12 @@
 {
-  "run_id": "47201268554",
-  "generated_at": "2026-12-03T23:57:13.343897+03:00",
-  "target_count": 3,
+  "run_id": "47288227720",
+  "generated_at": "2026-12-04T10:20:32.256706+03:00",
+  "target_count": 0,
   "dry_run": false,
   "private_recovery": false,
   "complete": true,
-  "videos": [
-    {
-      "video_id": "XZKnJMqN28M",
-      "youtube_url": "https://youtu.be/XZKnJMqN28M",
-      "publish_at_local": "2026-12-04T19:00:00+03:00",
-      "publish_at_utc": "2026-12-04T16:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "private_recovery": false,
-      "index": 2,
-      "title": "Suudi Arabistan’da Eğitimde 4 Suriyeli Subay Şehit",
-      "narration": "Suudi Arabistanda ortak askeri eğitimde Suriyeli subaylar şehit Suudi Arabistanda ortak askeri eğitim programı sırasında dört Suriye savunma bakanlığı mensubu hayatını kaybetti Bu kayıplar arasında Suriye Deniz Kuvvetleri Komutanı Muhammed es Suud da bulunuyordu Türkiyeden İletişim Başkanı Burhanettin Duran sosyal medyada başsağlığı ve yaralılara şifa diledi Türkiyeden Haber kanalına abone ol",
-      "description": "Suudi Arabistan’da ortak askeri eğitim sırasında dört Suriyeli subay hayatını kaybetti. Sizce bu tür ortak eğitimler riskli mi?",
-      "visual_query": "military training accident",
-      "tags": [
-        "askeri eğitim",
-        "Suriye",
-        "Suudi Arabistan",
-        "kaza",
-        "başsağlığı"
-      ],
-      "video_path": "output/short_2.mp4",
-      "source_headline": "Türkiye kazada ölen Suriyeli askeri personel için başsağlığı diledi",
-      "audience_bucket": "culture",
-      "hook_style": "concrete_question",
-      "source_checked_at": "2026-12-03T20:57:58.388126+00:00",
-      "source_modified_at": "",
-      "run_id": "47201268554",
-      "processing_status": "readback_scope_unavailable"
-    },
-    {
-      "video_id": "EQoKvJstS5M",
-      "youtube_url": "https://youtu.be/EQoKvJstS5M",
-      "publish_at_local": "2026-12-04T21:00:00+03:00",
-      "publish_at_utc": "2026-12-04T18:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "private_recovery": false,
-      "index": 3,
-      "title": "İstanbul Havalimanı Avrupa’nın En Yoğun Havalimanı Oldu",
-      "narration": "İstanbul Havalimanı 7 virgül 52 milyon yolcuyla Avrupa lideri İstanbul Havalimanı 7 virgül 52 milyon yolcu ile Avrupanın en yoğun havalimanı oldu Bu rakam Londra Heathrowun 7 virgül 30 milyon yolcusu ve Paris Charles de Gaulleun 6 virgül 43 milyon yolcusu üzerine kuruldu Sabiha Gökçen ise 4 virgül 69 milyon yolcuyla Avrupanın onuncu en yoğun havalimanı konumunda Türkiyeden Haber kanalına abone ol",
-      "description": "İstanbul Havalimanı’nın yolcu sayısı Avrupa’da birinci oldu. Sizce bu artış Türkiye’nin havacılık sektörüne ne gibi fırsatlar sunacak?",
-      "visual_query": "airport passengers rising",
-      "tags": [
-        "İstanbul Havalimanı",
-        "yolcu trafiği",
-        "Avrupa havalimanları",
-        "hava ulaşımı",
-        "turizm"
-      ],
-      "video_path": "output/short_3.mp4",
-      "source_headline": "İstanbul Havalimanı yolcu trafiğiyle Avrupa'nın zirvesinde",
-      "audience_bucket": "transport_cities",
-      "hook_style": "direct_change",
-      "source_checked_at": "2026-12-03T21:04:25.349995+00:00",
-      "source_modified_at": "",
-      "run_id": "47201268554",
-      "processing_status": "readback_scope_unavailable"
-    },
-    {
-      "video_id": "PMcer22njGc",
-      "youtube_url": "https://youtu.be/PMcer22njGc",
-      "publish_at_local": "2026-12-04T23:00:00+03:00",
-      "publish_at_utc": "2026-12-04T20:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "private_recovery": false,
-      "index": 4,
-      "title": "Altın kilogram fiyatı %2,2 artarak 6,195,000 TL oldu",
-      "narration": "Altın fiyatı yüzde 2 virgül 2 yükseldi 6195000 TLye ulaştı Altın kilogram fiyatı gün sonunda yüzde 2 virgül 2 artışla 6195000 TL oldu Fiyat gün içinde en düşük 5917000 TL en yüksek 6200000 TL seviyelerine ulaştı KMKTPde toplam işlem hacmi 8018744833 virgül 06 TL işlem miktarı 1318 virgül 38 kg gerçekleşti Türkiyeden Haber kanalına abone ol",
-      "description": "Altın fiyatı gün sonunda %2,2 artarak 6,195,000 TL'ye yükseldi. Sizce bu yükseliş yatırımcıları nasıl etkileyecek?",
-      "visual_query": "gold price rising",
-      "tags": [
-        "altın fiyatı",
-        "kg altın",
-        "piyasa artışı",
-        "ekonomi",
-        "yatırım"
-      ],
-      "video_path": "output/short_4.mp4",
-      "source_headline": "Altın günü artışla kapattı",
-      "audience_bucket": "economy_life",
-      "hook_style": "direct_change",
-      "source_checked_at": "2026-12-03T21:11:46.348773+00:00",
-      "source_modified_at": "",
-      "run_id": "47201268554",
-      "processing_status": "readback_scope_unavailable"
-    }
-  ],
-  "errors": [
-    {
-      "index": 1,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: people arrest data"
-    }
-  ],
-  "daily_existing_count": 0
+  "videos": [],
+  "errors": [],
+  "daily_existing_count": 3,
+  "daily_target_satisfied": true
 }
