@@ -1,104 +1,13 @@
 {
-  "source_run": "47201268554",
-  "verified_at": "2026-12-03T21:18:53.582384+00:00",
-  "videos": [
-    {
-      "index": 2,
-      "video_id": "XZKnJMqN28M",
-      "youtube_url": "https://youtu.be/XZKnJMqN28M",
-      "title": "Suudi Arabistan’da Eğitimde 4 Suriyeli Subay Şehit",
-      "narration": "Suudi Arabistanda ortak askeri eğitimde Suriyeli subaylar şehit Suudi Arabistanda ortak askeri eğitim programı sırasında dört Suriye savunma bakanlığı mensubu hayatını kaybetti Bu kayıplar arasında Suriye Deniz Kuvvetleri Komutanı Muhammed es Suud da bulunuyordu Türkiyeden İletişim Başkanı Burhanettin Duran sosyal medyada başsağlığı ve yaralılara şifa diledi Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-04T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-04T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 29.366667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/XZKnJMqN28M.jpg"
-    },
-    {
-      "index": 3,
-      "video_id": "EQoKvJstS5M",
-      "youtube_url": "https://youtu.be/EQoKvJstS5M",
-      "title": "İstanbul Havalimanı Avrupa’nın En Yoğun Havalimanı Oldu",
-      "narration": "İstanbul Havalimanı 7 virgül 52 milyon yolcuyla Avrupa lideri İstanbul Havalimanı 7 virgül 52 milyon yolcu ile Avrupanın en yoğun havalimanı oldu Bu rakam Londra Heathrowun 7 virgül 30 milyon yolcusu ve Paris Charles de Gaulleun 6 virgül 43 milyon yolcusu üzerine kuruldu Sabiha Gökçen ise 4 virgül 69 milyon yolcuyla Avrupanın onuncu en yoğun havalimanı konumunda Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-04T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-04T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 32.033333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/EQoKvJstS5M.jpg"
-    },
-    {
-      "index": 4,
-      "video_id": "PMcer22njGc",
-      "youtube_url": "https://youtu.be/PMcer22njGc",
-      "title": "Altın kilogram fiyatı %2,2 artarak 6,195,000 TL oldu",
-      "narration": "Altın fiyatı yüzde 2 virgül 2 yükseldi 6195000 TLye ulaştı Altın kilogram fiyatı gün sonunda yüzde 2 virgül 2 artışla 6195000 TL oldu Fiyat gün içinde en düşük 5917000 TL en yüksek 6200000 TL seviyelerine ulaştı KMKTPde toplam işlem hacmi 8018744833 virgül 06 TL işlem miktarı 1318 virgül 38 kg gerçekleşti Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-04T20:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-04T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 38.0,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/PMcer22njGc.jpg"
-    }
-  ],
+  "source_run": "47288227720",
+  "verified_at": "2026-12-04T07:21:17.324717+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 3,
-  "processed_count": 3,
-  "complete": false,
-  "generation_errors": [
-    {
-      "index": 1,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: people arrest data"
-    }
-  ],
-  "target_count": 3,
+  "accepted_count": 0,
+  "processed_count": 0,
+  "complete": true,
+  "generation_errors": [],
+  "target_count": 0,
   "published_count": 0,
   "accepted_complete": true
 }
