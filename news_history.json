@@ -6594,7 +6594,8 @@
       "resolved_url": "https://www.trthaber.com/haber/gundem/bakan-bolat-savas-krizlerinin-olumsuz-etkilerini-ekonomimize-fazla-yansitmamayi-basardik-965553.html",
       "source_modified_at": "",
       "audience_bucket": "economy_life",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
