@@ -31,6 +31,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-05T02:52:28.541968+00:00",
       "source_modified_at": "2026-12-04T18:43:50.82",
+      "run_id": "47469797727",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "ybNtdf0GHM4",
+      "youtube_url": "https://youtu.be/ybNtdf0GHM4",
+      "publish_at_local": "2026-12-05T21:00:00+03:00",
+      "publish_at_utc": "2026-12-05T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 3,
+      "title": "TÜME'den 40 Bin Genç Üreticiye AI Çiftlik Projesi",
+      "narration": "AI destekli 40 bin genç çiftçi hedefi açıklandı Karagöz TÜME Vakfı Mütevelli Heyeti Başkanı Haliç Kongre Merkezinde düzenlenen 5 Çiftlik Zirvesinde genç üreticileri AI destekli otonom çiftliklerle destekleme planını açıkladı Plan 40 bin genç üreticinin robot ve yapay zeka odaklı sistemlerle eğitilmesi ve finansman desteği almasını öngörüyor Karagöz bazı işletmelerde hayvan başına günlük 45 kilogram süt verimi elde edildiğini ve bu verimin Avrupa standartlarıyla rekabet edebileceğini vurguladı Türkiyeden Haber kanalına abone ol",
+      "description": "TÜME Vakfı, genç çiftçilere AI odaklı otonom çiftlikler kurarak 40 bin üreticiyi destekleyecek. Sizce bu teknoloji Türkiye'nin hayvancılık verimliliğini artırır mı?",
+      "visual_query": "young farmer ai farm",
+      "tags": [
+        "tarım teknolojisi",
+        "yapay zeka",
+        "genç çiftçi",
+        "süt verimliliği",
+        "otonom çiftlik"
+      ],
+      "video_path": "output/short_3.mp4",
+      "source_headline": "TÜME Vakfı Mütevelli Heyeti Başkanı Karagöz: Türkiye dev bir üretim ülkesi",
+      "audience_bucket": "technology_science",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-05T03:00:02.613791+00:00",
+      "source_modified_at": "2026-12-04T20:00:42.533",
       "run_id": "47469797727"
     }
   ],

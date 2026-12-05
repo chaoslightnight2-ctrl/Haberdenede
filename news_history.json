@@ -6548,7 +6548,30 @@
       "resolved_url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4148168",
       "source_modified_at": "2026-12-04T18:43:50.82",
       "audience_bucket": "economy_life",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "TÜME'den 40 Bin Genç Üreticiye AI Çiftlik Projesi",
+      "summary": "TÜME Vakfı Mütevelli Heyeti Başkanı Karagöz, Türkiye'nin tarım ve hayvancılıkta üretimle ilgili bir sorununun bulunmadığını ve tarımsal hasılasının 83 milyar doları geçtiğini belirterek \"Türkiye dev bir üretim ülkesi\" dedi.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/tume-vakfi-mutevelli-heyeti-baskani-karagoz-turkiye-dev-bir-uretim-ulkesi/4148232",
+      "source": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-12-04T19:49:55+03:00",
+      "fingerprint": "1ec5c0f6b5e67eb2ec833f155b365ec97b2e734a",
+      "viral_score": 59.98,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-05T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/ybNtdf0GHM4",
+      "video_id": "ybNtdf0GHM4",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-05T06:08:01.451178+03:00",
+      "publish_at_utc": "2026-12-05T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "TÜME Vakfı Mütevelli Heyeti Başkanı Karagöz: Türkiye dev bir üretim ülkesi",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/tume-vakfi-mutevelli-heyeti-baskani-karagoz-turkiye-dev-bir-uretim-ulkesi/4148232",
+      "source_modified_at": "2026-12-04T20:00:42.533",
+      "audience_bucket": "technology_science",
+      "hook_style": "direct_change"
     }
   ]
 }
