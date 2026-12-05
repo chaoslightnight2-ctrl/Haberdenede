@@ -6527,6 +6527,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "direct_change",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "BIST 100 34,26 puan yükseldi, işlem hacmi 81 milyar lira",
+      "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,31 değer kazanarak 10.922,46 puandan tamamladı.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4148168",
+      "source": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-12-04T18:24:45+03:00",
+      "fingerprint": "8ce5e4dc3d43e80b42d118c9fff3701612018633",
+      "viral_score": 61.71,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-05T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/Bq7aHF6eQRo",
+      "video_id": "Bq7aHF6eQRo",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-05T05:59:57.646873+03:00",
+      "publish_at_utc": "2026-12-05T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Borsa günü yükselişle tamamladı",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4148168",
+      "source_modified_at": "2026-12-04T18:43:50.82",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question"
     }
   ]
 }

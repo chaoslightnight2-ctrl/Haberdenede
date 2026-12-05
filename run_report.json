@@ -1,12 +1,45 @@
 {
-  "run_id": "47411034034",
-  "generated_at": "2026-12-04T22:43:17.003182+03:00",
-  "target_count": 0,
+  "run_id": "47469797727",
+  "generated_at": "2026-12-05T05:50:24.486628+03:00",
+  "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
-  "complete": true,
-  "videos": [],
-  "errors": [],
-  "daily_existing_count": 3,
-  "daily_target_satisfied": true
+  "complete": false,
+  "videos": [
+    {
+      "video_id": "Bq7aHF6eQRo",
+      "youtube_url": "https://youtu.be/Bq7aHF6eQRo",
+      "publish_at_local": "2026-12-05T19:00:00+03:00",
+      "publish_at_utc": "2026-12-05T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 2,
+      "title": "BIST 100 34,26 puan yükseldi, işlem hacmi 81 milyar lira",
+      "narration": "BIST 100ün 34 virgül 26 puan artışı piyasayı canlandırdı BIST 100 endeksi önceki kapanışa göre 34 virgül 26 puan artarak günü yükselişle tamamladı Toplam işlem hacmi 81 milyar lira olarak kaydedildi Bankacılık endeksi yüzde 2 virgül 07 değer kaybederken kimya petrol plastik sektörü yüzde 1 virgül 57 artış gösterdi Türkiyeden Haber kanalına abone ol",
+      "description": "BIST 100 endeksi 34,26 puan yükselerek günü pozitif bitirdi, işlem hacmi 81 milyar lira oldu. Sizce bu yükseliş uzun vadeli bir trend mi?",
+      "visual_query": "stock market rise",
+      "tags": [
+        "bist100",
+        "hisse senedi",
+        "işlem hacmi",
+        "sektör endeksleri",
+        "ekonomi"
+      ],
+      "video_path": "output/short_2.mp4",
+      "source_headline": "Borsa günü yükselişle tamamladı",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-05T02:52:28.541968+00:00",
+      "source_modified_at": "2026-12-04T18:43:50.82",
+      "run_id": "47469797727"
+    }
+  ],
+  "errors": [
+    {
+      "index": 1,
+      "stage": "render_or_upload",
+      "error": "No described asset matches scene 0: bakan konusuyor konferans"
+    }
+  ],
+  "daily_existing_count": 0
 }
