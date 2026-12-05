@@ -45,7 +45,54 @@
       "audience_bucket": "technology_science",
       "hook_style": "concrete_question",
       "generation_mode": "prompt_first_v1",
-      "script": "Bakan Kacır Avrupanın yükselişini Türkiyeye bağladı Sanayi ve Teknoloji Bakanı Kacır Platin Global 100 Ödüllerinde Avrupa ekonomisinin yükselişinin Türkiye ile daha güçlü işbirliğinden geçeceğini belirtti Kacır dijital dönüşüm yapay zeka ve AR GE yatırımlarının Türkiyenin geleceğini şekillendireceğini vurguladı Etkinlikte Türkiyenin teknoloji odaklı şirketleri ve inovasyon projeleri de ödüllendirildi Türkiyeden Haber kanalına abone ol"
+      "script": "Bakan Kacır Avrupanın yükselişini Türkiyeye bağladı Sanayi ve Teknoloji Bakanı Kacır Platin Global 100 Ödüllerinde Avrupa ekonomisinin yükselişinin Türkiye ile daha güçlü işbirliğinden geçeceğini belirtti Kacır dijital dönüşüm yapay zeka ve AR GE yatırımlarının Türkiyenin geleceğini şekillendireceğini vurguladı Etkinlikte Türkiyenin teknoloji odaklı şirketleri ve inovasyon projeleri de ödüllendirildi Türkiyeden Haber kanalına abone ol",
+      "scheduled_slot": "19:00"
+    },
+    {
+      "title": "BIST 100 34,26 puan yükseldi, işlem hacmi 81 milyar lira",
+      "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,31 değer kazanarak 10.922,46 puandan tamamladı.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4148168",
+      "source": "Anadolu Ajansı Ekonomi",
+      "source_name": "",
+      "query": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-12-04T18:24:45+03:00",
+      "fingerprint": "8ce5e4dc3d43e80b42d118c9fff3701612018633",
+      "direct_source": true,
+      "viral_score": 61.71,
+      "topic_bucket": "ekonomi_yasam",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4148168",
+      "source_headline": "Borsa günü yükselişle tamamladı",
+      "source_modified_at": "2026-12-04T18:43:50.82",
+      "source_checked_at": "2026-12-05T02:52:28.541968+00:00",
+      "article_score": 82,
+      "article_text": "Tunahan Kükürt 04 Aralık 2026•Güncelleme: 04 Aralık 2026 BIST 100 endeksi, önceki kapanışa göre 34,26 puan artarken, toplam işlem hacmi 81 milyar lira oldu. Bankacılık endeksi yüzde 2,07 değer kaybederken, holding endeksi yüzde 0,04 değer kazandı. Sektör endeksleri arasında en çok kazandıran yüzde 1,57 ile kimya petrol plastik, en fazla kaybettiren ise yüzde 3,89 ile finansal kiralama faktoring oldu. Küresel piyasalarda, OpenAI’ın son çeyrek için belirlediği gelir hedefinin gerisinde kaldığına ilişkin haberin ardından yapay zeka hisselerinde satışlar öne çıkarken, ABD’de tarım dışı istihdamın kasımda artış beklentisinin aksine 6 bin kişi azalmasıyla ABD tahvil faizleri geriledi. Yurt içinde ise güne düşüşle başlayan ve 10.826,57 puana kadar gerileyen BIST 100 endeksi, bu seviyeden gelen tepki alımlarıyla günü pozitif bir seyirle tamamladı. Analistler, gelecek hafta yurt içinde Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararı başta olmak üzere hazine nakit dengesi, sanayi üretimi, cari işlemler dengesi ve TCMB Piyasa Katılımcıları Anketi'nin, yurt dışında ise ABD Merkez Bankasının (Fed) faiz kararı ve enflasyon başta olmak üzere yoğun veri gündeminin takip edileceğini belirterek, teknik açıdan BIST 100 endeksinde 11.100 ve 11.200 puanın direnç, 10.900 ve 10.800 puanın destek konumunda olduğunu kaydetti. Bu arada AA Finans'ın beklenti anketine katılan ekonomistler, aralık ayında Türkiye Cumhuriyet Merkez Bankasının (TCMB) politika faizini yüzde 36 seviyesinde sabit tutmasını bekliyor",
+      "content_quality": "article_text",
+      "model_source_context": "Tunahan Kükürt 04 Aralık 2026•Güncelleme: 04 Aralık 2026 BIST 100 endeksi, önceki kapanışa göre 34,26 puan artarken, toplam işlem hacmi 81 milyar lira oldu. Bankacılık endeksi yüzde 2,07 değer kaybederken, holding endeksi yüzde 0,04 değer kazandı. Sektör endeksleri arasında en çok kazandıran yüzde 1,57 ile kimya petrol plastik, en fazla kaybettiren ise yüzde 3,89 ile finansal kiralama faktoring oldu. Küresel piyasalarda, OpenAI’ın son çeyrek için belirlediği gelir hedefinin gerisinde kaldığına ilişkin haberin ardından yapay zeka hisselerinde satışlar öne çıkarken, ABD’de tarım dışı istihdamın kasımda artış beklentisinin aksine 6 bin kişi azalmasıyla ABD tahvil faizleri geriledi. Yurt içinde ise güne düşüşle başlayan ve 10.826,57 puana kadar gerileyen BIST 100 endeksi, bu seviyeden gelen tepki alımlarıyla günü pozitif bir seyirle tamamladı. Analistler, gelecek hafta yurt içinde Türkiye Cumhuriyet Merkez Bankasının (TCMB) faiz kararı başta olmak üzere hazine nakit dengesi, sanayi üretimi, cari işlemler dengesi ve TCMB Piyasa Katılımcıları Anketi'nin, yurt dışında ise ABD Merkez Bankasının (Fed) faiz kararı ve enflasyon başta olmak üzere yoğun veri gündeminin takip edileceğini belirterek, teknik açıdan BIST 100 endeksinde 11.100 ve 11.200 puanın direnç, 10.900 ve 10.800 puanın destek konumunda olduğunu kaydetti. Bu arada AA Finans'ın beklenti anketine katılan ekonomistler, aralık ayında Türkiye Cumhuriyet Merkez Bankasının (TCMB) politika faizini yüzde 36 seviyesinde sabit tutmasını bekliyor",
+      "shorts_hook": "BIST 100'ün 34,26 puan artışı piyasayı canlandırdı",
+      "quality_hook": "BIST 100'ün 34,26 puan artışı piyasayı canlandırdı",
+      "quality_narration": "BIST 100 endeksi, önceki kapanışa göre 34,26 puan artarak günü yükselişle tamamladı. Toplam işlem hacmi 81 milyar lira olarak kaydedildi. Bankacılık endeksi yüzde 2,07 değer kaybederken, kimya petrol plastik sektörü yüzde 1,57 artış gösterdi.",
+      "quality_cta": "Türkiyeden Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "BIST 100 endeksi, önceki kapanışa göre 34,26 puan artarak günü yükselişle tamamladı.",
+        "Toplam işlem hacmi 81 milyar lira olarak kaydedildi.",
+        "Bankacılık endeksi yüzde 2,07 değer kaybederken, kimya petrol plastik sektörü yüzde 1,57 artış gösterdi."
+      ],
+      "youtube_description": "BIST 100 endeksi 34,26 puan yükselerek günü pozitif bitirdi, işlem hacmi 81 milyar lira oldu. Sizce bu yükseliş uzun vadeli bir trend mi?",
+      "visual_query": "stock market rise",
+      "spoken_text": "BIST 100ün 34 virgül 26 puan artışı piyasayı canlandırdı BIST 100 endeksi önceki kapanışa göre 34 virgül 26 puan artarak günü yükselişle tamamladı Toplam işlem hacmi 81 milyar lira olarak kaydedildi Bankacılık endeksi yüzde 2 virgül 07 değer kaybederken kimya petrol plastik sektörü yüzde 1 virgül 57 artış gösterdi Türkiyeden Haber kanalına abone ol",
+      "tts_text": "BIST 100ün 34 virgül 26 puan artışı piyasayı canlandırdı. BIST 100 endeksi önceki kapanışa göre 34 virgül 26 puan artarak günü yükselişle tamamladı. Toplam işlem hacmi 81 milyar lira olarak kaydedildi. Bankacılık endeksi yüzde 2 virgül 07 değer kaybederken kimya petrol plastik sektörü yüzde 1 virgül 57 artış gösterdi. Türkiyeden Haber kanalına abone ol.",
+      "youtube_tags": [
+        "bist100",
+        "hisse senedi",
+        "işlem hacmi",
+        "sektör endeksleri",
+        "ekonomi"
+      ],
+      "youtube_hashtags": "#shorts #ekonomi #borsa",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "generation_mode": "prompt_first_v1",
+      "script": "BIST 100ün 34 virgül 26 puan artışı piyasayı canlandırdı BIST 100 endeksi önceki kapanışa göre 34 virgül 26 puan artarak günü yükselişle tamamladı Toplam işlem hacmi 81 milyar lira olarak kaydedildi Bankacılık endeksi yüzde 2 virgül 07 değer kaybederken kimya petrol plastik sektörü yüzde 1 virgül 57 artış gösterdi Türkiyeden Haber kanalına abone ol"
     }
   ]
 }
