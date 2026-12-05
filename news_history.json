@@ -6573,6 +6573,28 @@
       "audience_bucket": "technology_science",
       "hook_style": "direct_change",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Bakan Bolat: Milli gelir 3. çeyrekte 1.762 trilyon",
+      "summary": "Ticaret Bakanı Ömer Bolat, Türkiye'nin önemli bir imalat, üretim ve tedarik üssü olduğunu belirterek, \"Bunların getirdiği avantajlarla, karşılaştığımız sıcak savaş krizlerinin olumsuz etkilerini, Sayın Cumhurbaşkanı'mızın liderliğinde ekonomimize ve ticaretimize fazla yansıtmamayı başardık\" dedi.",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-bolat-savas-krizlerinin-olumsuz-etkilerini-ekonomimize-fazla-yansitmamayi-basardik-965553.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-05T15:24:00+03:00",
+      "fingerprint": "4cd37f0b47caafbc8ba93748408a15b3c448839b",
+      "viral_score": 99.66,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-05T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/l8lcgx7gBC8",
+      "video_id": "l8lcgx7gBC8",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-05T19:32:21.127545+03:00",
+      "publish_at_utc": "2026-12-05T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Bakan Bolat: Savaş krizlerinin olumsuz etkilerini ekonomimize fazla yansıtmamayı başardık",
+      "resolved_url": "https://www.trthaber.com/haber/gundem/bakan-bolat-savas-krizlerinin-olumsuz-etkilerini-ekonomimize-fazla-yansitmamayi-basardik-965553.html",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question"
     }
   ]
 }
