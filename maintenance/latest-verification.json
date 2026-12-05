@@ -1,19 +1,19 @@
 {
-  "source_run": "47469797727",
-  "verified_at": "2026-12-05T03:13:01.085113+00:00",
+  "source_run": "47541428176",
+  "verified_at": "2026-12-05T16:33:05.067357+00:00",
   "videos": [
     {
       "index": 2,
-      "video_id": "Bq7aHF6eQRo",
-      "youtube_url": "https://youtu.be/Bq7aHF6eQRo",
-      "title": "BIST 100 34,26 puan yükseldi, işlem hacmi 81 milyar lira",
-      "narration": "BIST 100ün 34 virgül 26 puan artışı piyasayı canlandırdı BIST 100 endeksi önceki kapanışa göre 34 virgül 26 puan artarak günü yükselişle tamamladı Toplam işlem hacmi 81 milyar lira olarak kaydedildi Bankacılık endeksi yüzde 2 virgül 07 değer kaybederken kimya petrol plastik sektörü yüzde 1 virgül 57 artış gösterdi Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-05T16:00:00Z",
+      "video_id": "l8lcgx7gBC8",
+      "youtube_url": "https://youtu.be/l8lcgx7gBC8",
+      "title": "Bakan Bolat: Milli gelir 3. çeyrekte 1.762 trilyon",
+      "narration": "Bakan Bolat Türkiyenin milli geliri 3 çeyrekte 1762 trilyon Bakan Bolat Palandöken Ekonomi Forumunda 25 çeyrek boyunca kesintisiz büyüme kaydedildiğini söyledi 2020de 715 milyar dolar olan milli gelir bu yılın üçüncü çeyreğinde 1762 trilyon dolara yükseldi Kişi başı milli gelir yaklaşık 18 bin 500 dolar seviyesine ulaştı Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-05T20:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-05T16:00:00Z",
+        "publishAt": "2026-12-05T20:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,59 +23,26 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 29.966667,
+        "duration": 30.333333,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/Bq7aHF6eQRo.jpg"
-    },
-    {
-      "index": 3,
-      "video_id": "ybNtdf0GHM4",
-      "youtube_url": "https://youtu.be/ybNtdf0GHM4",
-      "title": "TÜME'den 40 Bin Genç Üreticiye AI Çiftlik Projesi",
-      "narration": "AI destekli 40 bin genç çiftçi hedefi açıklandı Karagöz TÜME Vakfı Mütevelli Heyeti Başkanı Haliç Kongre Merkezinde düzenlenen 5 Çiftlik Zirvesinde genç üreticileri AI destekli otonom çiftliklerle destekleme planını açıkladı Plan 40 bin genç üreticinin robot ve yapay zeka odaklı sistemlerle eğitilmesi ve finansman desteği almasını öngörüyor Karagöz bazı işletmelerde hayvan başına günlük 45 kilogram süt verimi elde edildiğini ve bu verimin Avrupa standartlarıyla rekabet edebileceğini vurguladı Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-05T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-05T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 37.933333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/ybNtdf0GHM4.jpg"
+      "preview": "maintenance/previews/l8lcgx7gBC8.jpg"
     }
   ],
   "errors": [],
-  "accepted_count": 2,
-  "processed_count": 2,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
   "generation_errors": [
     {
       "index": 1,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: bakan konusuyor konferans"
-    },
-    {
-      "source": "TCMB, Kasım Ayı Fiyat Gelişmeleri Raporu'nu yayımladı",
-      "stage": "generation",
-      "error": "visual_query yalnızca İngilizce arama kelimeleri içermeli"
     }
   ],
-  "target_count": 3,
+  "target_count": 1,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
