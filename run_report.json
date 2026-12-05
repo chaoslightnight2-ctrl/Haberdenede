@@ -59,7 +59,8 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-05T03:00:02.613791+00:00",
       "source_modified_at": "2026-12-04T20:00:42.533",
-      "run_id": "47469797727"
+      "run_id": "47469797727",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
   "errors": [
@@ -67,6 +68,11 @@
       "index": 1,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: bakan konusuyor konferans"
+    },
+    {
+      "source": "TCMB, Kasım Ayı Fiyat Gelişmeleri Raporu'nu yayımladı",
+      "stage": "generation",
+      "error": "visual_query yalnızca İngilizce arama kelimeleri içermeli"
     }
   ],
   "daily_existing_count": 0

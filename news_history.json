@@ -6571,7 +6571,8 @@
       "resolved_url": "https://www.aa.com.tr/tr/ekonomi/tume-vakfi-mutevelli-heyeti-baskani-karagoz-turkiye-dev-bir-uretim-ulkesi/4148232",
       "source_modified_at": "2026-12-04T20:00:42.533",
       "audience_bucket": "technology_science",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
