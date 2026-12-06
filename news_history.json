@@ -6596,6 +6596,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Türkiye'nin otoyol ağı 3.848 km, 2028'de 4.297 km hedefi",
+      "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Türkiye'de otoyol ağıyla 30 şehre ulaşım imkanı sağlandığını belirterek, \"Ülkemizdeki otoyol uzunluğunu 2028'de 4 bin 297 kilometreye yükseltmeyi hedefliyoruz.\" dedi.",
+      "url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-otoyol-agi-4-bin-kilometreyi-asacak-965538.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-05T13:00:00+03:00",
+      "fingerprint": "1207a423fda759890477b7ca6c68f4ae9bad1d4d",
+      "viral_score": 72.56,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-06T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/MZJDz9qrrtc",
+      "video_id": "MZJDz9qrrtc",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-06T03:06:43.727827+03:00",
+      "publish_at_utc": "2026-12-06T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Türkiye'nin otoyol ağı 4 bin kilometreyi aşacak",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-otoyol-agi-4-bin-kilometreyi-asacak-965538.html",
+      "source_modified_at": "",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change"
     }
   ]
 }

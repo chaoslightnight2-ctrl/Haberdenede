@@ -1,38 +1,37 @@
 {
-  "run_id": "47541428176",
-  "generated_at": "2026-12-05T19:21:06.108422+03:00",
-  "target_count": 1,
+  "run_id": "47585343580",
+  "generated_at": "2026-12-06T03:00:45.765938+03:00",
+  "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
-  "complete": true,
+  "complete": false,
   "videos": [
     {
-      "video_id": "l8lcgx7gBC8",
-      "youtube_url": "https://youtu.be/l8lcgx7gBC8",
-      "publish_at_local": "2026-12-05T23:00:00+03:00",
-      "publish_at_utc": "2026-12-05T20:00:00Z",
+      "video_id": "MZJDz9qrrtc",
+      "youtube_url": "https://youtu.be/MZJDz9qrrtc",
+      "publish_at_local": "2026-12-06T19:00:00+03:00",
+      "publish_at_utc": "2026-12-06T16:00:00Z",
       "upload_status": "api_insert_confirmed",
       "private_recovery": false,
       "index": 2,
-      "title": "Bakan Bolat: Milli gelir 3. çeyrekte 1.762 trilyon",
-      "narration": "Bakan Bolat Türkiyenin milli geliri 3 çeyrekte 1762 trilyon Bakan Bolat Palandöken Ekonomi Forumunda 25 çeyrek boyunca kesintisiz büyüme kaydedildiğini söyledi 2020de 715 milyar dolar olan milli gelir bu yılın üçüncü çeyreğinde 1762 trilyon dolara yükseldi Kişi başı milli gelir yaklaşık 18 bin 500 dolar seviyesine ulaştı Türkiyeden Haber kanalına abone ol",
-      "description": "Bakan Bolat, 3. çeyrekte milli gelirin 1.762 trilyon dolara ulaşmasını duyurdu. Sizce bu büyüme sürdürülebilir mi?",
-      "visual_query": "minister speaking chart",
+      "title": "Türkiye'nin otoyol ağı 3.848 km, 2028'de 4.297 km hedefi",
+      "narration": "Otoyol uzunluğu 3848 kmye ulaştı hedef 9026 km Ulaştırma ve Altyapı Bakanı Uraloğlu 2026 itibarıyla Türkiyenin otoyol uzunluğunun 3848 kilometreye ulaştığını açıkladı Bakan 2028de bu uzunluğun 4297 kilometreye tamamlandığında ise 9026 kilometreye çıkacağını belirtti Şu ana kadar 30 şehir otoyol ağıyla bağlanmış ve 2282 kilometrelik kamu otobanı vatandaşların hizmetinde Türkiyeden Haber kanalına abone ol",
+      "description": "Ulaştırma ve Altyapı Bakanı Uraloğlu, otoyol uzunluğunun 3.848 km'ye ulaştığını ve 2028'de 4.297 km, uzun vadede 9.026 km olacağını duyurdu. Sizce bu yatırımlar ulaşım kalitesini nasıl etkiler?",
+      "visual_query": "highway expansion map",
       "tags": [
-        "ekonomi",
-        "büyüme",
-        "milli gelir",
-        "Bolat",
-        "Türkiye"
+        "otoyol",
+        "ulaşım altyapı",
+        "Uraloğlu",
+        "karayolu projeleri",
+        "Türkiye yolları"
       ],
       "video_path": "output/short_2.mp4",
-      "source_headline": "Bakan Bolat: Savaş krizlerinin olumsuz etkilerini ekonomimize fazla yansıtmamayı başardık",
-      "audience_bucket": "economy_life",
-      "hook_style": "concrete_question",
-      "source_checked_at": "2026-12-05T16:21:47.656617+00:00",
+      "source_headline": "Türkiye'nin otoyol ağı 4 bin kilometreyi aşacak",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-06T00:01:30.741213+00:00",
       "source_modified_at": "",
-      "run_id": "47541428176",
-      "processing_status": "readback_scope_unavailable"
+      "run_id": "47585343580"
     }
   ],
   "errors": [
@@ -42,5 +41,5 @@
       "error": "No described asset matches scene 0: bakan konusuyor konferans"
     }
   ],
-  "daily_existing_count": 2
+  "daily_existing_count": 0
 }
