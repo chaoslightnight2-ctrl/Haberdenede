@@ -59,6 +59,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-06T00:06:46.860141+00:00",
       "source_modified_at": "",
+      "run_id": "47585343580",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "wM-9yqYU-mw",
+      "youtube_url": "https://youtu.be/wM-9yqYU-mw",
+      "publish_at_local": "2026-12-06T23:00:00+03:00",
+      "publish_at_utc": "2026-12-06T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 4,
+      "title": "İstanbul Valisi Gül, kar yağışı uyarısı yaptı; okullar tatil?",
+      "narration": "İstanbulda kar ve yoğun yağmur bekleniyor okullar risk altında İstanbul Valiliği yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı beklendiğini duyurdu Vali Davut Gül okulların tatil olup olmayacağının yarın netleşeceğini ve zorunlu olmadıkça trafiğe çıkılmamasını önerdi Meteoroloji pazar günü yağış miktarının metrekareye 15 30 kg olacağını ve sıcaklıkların 0 6 C arasında seyredeceğini bildirdi Türkiyeden Haber kanalına abone ol",
+      "description": "İstanbul’da kar ve yoğun yağmur bekleniyor, Vali Gül okulları yarın tatil edebileceğini söyledi. Siz de bu hava koşullarında dışarı çıkmayı düşünüyor musunuz?",
+      "visual_query": "snow rain school",
+      "tags": [
+        "İstanbul",
+        "kar yağışı",
+        "hava durumu",
+        "okul tatili",
+        "trafik uyarısı"
+      ],
+      "video_path": "output/short_4.mp4",
+      "source_headline": "İstanbul'da kar alarmı! Okullar tatil olacak mı? Vali Gül'den açıklama",
+      "audience_bucket": "health_education",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-06T00:11:01.627951+00:00",
+      "source_modified_at": "",
       "run_id": "47585343580"
     }
   ],
