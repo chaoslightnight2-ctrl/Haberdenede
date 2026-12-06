@@ -6617,7 +6617,30 @@
       "resolved_url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-otoyol-agi-4-bin-kilometreyi-asacak-965538.html",
       "source_modified_at": "",
       "audience_bucket": "transport_cities",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "TCMB, son faiz kararını Perşembe 14:00'te açıklayacak",
+      "summary": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının TCMB faiz kararına çevrilirken, perşembe günü açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında TCMB'nin politika faizini yüzde 36 seviyesinde sabit tutmasını bekliyor.",
+      "url": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-persembe-gunu-aciklanacak-965529.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-05T12:15:00+03:00",
+      "fingerprint": "6fbc6badcfe3fcde9d236bff6d673c6def73e95d",
+      "viral_score": 69.36,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-06T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/nFsK7PCptzg",
+      "video_id": "nFsK7PCptzg",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-06T03:10:58.140006+03:00",
+      "publish_at_utc": "2026-12-06T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Yılın son faiz kararı perşembe günü açıklanacak",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-persembe-gunu-aciklanacak-965529.html",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question"
     }
   ]
 }

@@ -31,6 +31,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-06T00:01:30.741213+00:00",
       "source_modified_at": "",
+      "run_id": "47585343580",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "nFsK7PCptzg",
+      "youtube_url": "https://youtu.be/nFsK7PCptzg",
+      "publish_at_local": "2026-12-06T21:00:00+03:00",
+      "publish_at_utc": "2026-12-06T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 3,
+      "title": "TCMB, son faiz kararını Perşembe 14:00'te açıklayacak",
+      "narration": "TCMB yıl sonu faiz kararını Perşembe duyuracak TCMB Başkanı Fatih Karahan yıl sonu faiz kararını Perşembe saat 14 virgül 00te açıklayacak Ekim ayında bir hafta vadeli repo faizi bir puan düşürülerek yüzde 36ya çekilmişti Ekonomist anketinde 19 uzman faiz oranının sabit kalacağını bir uzman ise yüzde 35e düşürülmesini öngörüyor Türkiyeden Haber kanalına abone ol",
+      "description": "TCMB, yıl sonu faiz kararını Perşembe 14:00'te açıklayacak. Bu karar ekonomiyi nasıl yönlendirecek?",
+      "visual_query": "centralbank meeting announcement",
+      "tags": [
+        "faiz kararı",
+        "TCMB",
+        "repo faizi",
+        "ekonomi",
+        "para politikası"
+      ],
+      "video_path": "output/short_3.mp4",
+      "source_headline": "Yılın son faiz kararı perşembe günü açıklanacak",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-06T00:06:46.860141+00:00",
+      "source_modified_at": "",
       "run_id": "47585343580"
     }
   ],
