@@ -148,7 +148,62 @@
       "audience_bucket": "economy_life",
       "hook_style": "concrete_question",
       "generation_mode": "prompt_first_v1",
-      "script": "TCMB yıl sonu faiz kararını Perşembe duyuracak TCMB Başkanı Fatih Karahan yıl sonu faiz kararını Perşembe saat 14 virgül 00te açıklayacak Ekim ayında bir hafta vadeli repo faizi bir puan düşürülerek yüzde 36ya çekilmişti Ekonomist anketinde 19 uzman faiz oranının sabit kalacağını bir uzman ise yüzde 35e düşürülmesini öngörüyor Türkiyeden Haber kanalına abone ol"
+      "script": "TCMB yıl sonu faiz kararını Perşembe duyuracak TCMB Başkanı Fatih Karahan yıl sonu faiz kararını Perşembe saat 14 virgül 00te açıklayacak Ekim ayında bir hafta vadeli repo faizi bir puan düşürülerek yüzde 36ya çekilmişti Ekonomist anketinde 19 uzman faiz oranının sabit kalacağını bir uzman ise yüzde 35e düşürülmesini öngörüyor Türkiyeden Haber kanalına abone ol",
+      "scheduled_slot": "21:00",
+      "audio_path": "output/voiceover_3.mp3",
+      "background_path": "output/background_3.mp4",
+      "video_path": "output/short_3.mp4",
+      "video_id": "nFsK7PCptzg",
+      "youtube_url": "https://youtu.be/nFsK7PCptzg",
+      "publish_at_local": "2026-12-06T21:00:00+03:00",
+      "publish_at_utc": "2026-12-06T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false
+    },
+    {
+      "title": "İstanbul Valisi Gül, kar yağışı uyarısı yaptı; okullar tatil?",
+      "summary": "İstanbul'da kar alarmı! Okullar tatil olacak mı? Vali Gül'den açıklama Milliyet",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOelhycThKb1hhQlNKQmVXMFV0cTR5bExpeU5tWGRuUzJlbnh2YjJvT0UwVnlCMmYtV21mM01aUXZ2RE92M2FsV2x2Tk84bTZhemg4eVVUd3p1MkRTblVhY0lIem5mV1EzdFB5ZFAwTmtjTFNabTVkYUhQVVdRVlh2cWNuU0J4N1NQRUszNll2aGtwQXBHSm45RG1WRm90YkpTRHZqQ2xjVVJieFByUUE?oc=5",
+      "query": "Türkiye son dakika haberleri",
+      "source": "Google News RSS",
+      "published_at": "2026-12-05T21:22:00+03:00",
+      "fingerprint": "02cab1b7e86f96eff5920cf7a29970cc45bc4755",
+      "viral_score": 49.95,
+      "topic_bucket": "ulaşım_şehir",
+      "source_name": "milliyet",
+      "resolved_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOelhycThKb1hhQlNKQmVXMFV0cTR5bExpeU5tWGRuUzJlbnh2YjJvT0UwVnlCMmYtV21mM01aUXZ2RE92M2FsV2x2Tk84bTZhemg4eVVUd3p1MkRTblVhY0lIem5mV1EzdFB5ZFAwTmtjTFNabTVkYUhQVVdRVlh2cWNuU0J4N1NQRUszNll2aGtwQXBHSm45RG1WRm90YkpTRHZqQ2xjVVJieFByUUE?oc=5&hl=tr&gl=TR&ceid=TR:tr",
+      "source_headline": "İstanbul'da kar alarmı! Okullar tatil olacak mı? Vali Gül'den açıklama",
+      "source_modified_at": "",
+      "source_checked_at": "2026-12-06T00:11:01.627951+00:00",
+      "article_score": 122,
+      "article_text": "İstanbul Valiliği, kentte bugün soğuk ve yağışlı havanın etkili olmasının beklendiğini, yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı görüleceğini bildirdi. Valiliğin sosyal medya hesabından yapılan açıklamada, Meteoroloji Genel Müdürlüğünün değerlendirmelerine göre, İstanbul'un pazar gününden itibaren soğuk ve yağışlı havanın etkisi altına gireceği belirtildi Pazar günü sabah saatlerinden itibaren etkili olması beklenen yağışların yer yer kuvvetli yağmur ve sağanak şeklinde görüleceği aktarılan açıklamada, yağış miktarının metrekareye 15 ila 30 kilogram arasında olmasının tahmin edildiği kaydedildi YÜKSEK KESİMLERDE KAR BEKLENİYOR Açıklamada, öğle saatlerinden itibaren hava sıcaklıklarının düşmesiyle özellikle yüksek kesimler başta olmak üzere, İstanbul'un kuzey kesimlerinde karla karışık yağmur ve yer yer kar yağışı beklendiği ifade edildi. Soğuk ve yağışlı havanın 7 Aralık Pazartesi günü de etkisini sürdüreceği, yağışların ağırlıklı olarak karla karışık yağmur, yüksek kesimlerde ise kar şeklinde görüleceği belirtilen açıklamada, 8 Aralık Salı günü yağışların öğle saatlerine kadar devam etmesinin öngörüldüğü bildirildi Açıklamada, bu süreçte hava sıcaklıklarının kent genelinde 0 ila 6 derece arasında seyredeceği aktarılarak gece ve sabah saatlerinde ise bazı bölgelerde sıfırın altında 1 dereceye kadar düşebileceğinin tahmin edildiği kaydedildi KUVVETLİ YAĞIŞ, SEL VE SU BASKINI UYARISI Rüzgarın kuzey ve kuzeydoğu yönlerden kuvvetli, zaman zaman fırtına şeklinde saatte 50 ila 70 kilometre hızla esmesinin beklendiği vurgulanan açıklamada, kuvvetli yağış ve rüzgarın yanı sıra yüksek kesimlerde beklenen kar yağışı nedeniyle, sel ve su baskını, tipi, ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı vatandaşların dikkatli ve tedbirli olması istendi. Açıklamada, özellikle sürücülerin kış şartlarına uygun tedbirleri alması, zorunlu olmadıkça olumsuz hava koşullarında trafiğe çıkmaması ve yetkili kurumların uyarılarını takip etmesi gerektiği kaydedildi VALİ GÜL DUYURDU: OKULLAR TATİL OLACAK MI? İstanbul Valisi Davut Gül \"Okulların tatil olup olmayacağı yarın belli olacak. Zorunlu olmadıkça trafiğe çıkılmamasını öneriyoruz. Su baskını riski var, önlemlerimizi alıyoruz.\" dedi. CNN Türk canlı yayınında Hakan Çelik'in sunduğu Hafta Sonu programına konuşan Vali Gül burada da \"Kar yağma ihtimali olduğunda tatili de düşüneceğiz. Aslında İstanbul'da yağan 5-10 santim Anadolu'da yağsa hiçbirşey farketmez. Ama İstanbul'da 5 santim yağsa bile trafiği aksamasına sebep oluyor. O açıdan evlatlarımızın sıkıntı çekmemesi için tatil gündemimize gelebilir ama şuan öyle bir şey yok.\" ifadelerini kullandı",
+      "content_quality": "article_text",
+      "model_source_context": "İstanbul Valiliği, kentte bugün soğuk ve yağışlı havanın etkili olmasının beklendiğini, yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı görüleceğini bildirdi. Valiliğin sosyal medya hesabından yapılan açıklamada, Meteoroloji Genel Müdürlüğünün değerlendirmelerine göre, İstanbul'un pazar gününden itibaren soğuk ve yağışlı havanın etkisi altına gireceği belirtildi Pazar günü sabah saatlerinden itibaren etkili olması beklenen yağışların yer yer kuvvetli yağmur ve sağanak şeklinde görüleceği aktarılan açıklamada, yağış miktarının metrekareye 15 ila 30 kilogram arasında olmasının tahmin edildiği kaydedildi YÜKSEK KESİMLERDE KAR BEKLENİYOR Açıklamada, öğle saatlerinden itibaren hava sıcaklıklarının düşmesiyle özellikle yüksek kesimler başta olmak üzere, İstanbul'un kuzey kesimlerinde karla karışık yağmur ve yer yer kar yağışı beklendiği ifade edildi. Soğuk ve yağışlı havanın 7 Aralık Pazartesi günü de etkisini sürdüreceği, yağışların ağırlıklı olarak karla karışık yağmur, yüksek kesimlerde ise kar şeklinde görüleceği belirtilen açıklamada, 8 Aralık Salı günü yağışların öğle saatlerine kadar devam etmesinin öngörüldüğü bildirildi Açıklamada, bu süreçte hava sıcaklıklarının kent genelinde 0 ila 6 derece arasında seyredeceği aktarılarak gece ve sabah saatlerinde ise bazı bölgelerde sıfırın altında 1 dereceye kadar düşebileceğinin tahmin edildiği kaydedildi KUVVETLİ YAĞIŞ, SEL VE SU BASKINI UYARISI Rüzgarın kuzey ve kuzeydoğu yönlerden kuvvetli, zaman zaman fırtına şeklinde saatte 50 ila 70 kilometre hızla esmesinin beklendiği vurgulanan açıklamada, kuvvetli yağış ve rüzgarın yanı sıra yüksek kesimlerde beklenen kar yağışı nedeniyle, sel ve su baskını, tipi, ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı vatandaşların dikkatli ve tedbirli olması istendi. Açıklamada, özellikle sürücülerin kış şartlarına uygun tedbirleri alması, zorunlu olmadıkça olumsuz hava koşullarında trafiğe çıkmaması ve yetkili kurumların uyarılarını takip etmesi gerektiği kaydedildi VALİ GÜL DUYURDU: OKULLAR TATİL OLACAK MI? İstanbul Valisi Davut Gül \"Okulların tatil olup olmayacağı yarın belli olacak. Zorunlu olmadıkça trafiğe çıkılmamasını öneriyoruz. Su baskını riski var, önlemlerimizi alıyoruz.\" dedi. CNN Türk canlı yayınında Hakan Çelik'in sunduğu Hafta Sonu programına konuşan Vali Gül burada da \"Kar yağma ihtimali olduğunda tatili de düşüneceğiz. Aslında İstanbul'da yağan 5-10 santim Anadolu'da yağsa hiçbirşey farketmez. Ama İstanbul'da 5 santim yağsa bile trafiği aksamasına sebep oluyor. O açıdan evlatlarımızın sıkıntı çekmemesi için tatil gündemimize gelebilir ama şuan öyle bir şey yok.\" ifadelerini kullandı",
+      "shorts_hook": "İstanbul’da kar ve yoğun yağmur bekleniyor, okullar risk altında",
+      "quality_hook": "İstanbul’da kar ve yoğun yağmur bekleniyor, okullar risk altında",
+      "quality_narration": "İstanbul Valiliği, yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı beklendiğini duyurdu. Vali Davut Gül, okulların tatil olup olmayacağının yarın netleşeceğini ve zorunlu olmadıkça trafiğe çıkılmamasını önerdi. Meteoroloji, pazar günü yağış miktarının metrekareye 15‑30 kg olacağını ve sıcaklıkların 0‑6 °C arasında seyredeceğini bildirdi.",
+      "quality_cta": "Türkiyeden Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "İstanbul Valiliği, yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı beklendiğini duyurdu.",
+        "Vali Davut Gül, okulların tatil olup olmayacağının yarın netleşeceğini ve zorunlu olmadıkça trafiğe çıkılmamasını önerdi.",
+        "Meteoroloji, pazar günü yağış miktarının metrekareye 15‑30 kg olacağını ve sıcaklıkların 0‑6 °C arasında seyredeceğini bildirdi."
+      ],
+      "youtube_description": "İstanbul’da kar ve yoğun yağmur bekleniyor, Vali Gül okulları yarın tatil edebileceğini söyledi. Siz de bu hava koşullarında dışarı çıkmayı düşünüyor musunuz?",
+      "visual_query": "snow rain school",
+      "spoken_text": "İstanbulda kar ve yoğun yağmur bekleniyor okullar risk altında İstanbul Valiliği yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı beklendiğini duyurdu Vali Davut Gül okulların tatil olup olmayacağının yarın netleşeceğini ve zorunlu olmadıkça trafiğe çıkılmamasını önerdi Meteoroloji pazar günü yağış miktarının metrekareye 15 30 kg olacağını ve sıcaklıkların 0 6 C arasında seyredeceğini bildirdi Türkiyeden Haber kanalına abone ol",
+      "tts_text": "İstanbulda kar ve yoğun yağmur bekleniyor okullar risk altında. İstanbul Valiliği yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı beklendiğini duyurdu. Vali Davut Gül okulların tatil olup olmayacağının yarın netleşeceğini ve zorunlu olmadıkça trafiğe çıkılmamasını önerdi. Meteoroloji pazar günü yağış miktarının metrekareye 15 30 kg olacağını ve sıcaklıkların 0 6 C arasında seyredeceğini bildirdi. Türkiyeden Haber kanalına abone ol.",
+      "youtube_tags": [
+        "İstanbul",
+        "kar yağışı",
+        "hava durumu",
+        "okul tatili",
+        "trafik uyarısı"
+      ],
+      "youtube_hashtags": "#shorts #İstanbul #HavaDurumu",
+      "audience_bucket": "health_education",
+      "hook_style": "direct_change",
+      "generation_mode": "prompt_first_v1",
+      "script": "İstanbulda kar ve yoğun yağmur bekleniyor okullar risk altında İstanbul Valiliği yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı beklendiğini duyurdu Vali Davut Gül okulların tatil olup olmayacağının yarın netleşeceğini ve zorunlu olmadıkça trafiğe çıkılmamasını önerdi Meteoroloji pazar günü yağış miktarının metrekareye 15 30 kg olacağını ve sıcaklıkların 0 6 C arasında seyredeceğini bildirdi Türkiyeden Haber kanalına abone ol"
     }
   ]
 }
