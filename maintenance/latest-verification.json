@@ -1,13 +1,13 @@
 {
-  "source_run": "47672476717",
-  "verified_at": "2026-12-06T16:22:25.929706+00:00",
+  "source_run": "47720737447",
+  "verified_at": "2026-12-07T00:24:53.548824+00:00",
   "videos": [],
   "errors": [],
   "accepted_count": 0,
   "processed_count": 0,
-  "complete": true,
+  "complete": false,
   "generation_errors": [],
-  "target_count": 0,
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
