@@ -45,7 +45,54 @@
       "audience_bucket": "economy_life",
       "hook_style": "concrete_question",
       "generation_mode": "prompt_first_v1",
-      "script": "Yıl sonu faiz kararı bugün açıklanıyor TCMB Başkanı Fatih Karahan liderliğindeki kurul yılın son faiz kararını belirleyecek Karar toplantı sonrası aynı gün saat 14 00te gerekçesiyle birlikte açıklanacak Ekonomist anketine göre çoğu uzman faiz oranının yüzde 36da sabit kalacağını öngörüyor Türkiyeden Haber kanalına abone ol"
+      "script": "Yıl sonu faiz kararı bugün açıklanıyor TCMB Başkanı Fatih Karahan liderliğindeki kurul yılın son faiz kararını belirleyecek Karar toplantı sonrası aynı gün saat 14 00te gerekçesiyle birlikte açıklanacak Ekonomist anketine göre çoğu uzman faiz oranının yüzde 36da sabit kalacağını öngörüyor Türkiyeden Haber kanalına abone ol",
+      "scheduled_slot": "19:00"
+    },
+    {
+      "title": "Riva TFF Tesislerine Zorla Giren 58 Kişi Gözaltı",
+      "summary": "Türkiye Futbol Federasyonunun TFF Riva'daki Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesislerine zorla giren 58 kişi gözaltına alındı.",
+      "url": "https://www.trthaber.com/haber/turkiye/tffnin-rivadaki-tesislerine-zorla-giren-58-kisi-gozaltina-alindi-965871.html",
+      "source": "TRT Haber",
+      "source_name": "",
+      "query": "TRT Haber",
+      "published_at": "2026-12-08T19:21:00+03:00",
+      "fingerprint": "3224da670b63887263ac952c6663a97a738a9c19",
+      "direct_source": true,
+      "viral_score": 61.05,
+      "topic_bucket": "adliye_toplum",
+      "resolved_url": "https://www.trthaber.com/haber/turkiye/tffnin-rivadaki-tesislerine-zorla-giren-58-kisi-gozaltina-alindi-965871.html",
+      "source_headline": "TFF'nin Riva'daki tesislerine zorla giren 58 kişi gözaltına alındı",
+      "source_modified_at": "",
+      "source_checked_at": "2026-12-09T05:32:26.659536+00:00",
+      "article_score": 63,
+      "article_text": "İstanbul Emniyet Müdürlüğü Spor Şube Müdürlüğü ve Beykoz İlçe Emniyet Müdürlüğü ekipleri, Riva Caddesi'nde bulunan TFF tesislerine bir grup taraftarın zorla girdikten sonra meşale yaktıkları ve pankart açarak basın açıklaması yaptıklarının belirlenmesi üzerine olay yerine gitti Ekipler, taraftar grubunun söz konusu adrese geldiği 2 otobüsü ve 1 binek aracı tesisten uzaklaştırdı Görevlilerin de darbedildiğinin belirlenmesi üzerine ekipler, olaya karıştığı tespit edilen 58 kişiyi gözaltına aldı Konuyla ilgili yakalanan kişiler hakkında \"6222 Sayılı Kanun'a muhalefet\" ile \"iş yeri ve konut dokunulmazlığının ihlali\" suçlarından soruşturma açılırken, darp olayına karışan şüpheliler \"kasten yaralama\" suçundan adli makamlara sevk edilecek TFF'den yapılan açıklamada, bugün öğle saatlerinde Türk futbolunun sağduyu iklimine hiç yakışmayan, spor kültürüyle bağdaşmayan üzücü bir eylem gerçekleştirildiği kaydedilerek, \"TFF Riva Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesislerimizin içine izinsiz şekilde giren bir grup fanatik olay çıkarmış ve personelimize fiziksel saldırıda bulunmuştur.\" ifadeleri kullanılmıştı Açıklamada, Nesine 2. Lig'deki Sakaryaspor-İnegölspor maçının ardından tartışılan pozisyonlara ilişkin ilgili süreçlerin kurullar tarafından yakından takip edildiği vurgulanarak, \"Yaşanan bu olayı şiddetle kınıyor, konunun takipçisi olacağımızı kamuoyunun bilgisine sunuyoruz. Kısa sürede olay yerine intikal ederek olayları büyümeden kontrol altına alan emniyet teşkilatımıza da ayrıca teşekkür ediyoruz.\" denilmişti",
+      "content_quality": "article_text",
+      "model_source_context": "İstanbul Emniyet Müdürlüğü Spor Şube Müdürlüğü ve Beykoz İlçe Emniyet Müdürlüğü ekipleri, Riva Caddesi'nde bulunan TFF tesislerine bir grup taraftarın zorla girdikten sonra meşale yaktıkları ve pankart açarak basın açıklaması yaptıklarının belirlenmesi üzerine olay yerine gitti Ekipler, taraftar grubunun söz konusu adrese geldiği 2 otobüsü ve 1 binek aracı tesisten uzaklaştırdı Görevlilerin de darbedildiğinin belirlenmesi üzerine ekipler, olaya karıştığı tespit edilen 58 kişiyi gözaltına aldı Konuyla ilgili yakalanan kişiler hakkında \"6222 Sayılı Kanun'a muhalefet\" ile \"iş yeri ve konut dokunulmazlığının ihlali\" suçlarından soruşturma açılırken, darp olayına karışan şüpheliler \"kasten yaralama\" suçundan adli makamlara sevk edilecek TFF'den yapılan açıklamada, bugün öğle saatlerinde Türk futbolunun sağduyu iklimine hiç yakışmayan, spor kültürüyle bağdaşmayan üzücü bir eylem gerçekleştirildiği kaydedilerek, \"TFF Riva Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesislerimizin içine izinsiz şekilde giren bir grup fanatik olay çıkarmış ve personelimize fiziksel saldırıda bulunmuştur.\" ifadeleri kullanılmıştı Açıklamada, Nesine 2. Lig'deki Sakaryaspor-İnegölspor maçının ardından tartışılan pozisyonlara ilişkin ilgili süreçlerin kurullar tarafından yakından takip edildiği vurgulanarak, \"Yaşanan bu olayı şiddetle kınıyor, konunun takipçisi olacağımızı kamuoyunun bilgisine sunuyoruz. Kısa sürede olay yerine intikal ederek olayları büyümeden kontrol altına alan emniyet teşkilatımıza da ayrıca teşekkür ediyoruz.\" denilmişti",
+      "shorts_hook": "Riva TFF tesislerine zorla giren 58 kişi gözaltında",
+      "quality_hook": "Riva TFF tesislerine zorla giren 58 kişi gözaltında",
+      "quality_narration": "İstanbul Emniyet Müdürlüğü ekipleri, Riva'daki TFF tesislerine zorla giren 58 kişiyi gözaltına aldı. Olay yerinden iki otobüs ve bir binek araç uzaklaştırıldı. Gözaltına alınanlar, 6222 sayılı kanuna muhalefet ve iş yeri dokunulmazlığının ihlali suçlamalarıyla soruşturulurken, darp yapanlar kasten yaralama suçundan adli makamlara sevk edilecek.",
+      "quality_cta": "Türkiyeden Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "İstanbul Emniyet Müdürlüğü ekipleri, Riva'daki TFF tesislerine zorla giren 58 kişiyi gözaltına aldı.",
+        "Olay yerinden iki otobüs ve bir binek araç uzaklaştırıldı.",
+        "Gözaltına alınanlar, 6222 sayılı kanuna muhalefet ve iş yeri dokunulmazlığının ihlali suçlamalarıyla soruşturulurken, darp yapanlar kasten yaralama suçundan adli makamlara sevk edilecek."
+      ],
+      "youtube_description": "Riva'daki TFF tesislerine izinsiz giren taraftarların 58'i gözaltına alındı. Bu tür şiddet olaylarının önlenmesi için ne gibi önlemler alınmalı?",
+      "visual_query": "police arrest fans",
+      "spoken_text": "Riva TFF tesislerine zorla giren 58 kişi gözaltında İstanbul Emniyet Müdürlüğü ekipleri Rivadaki TFF tesislerine zorla giren 58 kişiyi gözaltına aldı Olay yerinden iki otobüs ve bir binek araç uzaklaştırıldı Gözaltına alınanlar 6222 sayılı kanuna muhalefet ve iş yeri dokunulmazlığının ihlali suçlamalarıyla soruşturulurken darp yapanlar kasten yaralama suçundan adli makamlara sevk edilecek Türkiyeden Haber kanalına abone ol",
+      "tts_text": "Riva TFF tesislerine zorla giren 58 kişi gözaltında. İstanbul Emniyet Müdürlüğü ekipleri Rivadaki TFF tesislerine zorla giren 58 kişiyi gözaltına aldı. Olay yerinden iki otobüs ve bir binek araç uzaklaştırıldı. Gözaltına alınanlar 6222 sayılı kanuna muhalefet ve iş yeri dokunulmazlığının ihlali suçlamalarıyla soruşturulurken darp yapanlar kasten yaralama suçundan adli makamlara sevk edilecek. Türkiyeden Haber kanalına abone ol.",
+      "youtube_tags": [
+        "Riva",
+        "TFF",
+        "gözaltı",
+        "taraftar",
+        "spor"
+      ],
+      "youtube_hashtags": "#shorts #spor #güvenlik",
+      "audience_bucket": "other",
+      "hook_style": "concrete_question",
+      "generation_mode": "prompt_first_v1",
+      "script": "Riva TFF tesislerine zorla giren 58 kişi gözaltında İstanbul Emniyet Müdürlüğü ekipleri Rivadaki TFF tesislerine zorla giren 58 kişiyi gözaltına aldı Olay yerinden iki otobüs ve bir binek araç uzaklaştırıldı Gözaltına alınanlar 6222 sayılı kanuna muhalefet ve iş yeri dokunulmazlığının ihlali suçlamalarıyla soruşturulurken darp yapanlar kasten yaralama suçundan adli makamlara sevk edilecek Türkiyeden Haber kanalına abone ol"
     }
   ]
 }
