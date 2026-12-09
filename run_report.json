@@ -31,6 +31,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-09T05:32:26.659536+00:00",
       "source_modified_at": "",
+      "run_id": "48235884351",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "xhcv1vW5Pgs",
+      "youtube_url": "https://youtu.be/xhcv1vW5Pgs",
+      "publish_at_local": "2026-12-09T21:00:00+03:00",
+      "publish_at_utc": "2026-12-09T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 3,
+      "title": "Mevlânâ’nın 753. Vuslat Yıldönümünde Âyine Sergisi Açıldı",
+      "narration": "Mevlânânın gönül dünyası Âyine Sergisiyle buluştu Mevlânânın 753 Vuslat Yıldönümü kapsamında Âyine Sergisi açıldı Sergide Öğr Gör Gülşah Köseoğlunun tezhip minyatür ve suluboya eserleri sergilendi Bakan Yardımcısı Dr Coşkun Yılmaz da açılışa katıldı Türkiyeden Haber kanalına abone ol",
+      "description": "Mevlânâ’nın 753. yıldönümünde düzenlenen Âyine Sergisi, geleneksel Türk sanatlarını modern bir bakışla birleştiriyor. Siz de bu eşsiz buluşmayı deneyimlemek ister misiniz?",
+      "visual_query": "art exhibition opening",
+      "tags": [
+        "Mevlânâ",
+        "Âyine Sergisi",
+        "tezhip",
+        "minyatür",
+        "suluboya"
+      ],
+      "video_path": "output/short_3.mp4",
+      "source_headline": "Gazze’den İstanbul’a müzik yolculuğu",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-09T05:45:07.670907+00:00",
+      "source_modified_at": "",
       "run_id": "48235884351"
     }
   ],
