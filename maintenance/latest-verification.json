@@ -1,12 +1,81 @@
 {
-  "source_run": "48142675104",
-  "verified_at": "2026-12-08T20:08:51.503722+00:00",
-  "videos": [],
+  "source_run": "48235884351",
+  "verified_at": "2026-12-09T05:51:12.610940+00:00",
+  "videos": [
+    {
+      "index": 2,
+      "video_id": "FToAQIAp_b8",
+      "youtube_url": "https://youtu.be/FToAQIAp_b8",
+      "title": "Riva TFF Tesislerine Zorla Giren 58 Kişi Gözaltı",
+      "narration": "Riva TFF tesislerine zorla giren 58 kişi gözaltında İstanbul Emniyet Müdürlüğü ekipleri Rivadaki TFF tesislerine zorla giren 58 kişiyi gözaltına aldı Olay yerinden iki otobüs ve bir binek araç uzaklaştırıldı Gözaltına alınanlar 6222 sayılı kanuna muhalefet ve iş yeri dokunulmazlığının ihlali suçlamalarıyla soruşturulurken darp yapanlar kasten yaralama suçundan adli makamlara sevk edilecek Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-09T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-09T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 34.033333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/FToAQIAp_b8.jpg"
+    },
+    {
+      "index": 3,
+      "video_id": "xhcv1vW5Pgs",
+      "youtube_url": "https://youtu.be/xhcv1vW5Pgs",
+      "title": "Mevlânâ’nın 753. Vuslat Yıldönümünde Âyine Sergisi Açıldı",
+      "narration": "Mevlânânın gönül dünyası Âyine Sergisiyle buluştu Mevlânânın 753 Vuslat Yıldönümü kapsamında Âyine Sergisi açıldı Sergide Öğr Gör Gülşah Köseoğlunun tezhip minyatür ve suluboya eserleri sergilendi Bakan Yardımcısı Dr Coşkun Yılmaz da açılışa katıldı Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-09T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-09T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 24.6,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/xhcv1vW5Pgs.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 2,
+  "processed_count": 2,
   "complete": false,
-  "generation_errors": [],
+  "generation_errors": [
+    {
+      "index": 1,
+      "stage": "render_or_upload",
+      "error": "No described asset matches scene 0: central bank announces interest"
+    },
+    {
+      "source": "Çarpışmanın etkisiyle savrulan otomobil refüjü aşıp devrildi",
+      "stage": "generation",
+      "error": "Updated publisher article unavailable; stale RSS cannot replace it"
+    }
+  ],
+  "public_listing_error": "HTTPError",
   "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
