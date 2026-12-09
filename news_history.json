@@ -6711,6 +6711,28 @@
       "audience_bucket": "transport_cities",
       "hook_style": "direct_change",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "90 Yaşındaki Bestekar Erol Sayan'ın Cenazesi",
+      "summary": "Türk sanat müziğinin önemli bestekarlarından, tanburi ve müzik eğitimcisi Erol Sayan, İstanbul'da Marmara Üniversitesi İlahiyat Fakültesi Camisi'nde düzenlenen cenaze töreniyle son yolculuğuna uğurlandı.",
+      "url": "https://www.trthaber.com/haber/turkiye/usta-bestekar-erol-sayan-son-yolculuguna-ugurlandi-965982.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-09T15:38:00+03:00",
+      "fingerprint": "1daebefc100a02f405cf1f8330fb30c9200c7e0d",
+      "viral_score": 55.32,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-10T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/zmyf08t61zU",
+      "video_id": "zmyf08t61zU",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-10T01:41:54.705180+03:00",
+      "publish_at_utc": "2026-12-10T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Usta bestekar Erol Sayan son yolculuğuna uğurlandı",
+      "resolved_url": "https://www.trthaber.com/haber/turkiye/usta-bestekar-erol-sayan-son-yolculuguna-ugurlandi-965982.html",
+      "source_modified_at": "",
+      "audience_bucket": "transport_cities",
+      "hook_style": "concrete_question"
     }
   ]
 }
