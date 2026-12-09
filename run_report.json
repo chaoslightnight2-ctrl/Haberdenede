@@ -59,7 +59,8 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-09T05:45:07.670907+00:00",
       "source_modified_at": "",
-      "run_id": "48235884351"
+      "run_id": "48235884351",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
   "errors": [
@@ -67,6 +68,11 @@
       "index": 1,
       "stage": "render_or_upload",
       "error": "No described asset matches scene 0: central bank announces interest"
+    },
+    {
+      "source": "Çarpışmanın etkisiyle savrulan otomobil refüjü aşıp devrildi",
+      "stage": "generation",
+      "error": "Updated publisher article unavailable; stale RSS cannot replace it"
     }
   ],
   "daily_existing_count": 0

@@ -6709,7 +6709,8 @@
       "resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85TkZObXlIYloyYnhRQnZNV2dJcFRUN1pmbzB2aWlMRU11MWdCLUM4c0xqOElQSmV4T3VJM25TRmpSOGhDalJUY19TYThCY2QxdHJXNnJNa2VObHhSbW1zMG9CeW5QTktjZzkwVklsQkNkWlFmS0VPd1MwUmE0eG8?oc=5&hl=tr&gl=TR&ceid=TR:tr",
       "source_modified_at": "",
       "audience_bucket": "transport_cities",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
