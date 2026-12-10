@@ -1,39 +1,10 @@
 {
-  "source_run": "48419855157",
-  "verified_at": "2026-12-09T22:59:54.121807+00:00",
-  "videos": [
-    {
-      "index": 3,
-      "video_id": "zmyf08t61zU",
-      "youtube_url": "https://youtu.be/zmyf08t61zU",
-      "title": "90 Yaşındaki Bestekar Erol Sayan'ın Cenazesi",
-      "narration": "Bestekar Erol Sayanın son vedası sanat dünyasını sarstı 90 yaşında hayatını kaybeden bestekar Erol Sayanın cenazesi ailesi ve sanat camiasından çok sayıda isim katıldı Kültür ve Turizm Bakan Yardımcısı Coşkun Yılmaz Sayanın Türk müzik tarihindeki öncü rolünü vurguladı Sayan 310 civarında beste yapmış 156 eseri TRT repertuvarında yer almış ve 2018de Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülüne layık görülmüştür Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-10T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-10T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 35.533333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/zmyf08t61zU.jpg"
-    }
-  ],
+  "source_run": "48513060317",
+  "verified_at": "2026-12-10T09:20:39.571700+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
   "generation_errors": [
     {
@@ -47,7 +18,7 @@
       "error": "No described asset matches scene 0: central bank announces"
     }
   ],
-  "target_count": 3,
+  "target_count": 2,
   "published_count": 0,
   "accepted_complete": false
 }
