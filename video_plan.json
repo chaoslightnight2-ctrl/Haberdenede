@@ -1,33 +1,4 @@
 {
-  "generated_at": "2026-12-10T01:25:22.504630+03:00",
-  "videos": [
-    {
-      "video_id": "zmyf08t61zU",
-      "youtube_url": "https://youtu.be/zmyf08t61zU",
-      "publish_at_local": "2026-12-10T19:00:00+03:00",
-      "publish_at_utc": "2026-12-10T16:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "private_recovery": false,
-      "index": 3,
-      "title": "90 Yaşındaki Bestekar Erol Sayan'ın Cenazesi",
-      "narration": "Bestekar Erol Sayanın son vedası sanat dünyasını sarstı 90 yaşında hayatını kaybeden bestekar Erol Sayanın cenazesi ailesi ve sanat camiasından çok sayıda isim katıldı Kültür ve Turizm Bakan Yardımcısı Coşkun Yılmaz Sayanın Türk müzik tarihindeki öncü rolünü vurguladı Sayan 310 civarında beste yapmış 156 eseri TRT repertuvarında yer almış ve 2018de Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülüne layık görülmüştür Türkiyeden Haber kanalına abone ol",
-      "description": "Erol Sayan'ın 90 yaşında vefatı sonrası cenazesi, ailesi ve sanat camiasından yoğun katılım gördü. Sizce onun müzik mirası yeni nesillere nasıl ilham verebilir?",
-      "visual_query": "funeral ceremony music",
-      "tags": [
-        "Erol Sayan",
-        "Türk müziği",
-        "cenaze",
-        "kültür ve sanat",
-        "müzik ödülleri"
-      ],
-      "video_path": "output/short_3.mp4",
-      "source_headline": "Usta bestekar Erol Sayan son yolculuğuna uğurlandı",
-      "audience_bucket": "transport_cities",
-      "hook_style": "concrete_question",
-      "source_checked_at": "2026-12-09T22:28:34.727038+00:00",
-      "source_modified_at": "",
-      "run_id": "48419855157",
-      "processing_status": "readback_scope_unavailable"
-    }
-  ]
+  "generated_at": "2026-12-10T12:18:57.674116+03:00",
+  "videos": []
 }
