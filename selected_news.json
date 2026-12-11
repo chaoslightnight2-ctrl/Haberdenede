@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:18:57.674116+03:00",
+  "generated_at": "2026-12-11T03:07:50.044367+03:00",
   "selected_news": [
     {
       "title": "TCMB yıl sonu faiz kararını bugün 14:00'te açıklayacak",
@@ -16,7 +16,7 @@
       "resolved_url": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-yarin-aciklanacak-965904.html",
       "source_headline": "Yılın son faiz kararı yarın açıklanacak",
       "source_modified_at": "",
-      "source_checked_at": "2026-12-10T09:18:58.429973+00:00",
+      "source_checked_at": "2026-12-11T00:07:50.712353+00:00",
       "article_score": 35,
       "article_text": "TCMB Başkanı Fatih Karahan başkanlığında toplanacak olan Kurul, yılın son faiz kararını belirleyecek. Toplantının ardından faiz kararı aynı gün saat 14.00'te Kurulun gerekçesiyle birlikte açıklanacak Banka, ekim ayında gerçekleştirilen son PPK toplantısında politika faizi olan bir hafta vadeli repo ihale faiz oranını 1 puan düşürerek yüzde 36 seviyesine çekmişti Beklenti anketine katılan ekonomistlerden 19'u politika faizinin sabit bırakılacağını, biri 100 baz puan indirilerek yüzde 35'e çekileceğini tahmin ediyor Ekonomistlerin aralık ayı PPK kararı beklentilerinin medyanı yüzde 36 ile politika faizinin sabit bırakılacağı yönünde oldu",
       "content_quality": "article_text",
@@ -93,7 +93,8 @@
       "hook_style": "concrete_question",
       "generation_mode": "prompt_first_v1",
       "script": "TCMB yılın son faiz kararını 14 00te açıklıyor TCMB Başkanı Fatih Karahan liderliğindeki Kurul 10 Aralıkta yılın son faiz kararını belirleyecek Karar aynı gün saat 14 virgül 00te gerekçesiyle birlikte duyurulacak Ekonomistlerin anketine göre beklentilerin çoğu faiz oranının yüzde 36da sabit kalacağını gösteriyor Türkiyeden Haber kanalına abone ol",
-      "scheduled_slot": "19:00"
+      "scheduled_slot": "19:00",
+      "_ready_to_resume": true
     }
   ]
 }
