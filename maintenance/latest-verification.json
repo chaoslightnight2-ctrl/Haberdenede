@@ -1,114 +1,13 @@
 {
-  "source_run": "48678625975",
-  "verified_at": "2026-12-11T00:45:55.121157+00:00",
-  "videos": [
-    {
-      "index": 4,
-      "video_id": "WqrKailhJkI",
-      "youtube_url": "https://youtu.be/WqrKailhJkI",
-      "title": "Sağlık Bakanı Memişoğlu, otizm taramasını vurguladı",
-      "narration": "Sağlık Bakanı Memişoğlu otizm taramasını vurguladı Sağlık Bakanı Memişoğlu Halise Arslan Özel Eğitim Okullarında Sağlıklı Çocuk Sağlıklı Gelecek etkinliğine katıldı ve öğretmen velilerin çabalarına teşekkür etti Memişoğlu otizmde erken tanının önemine değinerek aile hekimliklerinin 3 yaşına kadar otizm spektrum taraması yaptığını vurguladı Bakan Türkiyede sigaraya başlama yaş ortalamasının 17ye düştüğüne işaret etti Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-11T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-11T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 33.2,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/WqrKailhJkI.jpg"
-    },
-    {
-      "index": 5,
-      "video_id": "1tC26oOwgcM",
-      "youtube_url": "https://youtu.be/1tC26oOwgcM",
-      "title": "Gültepe: 10 Aralık 2026'da 100 Milyar Dolar Hedefi",
-      "narration": "Türkiye Arap iş zirvesinde ihracat hedefi 100 milyar TİM Başkanı Gültepe 18 ülkeden 125 yabancı firma ve yaklaşık 2 bin Türk firmasının katıldığı Türkiye Arap İş Zirvesinde iki gün içinde 5 bini aşkın iş görüşmesi yapılacağını duyurdu Gültepe bu yıl ihracatımızın 50 milyar dolara yaklaştığını ve toplam ihracatın neredeyse beşte birinin Arap ülkelerine yöneldiğini belirtti Savunma ve havacılık sektörünün ihracatının geçen yıl iki katına çıktığını vurgulayan Gültepe orta vadede 100 milyar dolarlık hedefe ulaşmayı planladığını söyledi Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-11T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-11T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 40.466667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/1tC26oOwgcM.jpg"
-    },
-    {
-      "index": 6,
-      "video_id": "DsM3RQR4ysU",
-      "youtube_url": "https://youtu.be/DsM3RQR4ysU",
-      "title": "BIST 100, 27,29 puan artışla 10 Aralık'ta yükseldi",
-      "narration": "27 virgül 29 puan artışla BIST 100 10 Aralıkta yükseldi BIST 100 endeksi önceki kapanışa göre 27 virgül 29 puan artarak 10 Aralık 2026da yükselişle tamamlandı Toplam işlem hacmi 98 virgül 8 milyar lira olarak kaydedildi ve TCMB politika faizi yüzde 36 sabit tutuldu Finansal kiralama faktoring yüzde 4 virgül 37 ile en çok kazanan menkul kıymet yatırım ortaklığı ise yüzde 1 virgül 64 ile en çok kaybeden sektör oldu Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-11T20:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-11T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 38.066667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/DsM3RQR4ysU.jpg"
-    }
-  ],
+  "source_run": "48767316767",
+  "verified_at": "2026-12-11T10:51:01.514098+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 3,
-  "processed_count": 3,
-  "complete": false,
-  "generation_errors": [
-    {
-      "index": 1,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: central bank announces interest"
-    },
-    {
-      "index": 2,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: central bank announces"
-    },
-    {
-      "index": 3,
-      "stage": "render_or_upload",
-      "error": "No described asset matches scene 0: centralbank repo pause"
-    }
-  ],
-  "target_count": 3,
+  "accepted_count": 0,
+  "processed_count": 0,
+  "complete": true,
+  "generation_errors": [],
+  "target_count": 0,
   "published_count": 0,
   "accepted_complete": true
 }
