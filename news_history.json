@@ -6778,7 +6778,30 @@
       "resolved_url": "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-toplam-ihracatimizin-neredeyse-beste-birini-arap-ulkelerine-gerceklestiriyoruz/4154390",
       "source_modified_at": "2026-12-10T14:23:15.177",
       "audience_bucket": "economy_life",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "BIST 100, 27,29 puan artışla 10 Aralık'ta yükseldi",
+      "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,25 değer kazanarak 10.839,46 puandan tamamladı.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4154804",
+      "source": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-12-10T18:29:36+03:00",
+      "fingerprint": "4c580ab6924ef77891d018c8cbfc22296966313a",
+      "viral_score": 59.15,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-11T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/DsM3RQR4ysU",
+      "video_id": "DsM3RQR4ysU",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-11T03:45:00.780598+03:00",
+      "publish_at_utc": "2026-12-11T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Borsa günü yükselişle tamamladı",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4154804",
+      "source_modified_at": "2026-12-10T18:30:36.127",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }

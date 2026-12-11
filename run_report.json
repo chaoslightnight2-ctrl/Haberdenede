@@ -59,6 +59,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-11T00:28:23.650077+00:00",
       "source_modified_at": "2026-12-10T14:23:15.177",
+      "run_id": "48678625975",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "DsM3RQR4ysU",
+      "youtube_url": "https://youtu.be/DsM3RQR4ysU",
+      "publish_at_local": "2026-12-11T23:00:00+03:00",
+      "publish_at_utc": "2026-12-11T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 6,
+      "title": "BIST 100, 27,29 puan artışla 10 Aralık'ta yükseldi",
+      "narration": "27 virgül 29 puan artışla BIST 100 10 Aralıkta yükseldi BIST 100 endeksi önceki kapanışa göre 27 virgül 29 puan artarak 10 Aralık 2026da yükselişle tamamlandı Toplam işlem hacmi 98 virgül 8 milyar lira olarak kaydedildi ve TCMB politika faizi yüzde 36 sabit tutuldu Finansal kiralama faktoring yüzde 4 virgül 37 ile en çok kazanan menkul kıymet yatırım ortaklığı ise yüzde 1 virgül 64 ile en çok kaybeden sektör oldu Türkiyeden Haber kanalına abone ol",
+      "description": "BIST 100 endeksi 27,29 puan artarak 10 Aralık'ta yükselişle kapandı. Sizce bu yükseliş sürdürülebilir mi?",
+      "visual_query": "stock chart rising",
+      "tags": [
+        "bist100",
+        "borsa",
+        "ekonomi",
+        "işlemhacmi",
+        "faiz"
+      ],
+      "video_path": "output/short_6.mp4",
+      "source_headline": "Borsa günü yükselişle tamamladı",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-11T00:37:16.566894+00:00",
+      "source_modified_at": "2026-12-10T18:30:36.127",
       "run_id": "48678625975"
     }
   ],
