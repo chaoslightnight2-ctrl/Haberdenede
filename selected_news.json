@@ -242,7 +242,62 @@
       "audience_bucket": "economy_life",
       "hook_style": "concrete_question",
       "generation_mode": "prompt_first_v1",
-      "script": "Türkiye Arap iş zirvesinde ihracat hedefi 100 milyar TİM Başkanı Gültepe 18 ülkeden 125 yabancı firma ve yaklaşık 2 bin Türk firmasının katıldığı Türkiye Arap İş Zirvesinde iki gün içinde 5 bini aşkın iş görüşmesi yapılacağını duyurdu Gültepe bu yıl ihracatımızın 50 milyar dolara yaklaştığını ve toplam ihracatın neredeyse beşte birinin Arap ülkelerine yöneldiğini belirtti Savunma ve havacılık sektörünün ihracatının geçen yıl iki katına çıktığını vurgulayan Gültepe orta vadede 100 milyar dolarlık hedefe ulaşmayı planladığını söyledi Türkiyeden Haber kanalına abone ol"
+      "script": "Türkiye Arap iş zirvesinde ihracat hedefi 100 milyar TİM Başkanı Gültepe 18 ülkeden 125 yabancı firma ve yaklaşık 2 bin Türk firmasının katıldığı Türkiye Arap İş Zirvesinde iki gün içinde 5 bini aşkın iş görüşmesi yapılacağını duyurdu Gültepe bu yıl ihracatımızın 50 milyar dolara yaklaştığını ve toplam ihracatın neredeyse beşte birinin Arap ülkelerine yöneldiğini belirtti Savunma ve havacılık sektörünün ihracatının geçen yıl iki katına çıktığını vurgulayan Gültepe orta vadede 100 milyar dolarlık hedefe ulaşmayı planladığını söyledi Türkiyeden Haber kanalına abone ol",
+      "scheduled_slot": "21:00",
+      "audio_path": "output/voiceover_5.mp3",
+      "background_path": "output/background_5.mp4",
+      "video_path": "output/short_5.mp4",
+      "video_id": "1tC26oOwgcM",
+      "youtube_url": "https://youtu.be/1tC26oOwgcM",
+      "publish_at_local": "2026-12-11T21:00:00+03:00",
+      "publish_at_utc": "2026-12-11T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false
+    },
+    {
+      "title": "BIST 100, 27,29 puan artışla 10 Aralık'ta yükseldi",
+      "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,25 değer kazanarak 10.839,46 puandan tamamladı.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4154804",
+      "source": "Anadolu Ajansı Ekonomi",
+      "source_name": "",
+      "query": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-12-10T18:29:36+03:00",
+      "fingerprint": "4c580ab6924ef77891d018c8cbfc22296966313a",
+      "direct_source": true,
+      "viral_score": 59.15,
+      "topic_bucket": "ekonomi_yasam",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4154804",
+      "source_headline": "Borsa günü yükselişle tamamladı",
+      "source_modified_at": "2026-12-10T18:30:36.127",
+      "source_checked_at": "2026-12-11T00:37:16.566894+00:00",
+      "article_score": 75,
+      "article_text": "Tunahan Kükürt 10 Aralık 2026•Güncelleme: 10 Aralık 2026 BIST 100 endeksi, önceki kapanışa göre 27,29 puan artarken, toplam işlem hacmi 98,8 milyar lira oldu. Bankacılık endeksi yüzde 0,23, holding endeksi yüzde 0,28 değer kazandı. Sektör endeksleri arasında en çok kazandıran yüzde 4,37 ile finansal kiralama faktoring, en fazla kaybettiren ise yüzde 1,64 ile menkul kıymet yatırım ortaklığı oldu. Küresel piyasalarda, ABD'de yıllık enflasyonun kasımda yüzde 3,7 olarak açıklanması ve ABD Merkez Bankasının (Fed) 2027'de iki faiz artışına daha işaret etmesiyle pay piyasalarında satışlar öne çıkarken, çip hisselerindeki yükseliş New York borsasındaki kayıpları sınırladı. Yurt içinde ise Türkiye Cumhuriyet Merkez Bankası (TCMB) politika faizini beklentiler doğrultusunda yüzde 36'da sabit tutarken, Borsa İstanbul'da BIST 100 endeksi negatif başladığı günü alıcı bir seyirle tamamladı. Analistler, yarın yurt içinde perakende satış hacmi, ödemeler dengesi ve piyasa katılımcıları anketinin, yurt dışında ise İngiltere'de büyüme ve sanayi üretiminin takip edileceğini belirterek, teknik açıdan BIST 100 endeksinde 11.000 ve 11.100 puanın direnç, 10.700 ve 10.600 puanın destek konumunda olduğunu kaydetti. Bu arada AA Finans Ödemeler Dengesi Beklenti Anketi'ne katılan ekonomistler, cari işlemler hesabının ekimde 1 milyar 167 milyon dolar fazla vereceği tahmininde bulundu",
+      "model_source_context": "Tunahan Kükürt 10 Aralık 2026•Güncelleme: 10 Aralık 2026 BIST 100 endeksi, önceki kapanışa göre 27,29 puan artarken, toplam işlem hacmi 98,8 milyar lira oldu. Bankacılık endeksi yüzde 0,23, holding endeksi yüzde 0,28 değer kazandı. Sektör endeksleri arasında en çok kazandıran yüzde 4,37 ile finansal kiralama faktoring, en fazla kaybettiren ise yüzde 1,64 ile menkul kıymet yatırım ortaklığı oldu. Küresel piyasalarda, ABD'de yıllık enflasyonun kasımda yüzde 3,7 olarak açıklanması ve ABD Merkez Bankasının (Fed) 2027'de iki faiz artışına daha işaret etmesiyle pay piyasalarında satışlar öne çıkarken, çip hisselerindeki yükseliş New York borsasındaki kayıpları sınırladı. Yurt içinde ise Türkiye Cumhuriyet Merkez Bankası (TCMB) politika faizini beklentiler doğrultusunda yüzde 36'da sabit tutarken, Borsa İstanbul'da BIST 100 endeksi negatif başladığı günü alıcı bir seyirle tamamladı. Analistler, yarın yurt içinde perakende satış hacmi, ödemeler dengesi ve piyasa katılımcıları anketinin, yurt dışında ise İngiltere'de büyüme ve sanayi üretiminin takip edileceğini belirterek, teknik açıdan BIST 100 endeksinde 11.000 ve 11.100 puanın direnç, 10.700 ve 10.600 puanın destek konumunda olduğunu kaydetti. Bu arada AA Finans Ödemeler Dengesi Beklenti Anketi'ne katılan ekonomistler, cari işlemler hesabının ekimde 1 milyar 167 milyon dolar fazla vereceği tahmininde bulundu",
+      "shorts_hook": "27,29 puan artışla BIST 100 10 Aralık'ta yükseldi",
+      "quality_hook": "27,29 puan artışla BIST 100 10 Aralık'ta yükseldi",
+      "quality_narration": "BIST 100 endeksi, önceki kapanışa göre 27,29 puan artarak 10 Aralık 2026'da yükselişle tamamlandı. Toplam işlem hacmi 98,8 milyar lira olarak kaydedildi ve TCMB politika faizi %36 sabit tutuldu. Finansal kiralama faktoring %4,37 ile en çok kazanan, menkul kıymet yatırım ortaklığı ise %1,64 ile en çok kaybeden sektör oldu.",
+      "quality_cta": "Türkiyeden Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "BIST 100 endeksi, önceki kapanışa göre 27,29 puan artarak 10 Aralık 2026'da yükselişle tamamlandı.",
+        "Toplam işlem hacmi 98,8 milyar lira olarak kaydedildi ve TCMB politika faizi %36 sabit tutuldu.",
+        "Finansal kiralama faktoring %4,37 ile en çok kazanan, menkul kıymet yatırım ortaklığı ise %1,64 ile en çok kaybeden sektör oldu."
+      ],
+      "youtube_description": "BIST 100 endeksi 27,29 puan artarak 10 Aralık'ta yükselişle kapandı. Sizce bu yükseliş sürdürülebilir mi?",
+      "visual_query": "stock chart rising",
+      "spoken_text": "27 virgül 29 puan artışla BIST 100 10 Aralıkta yükseldi BIST 100 endeksi önceki kapanışa göre 27 virgül 29 puan artarak 10 Aralık 2026da yükselişle tamamlandı Toplam işlem hacmi 98 virgül 8 milyar lira olarak kaydedildi ve TCMB politika faizi yüzde 36 sabit tutuldu Finansal kiralama faktoring yüzde 4 virgül 37 ile en çok kazanan menkul kıymet yatırım ortaklığı ise yüzde 1 virgül 64 ile en çok kaybeden sektör oldu Türkiyeden Haber kanalına abone ol",
+      "tts_text": "27 virgül 29 puan artışla BIST 100 10 Aralıkta yükseldi. BIST 100 endeksi önceki kapanışa göre 27 virgül 29 puan artarak 10 Aralık 2026da yükselişle tamamlandı. Toplam işlem hacmi 98 virgül 8 milyar lira olarak kaydedildi ve TCMB politika faizi yüzde 36 sabit tutuldu. Finansal kiralama faktoring yüzde 4 virgül 37 ile en çok kazanan menkul kıymet yatırım ortaklığı ise yüzde 1 virgül 64 ile en çok kaybeden sektör oldu. Türkiyeden Haber kanalına abone ol.",
+      "youtube_tags": [
+        "bist100",
+        "borsa",
+        "ekonomi",
+        "işlemhacmi",
+        "faiz"
+      ],
+      "youtube_hashtags": "#shorts #ekonomi #borsa",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "generation_mode": "prompt_first_v1",
+      "script": "27 virgül 29 puan artışla BIST 100 10 Aralıkta yükseldi BIST 100 endeksi önceki kapanışa göre 27 virgül 29 puan artarak 10 Aralık 2026da yükselişle tamamlandı Toplam işlem hacmi 98 virgül 8 milyar lira olarak kaydedildi ve TCMB politika faizi yüzde 36 sabit tutuldu Finansal kiralama faktoring yüzde 4 virgül 37 ile en çok kazanan menkul kıymet yatırım ortaklığı ise yüzde 1 virgül 64 ile en çok kaybeden sektör oldu Türkiyeden Haber kanalına abone ol"
     }
   ]
 }
