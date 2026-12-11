@@ -6755,7 +6755,30 @@
       "resolved_url": "https://www.aa.com.tr/tr/gundem/saglik-bakani-memisoglu-saglikli-cocuk-saglikli-gelecek-etkinligine-katildi/4155063",
       "source_modified_at": "2026-12-10T23:05:46.133",
       "audience_bucket": "health_education",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Gültepe: 10 Aralık 2026'da 100 Milyar Dolar Hedefi",
+      "summary": "Türkiye İhracatçılar Meclisi (TİM) Başkanı Mustafa Gültepe, \"\"Bu yıl 11 aylık ihracatımız 50 milyar dolara yaklaştı. Toplam ihracatımızın neredeyse beşte birini Arap ülkelerine gerçekleştiriyoruz.\" dedi.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-toplam-ihracatimizin-neredeyse-beste-birini-arap-ulkelerine-gerceklestiriyoruz/4154390",
+      "source": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-12-10T14:21:38+03:00",
+      "fingerprint": "e8a3b9dc138c4ccde641ccc88b18c6da1698b48b",
+      "viral_score": 62.54,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-11T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/1tC26oOwgcM",
+      "video_id": "1tC26oOwgcM",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-11T03:37:08.669437+03:00",
+      "publish_at_utc": "2026-12-11T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "TİM Başkanı Gültepe: Toplam ihracatımızın neredeyse beşte birini Arap ülkelerine gerçekleştiriyoruz",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-toplam-ihracatimizin-neredeyse-beste-birini-arap-ulkelerine-gerceklestiriyoruz/4154390",
+      "source_modified_at": "2026-12-10T14:23:15.177",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question"
     }
   ]
 }

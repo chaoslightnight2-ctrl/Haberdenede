@@ -31,6 +31,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-11T00:12:36.075206+00:00",
       "source_modified_at": "2026-12-10T23:05:46.133",
+      "run_id": "48678625975",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "1tC26oOwgcM",
+      "youtube_url": "https://youtu.be/1tC26oOwgcM",
+      "publish_at_local": "2026-12-11T21:00:00+03:00",
+      "publish_at_utc": "2026-12-11T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 5,
+      "title": "Gültepe: 10 Aralık 2026'da 100 Milyar Dolar Hedefi",
+      "narration": "Türkiye Arap iş zirvesinde ihracat hedefi 100 milyar TİM Başkanı Gültepe 18 ülkeden 125 yabancı firma ve yaklaşık 2 bin Türk firmasının katıldığı Türkiye Arap İş Zirvesinde iki gün içinde 5 bini aşkın iş görüşmesi yapılacağını duyurdu Gültepe bu yıl ihracatımızın 50 milyar dolara yaklaştığını ve toplam ihracatın neredeyse beşte birinin Arap ülkelerine yöneldiğini belirtti Savunma ve havacılık sektörünün ihracatının geçen yıl iki katına çıktığını vurgulayan Gültepe orta vadede 100 milyar dolarlık hedefe ulaşmayı planladığını söyledi Türkiyeden Haber kanalına abone ol",
+      "description": "TİM Başkanı Gültepe, ihracat hedefini 100 milyar dolara çıkarmayı planladığını açıkladı. Sizce bu hedef gerçekçi mi?",
+      "visual_query": "business meeting export",
+      "tags": [
+        "ihracat",
+        "Türkiye Arap ticareti",
+        "TİM",
+        "savunma ihracatı",
+        "iş zirvesi"
+      ],
+      "video_path": "output/short_5.mp4",
+      "source_headline": "TİM Başkanı Gültepe: Toplam ihracatımızın neredeyse beşte birini Arap ülkelerine gerçekleştiriyoruz",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-11T00:28:23.650077+00:00",
+      "source_modified_at": "2026-12-10T14:23:15.177",
       "run_id": "48678625975"
     }
   ],
