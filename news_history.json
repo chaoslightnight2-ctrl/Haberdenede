@@ -6939,7 +6939,8 @@
       "resolved_url": "https://www.trthaber.com/haber/gundem/haydarpasa-garinda-13-yillik-hasret-sona-erdi-966348.html",
       "source_modified_at": "",
       "audience_bucket": "transport_cities",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
