@@ -59,6 +59,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-12T23:13:00.918249+00:00",
       "source_modified_at": "",
+      "run_id": "49037950930",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "yubDpj7F_Ns",
+      "youtube_url": "https://youtu.be/yubDpj7F_Ns",
+      "publish_at_local": "2026-12-13T23:00:00+03:00",
+      "publish_at_utc": "2026-12-13T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 3,
+      "title": "Haydarpaşa Garı'nda 13 Yıllık Hasret Sona Erdi",
+      "narration": "Haydarpaşa Garında 13 yıllık hasret sona erdi Bakan Uraloğlu ve Kültür ve Turizm Bakanı Ersoy Söğütlüçeşme Garından Haydarpaşa Garına test sürüşü gerçekleştirdi Uraloğlu 13 yıllık hasretin ardından yerli hızlı tren setiyle garın peronlarına tren sesi getirdiklerini vurguladı Bakan Haydarpaşa Garının yakında şehirlerarası ve uluslararası tren seferlerine açılacağını duyurdu Türkiyeden Haber kanalına abone ol",
+      "description": "Haydarpaşa Garı'nda yapılan test sürüşü, 13 yıllık kapanışın ardından yerli hızlı trenle yeniden hizmete hazırlanıyor. Sizce bu yeniden açılış İstanbul'un ulaşım ağını nasıl güçlendirecek?",
+      "visual_query": "train test ride",
+      "tags": [
+        "haydarpaşa",
+        "hızlı tren",
+        "test sürüşü",
+        "ulaşım",
+        "demiryolu"
+      ],
+      "video_path": "output/short_3.mp4",
+      "source_headline": "Haydarpaşa Garı'nda 13 yıllık hasret sona erdi",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-12T23:24:25.284271+00:00",
+      "source_modified_at": "",
       "run_id": "49037950930"
     }
   ],

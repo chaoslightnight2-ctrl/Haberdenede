@@ -6916,7 +6916,30 @@
       "resolved_url": "https://www.trthaber.com/haber/yasam/ozel-gereksinimli-alimin-cami-imamiyla-kavusmasi-gonulleri-isitti-966359.html",
       "source_modified_at": "",
       "audience_bucket": "culture",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Haydarpaşa Garı'nda 13 Yıllık Hasret Sona Erdi",
+      "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, tam 13 yıllık hasretin ardından Anadolu Yakası'nın kalbi, İstanbul'un kent hafızasının eşsiz sembolü Haydarpaşa Garı'nı yeniden tren sesiyle, rayların kadim tınısıyla buluşturmanın gururunu ve mutluluğunu yaşadıklarını belirtti.",
+      "url": "https://www.trthaber.com/haber/gundem/haydarpasa-garinda-13-yillik-hasret-sona-erdi-966348.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-12T15:45:00+03:00",
+      "fingerprint": "cac9ab8f6a2e5d1fdfaa27f8ed600fec7a6a1adc",
+      "viral_score": 54.46,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-13T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/yubDpj7F_Ns",
+      "video_id": "yubDpj7F_Ns",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-13T02:36:39.682809+03:00",
+      "publish_at_utc": "2026-12-13T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Haydarpaşa Garı'nda 13 yıllık hasret sona erdi",
+      "resolved_url": "https://www.trthaber.com/haber/gundem/haydarpasa-garinda-13-yillik-hasret-sona-erdi-966348.html",
+      "source_modified_at": "",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change"
     }
   ]
 }
