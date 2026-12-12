@@ -1,12 +1,39 @@
 {
-  "run_id": "48767316767",
-  "generated_at": "2026-12-11T13:50:23.056813+03:00",
-  "target_count": 0,
+  "run_id": "48905983722",
+  "generated_at": "2026-12-12T03:29:13.359419+03:00",
+  "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
-  "complete": true,
-  "videos": [],
+  "complete": false,
+  "videos": [
+    {
+      "video_id": "6VWEegQJdII",
+      "youtube_url": "https://youtu.be/6VWEegQJdII",
+      "publish_at_local": "2026-12-12T19:00:00+03:00",
+      "publish_at_utc": "2026-12-12T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 1,
+      "title": "Altın fiyatı %1,1 düşüşle 6,160,000 TL'ye indi",
+      "narration": "Altın fiyatı yüzde bir düşüşle 6 virgül 16 milyona geriledi Altın kilogram fiyatı gün sonunda yüzde 1 virgül 1 düşüşle 6160000 TL oldu Toplam işlem hacmi 6415910268 virgül 78 TL ve 1042 virgül 10 kilogram altın alındı En çok işlem yapan kurumlar Türkiye İş Bankası NMGlobal Kıymetli Madenler ve Akbank olarak belirlendi Türkiyeden Haber kanalına abone ol",
+      "description": "Altın kilogram fiyatı %1,1 düşerek 6,160,000 TL'ye indi. Bu hareket sizin yatırım planlarınızı etkiler mi?",
+      "visual_query": "gold price falling",
+      "tags": [
+        "altın",
+        "gram altın",
+        "döviz",
+        "ekonomi",
+        "borsa"
+      ],
+      "video_path": "output/short_1.mp4",
+      "source_headline": "Altın günü düşüşle tamamladı",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-12T00:29:40.708021+00:00",
+      "source_modified_at": "",
+      "run_id": "48905983722"
+    }
+  ],
   "errors": [],
-  "daily_existing_count": 3,
-  "daily_target_satisfied": true
+  "daily_existing_count": 0
 }
