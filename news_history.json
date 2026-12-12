@@ -6872,6 +6872,28 @@
       "audience_bucket": "health_education",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "T3 FPV Dron Staj Programı Başvuruları 21 Aralık’ta",
+      "summary": "Türkiye Teknoloji Takımı Vakfı T3 Vakfı Mütevelli Heyeti Başkanı ve TEKNOFEST Yönetim Kurulu Başkanı Selçuk Bayraktar, üniversite öğrencileri için planlanan T3 FPV Dron Akademisi Staj Programı'na başvuruların başladığını duyurdu.",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/t3-fpv-dron-akademisi-staj-programi-icin-basvurular-basladi-966374.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-12T20:49:00+03:00",
+      "fingerprint": "ae97e8a8893462aa8ef4090ace21d024466131ab",
+      "viral_score": 72.56,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-13T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/NkCfcvIKTAU",
+      "video_id": "NkCfcvIKTAU",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-13T02:12:58.375357+03:00",
+      "publish_at_utc": "2026-12-13T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "T3 FPV Dron Akademisi Staj Programı için başvurular başladı",
+      "resolved_url": "https://www.trthaber.com/haber/bilim-teknoloji/t3-fpv-dron-akademisi-staj-programi-icin-basvurular-basladi-966374.html",
+      "source_modified_at": "",
+      "audience_bucket": "technology_science",
+      "hook_style": "direct_change"
     }
   ]
 }
