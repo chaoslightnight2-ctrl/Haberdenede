@@ -31,9 +31,16 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-12T00:29:40.708021+00:00",
       "source_modified_at": "",
-      "run_id": "48905983722"
+      "run_id": "48905983722",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "MİT Başkanı Kalın: Kuralların, kurumların ve normların aşındığı bir evrendeyiz - TRT Haber",
+      "stage": "generation",
+      "error": "Source has no bounded complete lead and update sentences"
+    }
+  ],
   "daily_existing_count": 0
 }
