@@ -1,19 +1,19 @@
 {
-  "source_run": "48905983722",
-  "verified_at": "2026-12-12T00:36:44.958756+00:00",
+  "source_run": "48965710999",
+  "verified_at": "2026-12-12T11:21:33.540886+00:00",
   "videos": [
     {
       "index": 1,
-      "video_id": "6VWEegQJdII",
-      "youtube_url": "https://youtu.be/6VWEegQJdII",
-      "title": "Altın fiyatı %1,1 düşüşle 6,160,000 TL'ye indi",
-      "narration": "Altın fiyatı yüzde bir düşüşle 6 virgül 16 milyona geriledi Altın kilogram fiyatı gün sonunda yüzde 1 virgül 1 düşüşle 6160000 TL oldu Toplam işlem hacmi 6415910268 virgül 78 TL ve 1042 virgül 10 kilogram altın alındı En çok işlem yapan kurumlar Türkiye İş Bankası NMGlobal Kıymetli Madenler ve Akbank olarak belirlendi Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-12T16:00:00Z",
+      "video_id": "wlAsf1dZPw0",
+      "youtube_url": "https://youtu.be/wlAsf1dZPw0",
+      "title": "Gabar'da 85 Bin Varil Petrol ve 6,3 Milyar Dolar Katkı",
+      "narration": "Gabarda günlük 85 bin varil petrol üretildi Bakan Bayraktar Gabarda günlük 85 bin varil petrol üretildiğini açıkladı Bu üretimle ülke ekonomisine 6 virgül 3 milyar dolar katkı sağlandığını belirtti Gaziler ve Çardaklı sahalarında 135 milyon varil yeni petrol potansiyeli tespit edildi Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-12T18:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-12T16:00:00Z",
+        "publishAt": "2026-12-12T18:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,26 +23,48 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 33.266667,
+        "duration": 26.433333,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/6VWEegQJdII.jpg"
+      "preview": "maintenance/previews/wlAsf1dZPw0.jpg"
+    },
+    {
+      "index": 2,
+      "video_id": "R-OFIoexkts",
+      "youtube_url": "https://youtu.be/R-OFIoexkts",
+      "title": "23 Maddelik Okul Güvenliği Genelgesi Yayımlandı",
+      "narration": "Okullarda yeni güvenlik önlemleri yürürlüğe girdi Cumhurbaşkanı Erdoğan 12 Aralık 2026 tarihli ve 33458 sayılı Resmi Gazetede 23 maddelik bir genelge yayımladı Bu genelge okullarda giriş çıkış kontrollerinin güçlendirilmesi ve yıllık risk değerlendirmelerinin yapılmasını öngörüyor Ayrıca şiddet eylemlerinin kök nedenlerini araştırmak ve sonuçları kamuoyuyla paylaşmak da yeni maddeler arasında yer alıyor Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-12T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-12T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 34.3,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/R-OFIoexkts.jpg"
     }
   ],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 2,
+  "processed_count": 2,
   "complete": false,
-  "generation_errors": [
-    {
-      "source": "MİT Başkanı Kalın: Kuralların, kurumların ve normların aşındığı bir evrendeyiz - TRT Haber",
-      "stage": "generation",
-      "error": "Source has no bounded complete lead and update sentences"
-    }
-  ],
-  "target_count": 3,
+  "generation_errors": [],
+  "target_count": 2,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
