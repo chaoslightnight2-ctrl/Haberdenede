@@ -6826,6 +6826,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Gabar'da 85 Bin Varil Petrol ve 6,3 Milyar Dolar Katkı",
+      "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
+      "url": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-966325.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-12T11:56:00+03:00",
+      "fingerprint": "342634319713ad29be9dcca1a4800d6049eb069f",
+      "viral_score": 74.79,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-12T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/wlAsf1dZPw0",
+      "video_id": "wlAsf1dZPw0",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-12T14:07:59.470006+03:00",
+      "publish_at_utc": "2026-12-12T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Bakan Bayraktar: Gabar'dan ekonomiye 6,3 milyar dolarlık katkı sağlandı",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-966325.html",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }
