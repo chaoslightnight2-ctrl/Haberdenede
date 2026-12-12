@@ -6893,7 +6893,30 @@
       "resolved_url": "https://www.trthaber.com/haber/bilim-teknoloji/t3-fpv-dron-akademisi-staj-programi-icin-basvurular-basladi-966374.html",
       "source_modified_at": "",
       "audience_bucket": "technology_science",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "İmam Mürsel Çakmak ve Alim Kirazlı'nın duygusal kavuşması",
+      "summary": "İstanbul Kağıthane'de yaklaşık bir yıl önce tanıştığı cami imamı Mürsel Çakmak ile arasında güçlü bir gönül bağı oluşan özel gereksinimli Alim Kirazlı, sağlık sorunları nedeniyle 40 gün boyunca göremediği imamına Regaip Kandili'nde kavuşmanın mutluluğunu yaşadı.",
+      "url": "https://www.trthaber.com/haber/yasam/ozel-gereksinimli-alimin-cami-imamiyla-kavusmasi-gonulleri-isitti-966359.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-12T17:40:00+03:00",
+      "fingerprint": "023724cca3753f70d0f2f015466df08b73274450",
+      "viral_score": 62.52,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-13T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/hiSiP8h9gw4",
+      "video_id": "hiSiP8h9gw4",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-13T02:24:22.986043+03:00",
+      "publish_at_utc": "2026-12-13T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Özel gereksinimli Alim'in cami imamıyla kavuşması gönülleri ısıttı",
+      "resolved_url": "https://www.trthaber.com/haber/yasam/ozel-gereksinimli-alimin-cami-imamiyla-kavusmasi-gonulleri-isitti-966359.html",
+      "source_modified_at": "",
+      "audience_bucket": "culture",
+      "hook_style": "concrete_question"
     }
   ]
 }

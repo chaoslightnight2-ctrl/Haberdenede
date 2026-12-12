@@ -31,6 +31,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-12T23:05:27.506600+00:00",
       "source_modified_at": "",
+      "run_id": "49037950930",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "hiSiP8h9gw4",
+      "youtube_url": "https://youtu.be/hiSiP8h9gw4",
+      "publish_at_local": "2026-12-13T21:00:00+03:00",
+      "publish_at_utc": "2026-12-13T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 2,
+      "title": "İmam Mürsel Çakmak ve Alim Kirazlı'nın duygusal kavuşması",
+      "narration": "İmam ve genç arasındaki duygusal kavuşma kameralara yansıdı İlçedeki Çeliktepe Merkez Camisinde 15 aydır görev yapan imam Mürsel Çakmak 40 gün sağlık sorunu nedeniyle görevden uzak kaldıktan sonra Regaip Kandilinde 21 yaşındaki Alim Kirazlı ile duygusal bir kavuşma yaşadı Kavuşma anı güvenlik kameralarıyla kaydedildi ve sosyal medyada milyonlarca kişi tarafından izlendi Çakmak bu görüntüleri maddi kazanç amacıyla paylaşmadıklarını iyiliğin ve sevginin yayılmasına katkı sağlamak istediklerini belirtti Türkiyeden Haber kanalına abone ol",
+      "description": "İmam Mürsel Çakmak, 40 gün sonra Regaip Kandili'nde genç Alim Kirazlı ile camide buluştu; bu sıcak anı kameralar kaydetti. Siz de benzer bir sevgi anını paylaşır mısınız?",
+      "visual_query": "imam hugging boy",
+      "tags": [
+        "imam",
+        "camii",
+        "gönül bağları",
+        "Regaip Kandili",
+        "güvenlik kamerası"
+      ],
+      "video_path": "output/short_2.mp4",
+      "source_headline": "Özel gereksinimli Alim'in cami imamıyla kavuşması gönülleri ısıttı",
+      "audience_bucket": "culture",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-12T23:13:00.918249+00:00",
+      "source_modified_at": "",
       "run_id": "49037950930"
     }
   ],
