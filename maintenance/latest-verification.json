@@ -1,13 +1,48 @@
 {
-  "source_run": "48767316767",
-  "verified_at": "2026-12-11T10:51:01.514098+00:00",
-  "videos": [],
+  "source_run": "48905983722",
+  "verified_at": "2026-12-12T00:36:44.958756+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "6VWEegQJdII",
+      "youtube_url": "https://youtu.be/6VWEegQJdII",
+      "title": "Altın fiyatı %1,1 düşüşle 6,160,000 TL'ye indi",
+      "narration": "Altın fiyatı yüzde bir düşüşle 6 virgül 16 milyona geriledi Altın kilogram fiyatı gün sonunda yüzde 1 virgül 1 düşüşle 6160000 TL oldu Toplam işlem hacmi 6415910268 virgül 78 TL ve 1042 virgül 10 kilogram altın alındı En çok işlem yapan kurumlar Türkiye İş Bankası NMGlobal Kıymetli Madenler ve Akbank olarak belirlendi Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-12T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-12T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 33.266667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/6VWEegQJdII.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
-  "complete": true,
-  "generation_errors": [],
-  "target_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
+  "complete": false,
+  "generation_errors": [
+    {
+      "source": "MİT Başkanı Kalın: Kuralların, kurumların ve normların aşındığı bir evrendeyiz - TRT Haber",
+      "stage": "generation",
+      "error": "Source has no bounded complete lead and update sentences"
+    }
+  ],
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
