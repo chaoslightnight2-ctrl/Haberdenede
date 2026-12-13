@@ -1,98 +1,13 @@
 {
-  "source_run": "49037950930",
-  "verified_at": "2026-12-12T23:37:28.709889+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "NkCfcvIKTAU",
-      "youtube_url": "https://youtu.be/NkCfcvIKTAU",
-      "title": "T3 FPV Dron Staj Programı Başvuruları 21 Aralık’ta",
-      "narration": "T3 FPV Dron Akademisi staj başvuruları başladı Bayraktar NSosyal üzerinden T3 FPV Dron Akademisi staj programının başvurularının başladığını duyurdu Program üniversite öğrencilerine uçuş kontrolü otonom uçuş SLAM ve görüntü işleme gibi alanlarda eğitim sunacak Başvurular 21 Aralık 2026da sona erecek ve ITU Özdemir Bayraktar Tasarım ve Prototipleme Merkezinde gerçekleştirilecek Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-13T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-13T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 33.033333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/NkCfcvIKTAU.jpg"
-    },
-    {
-      "index": 2,
-      "video_id": "hiSiP8h9gw4",
-      "youtube_url": "https://youtu.be/hiSiP8h9gw4",
-      "title": "İmam Mürsel Çakmak ve Alim Kirazlı'nın duygusal kavuşması",
-      "narration": "İmam ve genç arasındaki duygusal kavuşma kameralara yansıdı İlçedeki Çeliktepe Merkez Camisinde 15 aydır görev yapan imam Mürsel Çakmak 40 gün sağlık sorunu nedeniyle görevden uzak kaldıktan sonra Regaip Kandilinde 21 yaşındaki Alim Kirazlı ile duygusal bir kavuşma yaşadı Kavuşma anı güvenlik kameralarıyla kaydedildi ve sosyal medyada milyonlarca kişi tarafından izlendi Çakmak bu görüntüleri maddi kazanç amacıyla paylaşmadıklarını iyiliğin ve sevginin yayılmasına katkı sağlamak istediklerini belirtti Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-13T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-13T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 38.5,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/hiSiP8h9gw4.jpg"
-    },
-    {
-      "index": 3,
-      "video_id": "yubDpj7F_Ns",
-      "youtube_url": "https://youtu.be/yubDpj7F_Ns",
-      "title": "Haydarpaşa Garı'nda 13 Yıllık Hasret Sona Erdi",
-      "narration": "Haydarpaşa Garında 13 yıllık hasret sona erdi Bakan Uraloğlu ve Kültür ve Turizm Bakanı Ersoy Söğütlüçeşme Garından Haydarpaşa Garına test sürüşü gerçekleştirdi Uraloğlu 13 yıllık hasretin ardından yerli hızlı tren setiyle garın peronlarına tren sesi getirdiklerini vurguladı Bakan Haydarpaşa Garının yakında şehirlerarası ve uluslararası tren seferlerine açılacağını duyurdu Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-13T20:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-13T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 30.8,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/yubDpj7F_Ns.jpg"
-    }
-  ],
+  "source_run": "49090195890",
+  "verified_at": "2026-12-13T09:02:22.671171+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 3,
-  "processed_count": 3,
-  "complete": false,
+  "accepted_count": 0,
+  "processed_count": 0,
+  "complete": true,
   "generation_errors": [],
-  "target_count": 3,
+  "target_count": 0,
   "published_count": 0,
   "accepted_complete": true
 }
