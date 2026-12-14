@@ -1,10 +1,39 @@
 {
-  "run_id": "49174867616",
-  "generated_at": "2026-12-14T01:50:51.367670+03:00",
+  "run_id": "49253981355",
+  "generated_at": "2026-12-14T12:26:17.899600+03:00",
   "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
-  "videos": [],
-  "errors": []
+  "videos": [
+    {
+      "video_id": "A5Qj1V268DQ",
+      "youtube_url": "https://youtu.be/A5Qj1V268DQ",
+      "publish_at_local": "2026-12-14T19:00:00+03:00",
+      "publish_at_utc": "2026-12-14T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 1,
+      "title": "İstanbul Havalimanı ARFF ekipleri 35 araçla 24/7 hazır",
+      "narration": "İstanbul Havalimanı ARFF ekipleri 24 7 hazır ARFF ekipleri İstanbul Havalimanının yaklaşık 76 virgül 5 milyon metrekarelik alanında 24 saat nöbet tutuyor Birim 35 özel maksatlı itfaiye aracıyla terminal binası ve 40 bin araç kapasiteli otoparkın yangın ve kurtarma emniyetinden sorumlu Personel pist ve taksi yollarına 3 dakikayı aşmadan ulaşarak acil durumlara hızlı müdahale ediyor Türkiyeden Haber kanalına abone ol",
+      "description": "ARFF ekipleri, 35 özel itfaiye aracıyla 76,5 milyon metrekarelik alanda 3 dakikada müdahale ediyor. Sizce bu hazırlık uçak güvenliğini artırır mı?",
+      "visual_query": "firefighter airport rescue",
+      "tags": [
+        "ARFF",
+        "İstanbul Havalimanı",
+        "uçak kazası",
+        "yangın güvenliği",
+        "havacılık"
+      ],
+      "video_path": "output/short_1.mp4",
+      "source_headline": "ARFF ekipleri olası uçak kazalarına karşı 7/24 nöbette",
+      "audience_bucket": "other",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-14T09:26:43.360040+00:00",
+      "source_modified_at": "",
+      "run_id": "49253981355"
+    }
+  ],
+  "errors": [],
+  "daily_existing_count": 0
 }
