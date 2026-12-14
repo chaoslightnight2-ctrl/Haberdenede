@@ -1,10 +1,39 @@
 {
-  "source_run": "49174867616",
-  "verified_at": "2026-12-13T22:51:44.129940+00:00",
-  "videos": [],
+  "source_run": "49253981355",
+  "verified_at": "2026-12-14T09:44:53.068241+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "A5Qj1V268DQ",
+      "youtube_url": "https://youtu.be/A5Qj1V268DQ",
+      "title": "İstanbul Havalimanı ARFF ekipleri 35 araçla 24/7 hazır",
+      "narration": "İstanbul Havalimanı ARFF ekipleri 24 7 hazır ARFF ekipleri İstanbul Havalimanının yaklaşık 76 virgül 5 milyon metrekarelik alanında 24 saat nöbet tutuyor Birim 35 özel maksatlı itfaiye aracıyla terminal binası ve 40 bin araç kapasiteli otoparkın yangın ve kurtarma emniyetinden sorumlu Personel pist ve taksi yollarına 3 dakikayı aşmadan ulaşarak acil durumlara hızlı müdahale ediyor Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-14T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-14T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 33.733333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/A5Qj1V268DQ.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
   "generation_errors": [],
   "target_count": 3,
