@@ -31,7 +31,8 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-14T09:26:43.360040+00:00",
       "source_modified_at": "",
-      "run_id": "49253981355"
+      "run_id": "49253981355",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
   "errors": [],
