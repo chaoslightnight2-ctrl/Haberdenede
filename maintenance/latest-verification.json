@@ -1,19 +1,19 @@
 {
-  "source_run": "49253981355",
-  "verified_at": "2026-12-14T09:44:53.068241+00:00",
+  "source_run": "49456083233",
+  "verified_at": "2026-12-15T03:56:49.160080+00:00",
   "videos": [
     {
       "index": 1,
-      "video_id": "A5Qj1V268DQ",
-      "youtube_url": "https://youtu.be/A5Qj1V268DQ",
-      "title": "İstanbul Havalimanı ARFF ekipleri 35 araçla 24/7 hazır",
-      "narration": "İstanbul Havalimanı ARFF ekipleri 24 7 hazır ARFF ekipleri İstanbul Havalimanının yaklaşık 76 virgül 5 milyon metrekarelik alanında 24 saat nöbet tutuyor Birim 35 özel maksatlı itfaiye aracıyla terminal binası ve 40 bin araç kapasiteli otoparkın yangın ve kurtarma emniyetinden sorumlu Personel pist ve taksi yollarına 3 dakikayı aşmadan ulaşarak acil durumlara hızlı müdahale ediyor Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-14T16:00:00Z",
+      "video_id": "lD03GsCANts",
+      "youtube_url": "https://youtu.be/lD03GsCANts",
+      "title": "Erdoğan, G20'de Türkiye'nin %3 Büyümesini Açıkladı",
+      "narration": "Türkiye ekonomisi yüzde 3 büyüdü G20de duyuruldu Cumhurbaşkanı Erdoğan ABDdeki G20 Liderler Zirvesinde Büyüme ve Deregülasyon oturumunda Türkiye ekonomisinin son 25 çeyrekte büyümeye devam ettiğini belirtti 2026 yılının üçüncü çeyreğinde Türkiyenin yıllık büyüme oranı yüzde 3 olarak gerçekleşti Erdoğan üretim ve ihracat engellerinin kaldırılması ve yatırım ortamının iyileştirilmesi için yeni bir koordinasyon kurulu oluşturulduğunu vurguladı Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-15T16:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-14T16:00:00Z",
+        "publishAt": "2026-12-15T16:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,20 +23,76 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 33.733333,
+        "duration": 35.466667,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/A5Qj1V268DQ.jpg"
+      "preview": "maintenance/previews/lD03GsCANts.jpg"
+    },
+    {
+      "index": 2,
+      "video_id": "ood_Teof7E0",
+      "youtube_url": "https://youtu.be/ood_Teof7E0",
+      "title": "TŞOF: APP plakaları ücretsiz değişime dahil değil",
+      "narration": "APP plakaları ücretsiz değişimden hariç tutuldu TŞOF Genel Başkanı Yiğiner 31 Aralık 2026 tarihinde ücretsiz plaka değişimi kapsamında APP plakalarının yer almadığını açıkladı Yetkisiz kişi ve işletmeler tarafından üretilen standartlara aykırı APP plakalarının hiçbir şekilde ücretsiz değişime tabi olmadığı vurgulandı Karekodsuz plakaların da geçerli olduğu 1 Ocak 2024 öncesi basılan plakaların değiştirilmesine gerek olmadığı belirtildi Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-15T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-15T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 34.933333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/ood_Teof7E0.jpg"
+    },
+    {
+      "index": 3,
+      "video_id": "RB3Yqq1qTK8",
+      "youtube_url": "https://youtu.be/RB3Yqq1qTK8",
+      "title": "Abdullah Kiğılı’nın Cenazesi Üsküdar’da Aşiyan Mezarlığı’na Defnedildi",
+      "narration": "Abdullah Kiğılının son yolculuğu Üsküdarda gerçekleşti Abdullah Kiğılının naaşı Üsküdar Çilehane Camisinde ikindi namazının ardından Aşiyan Mezarlığına defnedildi Cenaze törenine Binali Yıldırım Davut Gül Aziz Yıldırım ve birçok spor yöneticisi katıldı Kiğılı 1943 Malatya doğumlu iş insanı ve spor camiasının sevilen bir figürüydü Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-15T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-15T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 28.866667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/RB3Yqq1qTK8.jpg"
     }
   ],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 3,
+  "processed_count": 3,
   "complete": false,
   "generation_errors": [],
   "target_count": 3,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
