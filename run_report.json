@@ -31,6 +31,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-15T03:35:42.770200+00:00",
       "source_modified_at": "",
+      "run_id": "49456083233",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "ood_Teof7E0",
+      "youtube_url": "https://youtu.be/ood_Teof7E0",
+      "publish_at_local": "2026-12-15T21:00:00+03:00",
+      "publish_at_utc": "2026-12-15T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 2,
+      "title": "TŞOF: APP plakaları ücretsiz değişime dahil değil",
+      "narration": "APP plakaları ücretsiz değişimden hariç tutuldu TŞOF Genel Başkanı Yiğiner 31 Aralık 2026 tarihinde ücretsiz plaka değişimi kapsamında APP plakalarının yer almadığını açıkladı Yetkisiz kişi ve işletmeler tarafından üretilen standartlara aykırı APP plakalarının hiçbir şekilde ücretsiz değişime tabi olmadığı vurgulandı Karekodsuz plakaların da geçerli olduğu 1 Ocak 2024 öncesi basılan plakaların değiştirilmesine gerek olmadığı belirtildi Türkiyeden Haber kanalına abone ol",
+      "description": "TŞOF Başkanı Yiğiner, APP plakalarının ücretsiz değişimden muaf olmadığını duyurdu. Sizce bu uygulama trafikte adaleti artırır mı?",
+      "visual_query": "person speaking announcement",
+      "tags": [
+        "plaka değişimi",
+        "APP plakaları",
+        "TŞOF",
+        "trafik düzenleme",
+        "ücretsiz plaka"
+      ],
+      "video_path": "output/short_2.mp4",
+      "source_headline": "TŞOF: APP plakalar ücretsiz değişim kapsamında değil",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-15T03:40:30.311908+00:00",
+      "source_modified_at": "",
       "run_id": "49456083233"
     }
   ],
