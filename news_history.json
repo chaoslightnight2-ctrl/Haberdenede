@@ -7031,7 +7031,8 @@
       "resolved_url": "https://www.trthaber.com/haber/gundem/abdullah-kigili-son-yolculuguna-ugurlandi-966534.html",
       "source_modified_at": "",
       "audience_bucket": "transport_cities",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
