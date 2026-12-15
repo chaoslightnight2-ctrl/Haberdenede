@@ -59,6 +59,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-15T03:40:30.311908+00:00",
       "source_modified_at": "",
+      "run_id": "49456083233",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "RB3Yqq1qTK8",
+      "youtube_url": "https://youtu.be/RB3Yqq1qTK8",
+      "publish_at_local": "2026-12-15T23:00:00+03:00",
+      "publish_at_utc": "2026-12-15T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 3,
+      "title": "Abdullah Kiğılı’nın Cenazesi Üsküdar’da Aşiyan Mezarlığı’na Defnedildi",
+      "narration": "Abdullah Kiğılının son yolculuğu Üsküdarda gerçekleşti Abdullah Kiğılının naaşı Üsküdar Çilehane Camisinde ikindi namazının ardından Aşiyan Mezarlığına defnedildi Cenaze törenine Binali Yıldırım Davut Gül Aziz Yıldırım ve birçok spor yöneticisi katıldı Kiğılı 1943 Malatya doğumlu iş insanı ve spor camiasının sevilen bir figürüydü Türkiyeden Haber kanalına abone ol",
+      "description": "Üsküdar Çilehane Camisi'nde ikindi namazının ardından Aşiyan Mezarlığı'na defnedilen iş insanı Abdullah Kiğılı, spor camiasının da saygı duyduğu bir figür olarak anıldı. Siz de onun gibi bir liderin mirasını nasıl değerlendiriyorsunuz?",
+      "visual_query": "funeral procession burial",
+      "tags": [
+        "Abdullah Kiğılı",
+        "cenaze",
+        "Üsküdar",
+        "Aşiyan Mezarlığı",
+        "Türk spor camiası"
+      ],
+      "video_path": "output/short_3.mp4",
+      "source_headline": "Abdullah Kiğılı son yolculuğuna uğurlandı",
+      "audience_bucket": "transport_cities",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-15T03:46:23.535505+00:00",
+      "source_modified_at": "",
       "run_id": "49456083233"
     }
   ],

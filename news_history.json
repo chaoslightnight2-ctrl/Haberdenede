@@ -7008,7 +7008,30 @@
       "resolved_url": "https://www.trthaber.com/haber/ekonomi/tsof-app-plakalar-ucretsiz-degisim-kapsaminda-degil-966545.html",
       "source_modified_at": "",
       "audience_bucket": "economy_life",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Abdullah Kiğılı’nın Cenazesi Üsküdar’da Aşiyan Mezarlığı’na Defnedildi",
+      "summary": "Kiğılı Yönetim Kurulu Başkanı, Türkiye Futbol Federasyonu TFF eski başkanlarından ve eski Fenerbahçe Kulübü Başkan Vekili Abdullah Kiğılı, son yolculuğuna uğurlandı.",
+      "url": "https://www.trthaber.com/haber/gundem/abdullah-kigili-son-yolculuguna-ugurlandi-966534.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-14T20:08:00+03:00",
+      "fingerprint": "5e91221a6551c7bbf7d53d278ec72793d9c0d299",
+      "viral_score": 52.26,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-15T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/RB3Yqq1qTK8",
+      "video_id": "RB3Yqq1qTK8",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-15T06:56:04.047378+03:00",
+      "publish_at_utc": "2026-12-15T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Abdullah Kiğılı son yolculuğuna uğurlandı",
+      "resolved_url": "https://www.trthaber.com/haber/gundem/abdullah-kigili-son-yolculuguna-ugurlandi-966534.html",
+      "source_modified_at": "",
+      "audience_bucket": "transport_cities",
+      "hook_style": "concrete_question"
     }
   ]
 }
