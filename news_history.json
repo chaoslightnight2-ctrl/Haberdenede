@@ -7033,6 +7033,28 @@
       "audience_bucket": "transport_cities",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Erdoğan, Miami G20'de 'Made in EU' tasarısına sert tepki gösterdi",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Made in EU\" tasarısına ilişkin, söz konusu tasarının Gümrük Birliği'nin esasına, ekonomik gerçeklere ve ortaklık hukukuna aykırı olduğunu ifade etti. \"Bu konu bizim için olduğu kadar Avrupa Birliği üyesi ülkeler için de önemlidir. Türkiye'yi dışlayan hiçbir politika Avrupa'da başarılı olamaz\" dedi.",
+      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T17:00:00+03:00",
+      "fingerprint": "c5005c1c660331bfa23120f2151c39c7f176a2b1",
+      "viral_score": 80.19,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-17T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/0bVZhH7L1Is",
+      "video_id": "0bVZhH7L1Is",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-17T04:51:19.540537+03:00",
+      "publish_at_utc": "2026-12-17T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Cumhurbaşkanı Erdoğan: Türkiye'yi dışlayan hiçbir politika Avrupa'da başarılı olamaz",
+      "resolved_url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html",
+      "source_modified_at": "",
+      "audience_bucket": "other",
+      "hook_style": "direct_change"
     }
   ]
 }

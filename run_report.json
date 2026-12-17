@@ -1,10 +1,39 @@
 {
-  "run_id": "49937233524",
-  "generated_at": "2026-12-17T03:02:13.892346+03:00",
+  "run_id": "49953180981",
+  "generated_at": "2026-12-17T04:44:54.173167+03:00",
   "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
-  "videos": [],
-  "errors": []
+  "videos": [
+    {
+      "video_id": "0bVZhH7L1Is",
+      "youtube_url": "https://youtu.be/0bVZhH7L1Is",
+      "publish_at_local": "2026-12-17T19:00:00+03:00",
+      "publish_at_utc": "2026-12-17T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 1,
+      "title": "Erdoğan, Miami G20'de 'Made in EU' tasarısına sert tepki gösterdi",
+      "narration": "Erdoğan Miami G20de Made in EUyi kınadı Cumhurbaşkanı Erdoğan Miamideki G20 Liderler Zirvesinde korumacılık politikalarına ve Made in EU tasarısına sert bir tepki gösterdi Türkiyenin Gümrük Birliği üyesi olduğunu ve Avrupanın üretim zincirinde bir merkez olduğunu vurgulayarak Türkiyeyi dışlayan hiçbir politika Avrupada başarılı olamaz dedi Türkiyeden Haber kanalına abone ol",
+      "description": "Erdoğan, Miami'deki G20 Zirvesi'nde Avrupa'nın 'Made in EU' tasarısının Türkiye'yi dışlamasını eleştirerek, bu politikanın başarısız olacağını söyledi. Sizce Avrupa, Türkiye'yi dışlamadan ortak bir ekonomik gelecek inşa edebilir mi?",
+      "visual_query": "president speaking microphone",
+      "tags": [
+        "Erdoğan",
+        "G20",
+        "Made in EU",
+        "korumacılık",
+        "Türkiye-AB ilişkileri"
+      ],
+      "video_path": "output/short_1.mp4",
+      "source_headline": "Cumhurbaşkanı Erdoğan: Türkiye'yi dışlayan hiçbir politika Avrupa'da başarılı olamaz",
+      "audience_bucket": "other",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-17T01:45:24.399340+00:00",
+      "source_modified_at": "",
+      "run_id": "49953180981"
+    }
+  ],
+  "errors": [],
+  "daily_existing_count": 0
 }
