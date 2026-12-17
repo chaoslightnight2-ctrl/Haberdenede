@@ -59,6 +59,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-17T01:51:24.864157+00:00",
       "source_modified_at": "2026-12-16T13:37:00.747",
+      "run_id": "49953180981",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "ecb_u-4-AmU",
+      "youtube_url": "https://youtu.be/ecb_u-4-AmU",
+      "publish_at_local": "2026-12-17T23:00:00+03:00",
+      "publish_at_utc": "2026-12-17T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 3,
+      "title": "TENMAK ve Copenhagen Atomics’tan toryum yakıtı projesi",
+      "narration": "Türkiyede toryumdan nükleer yakıt üretimi yakında TENMAK Başkanı Abdullah Buğrahan Karaveli liderliğinde Copenhagen Atomics temsilcileri Ankara ve İstanbul laboratuvarlarını yerinde inceledi Görüşme sonucunda Copenhagen Atomics pilot tesisin kalite kontrolüne teknik destek sağlayacak ve işlenecek toryum bileşiklerini satın alacağına karar verdi Anlaşma toryumun yeni nesil nükleer teknolojilerde kullanılmasına yönelik çalışmaları Türkiyede ilerletiyor Türkiyeden Haber kanalına abone ol",
+      "description": "TENMAK ve Copenhagen Atomics, toryumun nükleer yakıta dönüştürülmesi için pilot tesis üzerinde teknik destek ve toryum alım anlaşması yaptı. Sizce bu adım Türkiye’nin enerji geleceğini nasıl etkiler?",
+      "visual_query": "team work",
+      "tags": [
+        "toryum",
+        "nükleer enerji",
+        "pilot tesis",
+        "TENMAK",
+        "Copenhagen Atomics"
+      ],
+      "video_path": "output/short_3.mp4",
+      "source_headline": "TENMAK ve Copenhagen Atomics, toryumun nükleer yakıta dönüştürülmesi için pilot tesis projesini görüştü",
+      "audience_bucket": "technology_science",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-17T01:57:21.788388+00:00",
+      "source_modified_at": "2026-12-16T16:58:07.767",
       "run_id": "49953180981"
     }
   ],

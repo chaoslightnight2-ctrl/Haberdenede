@@ -7077,7 +7077,30 @@
       "resolved_url": "https://www.aa.com.tr/tr/ekonomi/kozmetikte-turkiye-imzasi-tr-beauty-ile-guclenecek/4161014",
       "source_modified_at": "2026-12-16T13:37:00.747",
       "audience_bucket": "economy_life",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "TENMAK ve Copenhagen Atomics’tan toryum yakıtı projesi",
+      "summary": "Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu (TENMAK) Danimarka merkezli Copenhagen Atomics ile toryumun nükleer yakıt saflığına dönüştürülmesi için kurulması planlanan pilot tesis projesinin ayrıntılarını görüştü.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/tenmak-ve-copenhagen-atomics-toryumun-nukleer-yakita-donusturulmesi-icin-pilot-tesis-projesini-gorustu/4161396",
+      "source": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-12-16T16:53:20+03:00",
+      "fingerprint": "790ecd358b1c016e0db4f63d3f2afe92359c1c8b",
+      "viral_score": 47.01,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-17T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/ecb_u-4-AmU",
+      "video_id": "ecb_u-4-AmU",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-17T05:04:00.170779+03:00",
+      "publish_at_utc": "2026-12-17T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "TENMAK ve Copenhagen Atomics, toryumun nükleer yakıta dönüştürülmesi için pilot tesis projesini görüştü",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/tenmak-ve-copenhagen-atomics-toryumun-nukleer-yakita-donusturulmesi-icin-pilot-tesis-projesini-gorustu/4161396",
+      "source_modified_at": "2026-12-16T16:58:07.767",
+      "audience_bucket": "technology_science",
+      "hook_style": "direct_change"
     }
   ]
 }
