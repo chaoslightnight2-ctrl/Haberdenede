@@ -1,13 +1,98 @@
 {
-  "source_run": "49937233524",
-  "verified_at": "2026-12-17T00:03:14.877955+00:00",
-  "videos": [],
+  "source_run": "49953180981",
+  "verified_at": "2026-12-17T02:04:54.876672+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "0bVZhH7L1Is",
+      "youtube_url": "https://youtu.be/0bVZhH7L1Is",
+      "title": "Erdoğan, Miami G20'de 'Made in EU' tasarısına sert tepki gösterdi",
+      "narration": "Erdoğan Miami G20de Made in EUyi kınadı Cumhurbaşkanı Erdoğan Miamideki G20 Liderler Zirvesinde korumacılık politikalarına ve Made in EU tasarısına sert bir tepki gösterdi Türkiyenin Gümrük Birliği üyesi olduğunu ve Avrupanın üretim zincirinde bir merkez olduğunu vurgulayarak Türkiyeyi dışlayan hiçbir politika Avrupada başarılı olamaz dedi Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-17T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-17T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 28.466667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/0bVZhH7L1Is.jpg"
+    },
+    {
+      "index": 2,
+      "video_id": "PQeHwDaPsj8",
+      "youtube_url": "https://youtu.be/PQeHwDaPsj8",
+      "title": "TR Beauty ile Türkiye kozmetiği küresel sahnede",
+      "narration": "TR Beauty stratejisiyle kozmetik sektörü küresel sahnede KÜAD Başkanı Fuat Arslan Antalyada düzenlenen 10 Uluslararası Kozmetik Kongresinde TR Beauty stratejisinin 10 yıllık planını duyurdu Strateji ürün ham madde ve kültür unsurlarını birleştirerek Türkiye kozmetik markalarının küresel pazarda Beauty Country konumuna yükselmesini hedefliyor Arslan planın yedi fazdan oluşacağını ve ilk fazda yönetişim modeli kurularak tüm paydaşlarla koordineli bir ekosistem oluşturulacağını belirtti Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-17T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-17T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 37.166667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/PQeHwDaPsj8.jpg"
+    },
+    {
+      "index": 3,
+      "video_id": "ecb_u-4-AmU",
+      "youtube_url": "https://youtu.be/ecb_u-4-AmU",
+      "title": "TENMAK ve Copenhagen Atomics’tan toryum yakıtı projesi",
+      "narration": "Türkiyede toryumdan nükleer yakıt üretimi yakında TENMAK Başkanı Abdullah Buğrahan Karaveli liderliğinde Copenhagen Atomics temsilcileri Ankara ve İstanbul laboratuvarlarını yerinde inceledi Görüşme sonucunda Copenhagen Atomics pilot tesisin kalite kontrolüne teknik destek sağlayacak ve işlenecek toryum bileşiklerini satın alacağına karar verdi Anlaşma toryumun yeni nesil nükleer teknolojilerde kullanılmasına yönelik çalışmaları Türkiyede ilerletiyor Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-17T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-17T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 34.1,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/ecb_u-4-AmU.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 3,
+  "processed_count": 3,
   "complete": false,
   "generation_errors": [],
   "target_count": 3,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
