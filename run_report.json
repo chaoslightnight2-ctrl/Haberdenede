@@ -31,6 +31,34 @@
       "hook_style": "direct_change",
       "source_checked_at": "2026-12-17T01:45:24.399340+00:00",
       "source_modified_at": "",
+      "run_id": "49953180981",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "PQeHwDaPsj8",
+      "youtube_url": "https://youtu.be/PQeHwDaPsj8",
+      "publish_at_local": "2026-12-17T21:00:00+03:00",
+      "publish_at_utc": "2026-12-17T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 2,
+      "title": "TR Beauty ile Türkiye kozmetiği küresel sahnede",
+      "narration": "TR Beauty stratejisiyle kozmetik sektörü küresel sahnede KÜAD Başkanı Fuat Arslan Antalyada düzenlenen 10 Uluslararası Kozmetik Kongresinde TR Beauty stratejisinin 10 yıllık planını duyurdu Strateji ürün ham madde ve kültür unsurlarını birleştirerek Türkiye kozmetik markalarının küresel pazarda Beauty Country konumuna yükselmesini hedefliyor Arslan planın yedi fazdan oluşacağını ve ilk fazda yönetişim modeli kurularak tüm paydaşlarla koordineli bir ekosistem oluşturulacağını belirtti Türkiyeden Haber kanalına abone ol",
+      "description": "KÜAD Başkanı Fuat Arslan, Antalya’da “TR Beauty” stratejisini tanıttı; bu plan Türkiye kozmetik markalarını küresel pazarda öne çıkarmayı hedefliyor. Sizce bu yaklaşım sektöre ne kadar ivme kazandıracak?",
+      "visual_query": "conference presenter speaking",
+      "tags": [
+        "kozmetik",
+        "TR Beauty",
+        "KÜAD",
+        "Türkiye ekonomisi",
+        "uluslararası kongre"
+      ],
+      "video_path": "output/short_2.mp4",
+      "source_headline": "Kozmetikte Türkiye imzası \"TR Beauty\" ile güçlenecek",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-17T01:51:24.864157+00:00",
+      "source_modified_at": "2026-12-16T13:37:00.747",
       "run_id": "49953180981"
     }
   ],

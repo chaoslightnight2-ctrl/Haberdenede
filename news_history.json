@@ -7054,7 +7054,30 @@
       "resolved_url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html",
       "source_modified_at": "",
       "audience_bucket": "other",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "TR Beauty ile Türkiye kozmetiği küresel sahnede",
+      "summary": "Türkiye kozmetik sektörü, yerli markaları küresel pazarda daha güçlü bir konuma taşımak amacıyla geliştirdiği \"TR Beauty\" stratejisiyle ürün, kültür, turizm ve doğal kaynakları bir araya getirerek uluslararası marka kimliği oluşturmayı hedefliyor.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/kozmetikte-turkiye-imzasi-tr-beauty-ile-guclenecek/4161014",
+      "source": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-12-16T12:18:34+03:00",
+      "fingerprint": "abe8675e22347488bc30b6bc7c6483adfd14ebf7",
+      "viral_score": 47.69,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-17T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/PQeHwDaPsj8",
+      "video_id": "PQeHwDaPsj8",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-17T04:57:17.404174+03:00",
+      "publish_at_utc": "2026-12-17T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Kozmetikte Türkiye imzası \"TR Beauty\" ile güçlenecek",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/kozmetikte-turkiye-imzasi-tr-beauty-ile-guclenecek/4161014",
+      "source_modified_at": "2026-12-16T13:37:00.747",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question"
     }
   ]
 }
