@@ -1,10 +1,39 @@
 {
-  "run_id": "50308665609",
-  "generated_at": "2026-12-18T16:50:32.977595+03:00",
+  "run_id": "50374577446",
+  "generated_at": "2026-12-18T22:45:44.783649+03:00",
   "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
-  "videos": [],
-  "errors": []
+  "videos": [
+    {
+      "video_id": "201t5cmxYa4",
+      "youtube_url": "https://youtu.be/201t5cmxYa4",
+      "publish_at_local": "2026-12-19T19:00:00+03:00",
+      "publish_at_utc": "2026-12-19T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 1,
+      "title": "BIST 100 haftada %2,17 artışla 11.009,96 puana ulaştı",
+      "narration": "BIST 100 haftada yüzde 2 virgül 17 yükseldi yatırımcılar dikkat BIST 100 endeksi önceki hafta kapanışına göre yüzde 2 virgül 17 artarak 11009 virgül 96 puandan haftayı tamamladı Hafta içinde en düşük 10707 virgül 79 puan ve en yüksek 11037 virgül 10 puan seviyelerini gördü Aynı dönemde ABD doları yüzde 0 virgül 40 yükselerek 51 virgül 4130 liraya euro ise yüzde 0 virgül 49 düşerek 55 virgül 0120 liraya geriledi Türkiyeden Haber kanalına abone ol",
+      "description": "BIST 100 endeksi haftada %2,17 yükseldi, altın ve döviz fiyatları ise dalgalandı. Sizce bu hareketler piyasayı nasıl etkileyecek?",
+      "visual_query": "stock index rises",
+      "tags": [
+        "bist100",
+        "hisse senedi",
+        "döviz",
+        "altın fiyatları",
+        "yatırım fonları"
+      ],
+      "video_path": "output/short_1.mp4",
+      "source_headline": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-18T19:46:16.712993+00:00",
+      "source_modified_at": "",
+      "run_id": "50374577446"
+    }
+  ],
+  "errors": [],
+  "daily_existing_count": 0
 }
