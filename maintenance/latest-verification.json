@@ -1,10 +1,39 @@
 {
-  "source_run": "50308665609",
-  "verified_at": "2026-12-18T13:51:35.320826+00:00",
-  "videos": [],
+  "source_run": "50374577446",
+  "verified_at": "2026-12-18T20:04:47.130762+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "201t5cmxYa4",
+      "youtube_url": "https://youtu.be/201t5cmxYa4",
+      "title": "BIST 100 haftada %2,17 artışla 11.009,96 puana ulaştı",
+      "narration": "BIST 100 haftada yüzde 2 virgül 17 yükseldi yatırımcılar dikkat BIST 100 endeksi önceki hafta kapanışına göre yüzde 2 virgül 17 artarak 11009 virgül 96 puandan haftayı tamamladı Hafta içinde en düşük 10707 virgül 79 puan ve en yüksek 11037 virgül 10 puan seviyelerini gördü Aynı dönemde ABD doları yüzde 0 virgül 40 yükselerek 51 virgül 4130 liraya euro ise yüzde 0 virgül 49 düşerek 55 virgül 0120 liraya geriledi Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-19T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-19T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 39.6,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/201t5cmxYa4.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
   "generation_errors": [],
   "target_count": 3,
