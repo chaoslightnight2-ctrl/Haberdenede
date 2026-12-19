@@ -1,19 +1,19 @@
 {
-  "source_run": "50374577446",
-  "verified_at": "2026-12-18T20:04:47.130762+00:00",
+  "source_run": "50416269833",
+  "verified_at": "2026-12-19T00:29:06.235241+00:00",
   "videos": [
     {
       "index": 1,
-      "video_id": "201t5cmxYa4",
-      "youtube_url": "https://youtu.be/201t5cmxYa4",
-      "title": "BIST 100 haftada %2,17 artışla 11.009,96 puana ulaştı",
-      "narration": "BIST 100 haftada yüzde 2 virgül 17 yükseldi yatırımcılar dikkat BIST 100 endeksi önceki hafta kapanışına göre yüzde 2 virgül 17 artarak 11009 virgül 96 puandan haftayı tamamladı Hafta içinde en düşük 10707 virgül 79 puan ve en yüksek 11037 virgül 10 puan seviyelerini gördü Aynı dönemde ABD doları yüzde 0 virgül 40 yükselerek 51 virgül 4130 liraya euro ise yüzde 0 virgül 49 düşerek 55 virgül 0120 liraya geriledi Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-19T16:00:00Z",
+      "video_id": "m6vPAGwBhSk",
+      "youtube_url": "https://youtu.be/m6vPAGwBhSk",
+      "title": "Görme Engelli Öğrencinin Cezası Mahkemeyle İptal Edildi",
+      "narration": "Görme engelli öğrenciye verilen ceza mahkemeyle iptal edildi TİHEK görme engelli öğrencinin sınav koşullarının sağlanmadığını tespit ederek üniversiteye 20000 TL idari para cezası kesti Öğrencinin disiplin soruşturması ve kınama cezası idare mahkemesi kararıyla iptal edildi Mahkeme üniversitenin engelli adaylara makul düzenleme yapmadığını ve ayrımcılık yasağını ihlal ettiğini belirtti Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-19T18:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-19T16:00:00Z",
+        "publishAt": "2026-12-19T18:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,20 +23,48 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 39.6,
+        "duration": 32.0,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/201t5cmxYa4.jpg"
+      "preview": "maintenance/previews/m6vPAGwBhSk.jpg"
+    },
+    {
+      "index": 2,
+      "video_id": "tEwvdJR8afc",
+      "youtube_url": "https://youtu.be/tEwvdJR8afc",
+      "title": "Altın kilogram fiyatı 6,85 milyona geriledi",
+      "narration": "Altın fiyatı yüzde 0 virgül 64 düştü kilogramı 6 virgül 85 milyon lira Standart altının kilogram fiyatı gün sonunda yüzde 0 virgül 64 düşüşle 6 virgül 85 milyon lira olarak kaydedildi Bir önceki gün fiyat 6124 bin lira seviyesindeydi KMKTPde toplam işlem hacmi 3753476744 virgül 01 lira işlem miktarı ise 619 virgül 51 kilogram olarak gerçekleşti Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-19T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-19T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 35.733333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/tEwvdJR8afc.jpg"
     }
   ],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 2,
+  "processed_count": 2,
   "complete": false,
   "generation_errors": [],
-  "target_count": 3,
+  "target_count": 2,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
