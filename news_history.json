@@ -7145,7 +7145,30 @@
       "resolved_url": "https://www.trthaber.com/haber/turkiye/gorme-engelli-ogrenciye-uygun-kosul-saglamayan-universiteye-ayrimcilik-cezasi-967092.html",
       "source_modified_at": "",
       "audience_bucket": "health_education",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Altın kilogram fiyatı 6,85 milyona geriledi",
+      "summary": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda KMKTP standart altının kilogram fiyatı, günün sonunda 6 milyon 85 bin liraya düştü.",
+      "url": "https://www.trthaber.com/haber/ekonomi/altinin-gunu-dususle-kapatti-967102.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-18T16:50:00+03:00",
+      "fingerprint": "8c7bc712e5c87b6c7343ee124fa97e2e07295e5e",
+      "viral_score": 41.36,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-19T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/tEwvdJR8afc",
+      "video_id": "tEwvdJR8afc",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-19T03:27:17.961137+03:00",
+      "publish_at_utc": "2026-12-19T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Altının günü düşüşle kapattı",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/altinin-gunu-dususle-kapatti-967102.html",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question"
     }
   ]
 }
