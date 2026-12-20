@@ -7170,6 +7170,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Avrasya Tüneli 10. Yılda 3,1 Milyar Dolar Katkı",
+      "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul'un Avrupa ve Anadolu yakalarını birbirine bağlayan Avrasya Tüneli'nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı sağladığını açıkladı.",
+      "url": "https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-20T11:47:00+03:00",
+      "fingerprint": "df24c93f6fc98d2f56b80cfc03de2b76942eea48",
+      "viral_score": 70.78,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-20T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/zjmwMpdVsuU",
+      "video_id": "zjmwMpdVsuU",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-20T16:32:49.394563+03:00",
+      "publish_at_utc": "2026-12-20T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Avrasya Tüneli'nden ülke ekonomisine 3,1 milyar dolarlık katkı",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }
