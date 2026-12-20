@@ -7193,6 +7193,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "direct_change",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Malatya İkizce'de 368 Konut Yarın Teslim Edilecek",
+      "summary": "Türkiye'nin en büyük deprem konutları yerleşim alanı olan Malatya'nın Yeşilyurt ilçesindeki İkizce Mahallesi'nde, son etapta tamamlanan 368 konutun teslimine yarın başlanacak.",
+      "url": "https://www.trthaber.com/haber/turkiye/malatya-ikizcede-368-deprem-konutunun-teslimine-yarin-baslanacak-967245.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-20T16:55:00+03:00",
+      "fingerprint": "d02b4bd96677d51b8254dc5733aa04ec8a8011f0",
+      "viral_score": 74.33,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-21T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/idjFey-Yd0Y",
+      "video_id": "idjFey-Yd0Y",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-20T22:35:46.836648+03:00",
+      "publish_at_utc": "2026-12-21T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Malatya İkizce'de 368 deprem konutunun teslimine yarın başlanacak",
+      "resolved_url": "https://www.trthaber.com/haber/turkiye/malatya-ikizcede-368-deprem-konutunun-teslimine-yarin-baslanacak-967245.html",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question"
     }
   ]
 }
