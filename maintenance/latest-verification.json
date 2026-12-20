@@ -1,10 +1,39 @@
 {
-  "source_run": "50555610141",
-  "verified_at": "2026-12-19T23:49:13.410605+00:00",
-  "videos": [],
+  "source_run": "50630036646",
+  "verified_at": "2026-12-20T13:44:51.507925+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "zjmwMpdVsuU",
+      "youtube_url": "https://youtu.be/zjmwMpdVsuU",
+      "title": "Avrasya Tüneli 10. Yılda 3,1 Milyar Dolar Katkı",
+      "narration": "Avrasya Tüneli 10 yılda 3 virgül 1 milyar dolar kazandırdı Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu Avrasya Tünelinin 10 yıl dönümünde ekonomik katkısının 3 virgül 1 milyar dolar olduğunu belirtti Tünel günlük yaklaşık 80 bin araç tarafından kullanılarak 285 milyon saat zaman ve 339 bin ton yakıt tasarrufu sağladı Bu süreçte 162 bin ton emisyon azaltımı gerçekleşmiş ve bu miktar 6 virgül 4 milyon ağacın çevresel etkisine eşdeğer Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-20T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-20T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 36.7,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/zjmwMpdVsuU.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
   "generation_errors": [],
   "target_count": 3,
