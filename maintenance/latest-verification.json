@@ -1,70 +1,13 @@
 {
-  "source_run": "50668667150",
-  "verified_at": "2026-12-20T19:39:02.097346+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "idjFey-Yd0Y",
-      "youtube_url": "https://youtu.be/idjFey-Yd0Y",
-      "title": "Malatya İkizce'de 368 Konut Yarın Teslim Edilecek",
-      "narration": "İkizcede 368 yeni konut yarın teslim edilecek Malatya Valisi Abdullah Erin İkizce Mahallesinde 3 Bölge 13 etap 368 konutun teslimine yarın başlanacağını duyurdu Bu etapta 30 dükkan 1 cami altyapı ve çevre düzenlemesi de tamamlandı İkizce Mahallesinde toplam 27618 konut 661 dükkan 5 cami 3 ilkokul 4 ortaokul 1 lise ve 2 anaokulu ihale edildi Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-21T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-21T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 33.833333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/idjFey-Yd0Y.jpg"
-    },
-    {
-      "index": 2,
-      "video_id": "WP_6wk62ntM",
-      "youtube_url": "https://youtu.be/WP_6wk62ntM",
-      "title": "Bakan Memişoğlu: 2.773 projeye 3,5 Milyar TL AR‑GE",
-      "narration": "Sağlıkta AR GE desteği 3 virgül 5 milyar lira Sağlık Bakanı Kemal Memişoğlu Türkiyede 5 bin 300ü aşkın proje başvurusu alındığını belirtti Bugüne kadar 2 bin 773 projeye toplam 3 milyar 477 milyon lira AR GE desteği sağlandığını açıkladı Ülkenin ilk yerli oksijenatör prototipi tamamlanmış olarak duyuruldu Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-21T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-21T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 28.566667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/WP_6wk62ntM.jpg"
-    }
-  ],
+  "source_run": "50699928127",
+  "verified_at": "2026-12-21T00:19:56.928475+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 2,
-  "processed_count": 2,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
   "generation_errors": [],
-  "target_count": 2,
+  "target_count": 1,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
