@@ -4,7 +4,7 @@
   "target_count": 1,
   "dry_run": false,
   "private_recovery": false,
-  "complete": false,
+  "complete": true,
   "videos": [
     {
       "video_id": "wV4q8bDW0uA",
@@ -31,7 +31,8 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-21T16:51:58.433452+00:00",
       "source_modified_at": "",
-      "run_id": "50850727331"
+      "run_id": "50850727331",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
   "errors": [],
