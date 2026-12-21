@@ -1,10 +1,39 @@
 {
-  "run_id": "50699928127",
-  "generated_at": "2026-12-21T03:18:59.689388+03:00",
+  "run_id": "50850727331",
+  "generated_at": "2026-12-21T19:51:34.464931+03:00",
   "target_count": 1,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
-  "videos": [],
-  "errors": []
+  "videos": [
+    {
+      "video_id": "wV4q8bDW0uA",
+      "youtube_url": "https://youtu.be/wV4q8bDW0uA",
+      "publish_at_local": "2026-12-21T23:00:00+03:00",
+      "publish_at_utc": "2026-12-21T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 1,
+      "title": "İstanbul’da Kıray, bahis soruşturmasında gözaltına alındı",
+      "narration": "Bahis soruşturmasıyla gözaltına alınan Kıray ne durumda İstanbul Cumhuriyet Başsavcılığı Tahir Ediz Kırayı yasa dışı bahis soruşturması kapsamında gözaltına aldı Sağlık kontrolü sonrası Kıray Çağlayandaki İstanbul Adliyesine getirildi ve ifadesi bekleniyor MASAK raporu Kırayın bazı para transferlerinin bahis kanununa aykırı olduğunu belirledi Türkiyeden Haber kanalına abone ol",
+      "description": "Tahir Ediz Kıray, yasa dışı bahis soruşturması nedeniyle gözaltına alındı. Sizce bu tür soruşturmalar sporu nasıl etkiler?",
+      "visual_query": "police arrest man",
+      "tags": [
+        "bahis",
+        "soruşturma",
+        "gözaltı",
+        "İstanbul",
+        "Tahir Ediz Kıray"
+      ],
+      "video_path": "output/short_1.mp4",
+      "source_headline": "Futbolda bahis soruşturması: Tahir Ediz Kıray adliyede",
+      "audience_bucket": "economy_life",
+      "hook_style": "concrete_question",
+      "source_checked_at": "2026-12-21T16:51:58.433452+00:00",
+      "source_modified_at": "",
+      "run_id": "50850727331"
+    }
+  ],
+  "errors": [],
+  "daily_existing_count": 2
 }
