@@ -59,6 +59,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-22T00:40:27.786190+00:00",
       "source_modified_at": "",
+      "run_id": "50935655179",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "ASBcxXg36y0",
+      "youtube_url": "https://youtu.be/ASBcxXg36y0",
+      "publish_at_local": "2026-12-22T23:00:00+03:00",
+      "publish_at_utc": "2026-12-22T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 3,
+      "title": "İstanbul Boğazköy'de Araç Patlaması: 3 Yaralı",
+      "narration": "İstanbulda park halindeki araçta ani patlama Olay saat 21 virgül 00de Boğazköy İstiklal Mahallesinde hafif ticari araçta patladı Patlama sonucu araçtaki üç kişinin el ve yüz bölgelerinde yanıklar oluştu Yaralılar Başakşehir Çam ve Sakura Şehir Hastanesine kaldırıldı polis nedenini araştırıyor Türkiyeden Haber kanalına abone ol",
+      "description": "Boğazköy İstiklal Mahallesi'nde hafif ticari araçta patlama gerçekleşti, üç kişi yanıkla hastaneye kaldırıldı. Sizce bu tür olayların önlenmesi için neler yapılmalı?",
+      "visual_query": "vehicle explosion fire",
+      "tags": [
+        "İstanbul",
+        "patlama",
+        "hafif ticari araç",
+        "yanık",
+        "polis soruşturması"
+      ],
+      "video_path": "output/short_3.mp4",
+      "source_headline": "İstanbul'da park halindeki hafif ticari araçta patlama",
+      "audience_bucket": "other",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-22T00:48:45.559295+00:00",
+      "source_modified_at": "",
       "run_id": "50935655179"
     }
   ],
