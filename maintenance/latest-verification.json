@@ -1,19 +1,19 @@
 {
-  "source_run": "50850727331",
-  "verified_at": "2026-12-21T16:55:40.727530+00:00",
+  "source_run": "50935655179",
+  "verified_at": "2026-12-22T00:57:35.528538+00:00",
   "videos": [
     {
       "index": 1,
-      "video_id": "wV4q8bDW0uA",
-      "youtube_url": "https://youtu.be/wV4q8bDW0uA",
-      "title": "İstanbul’da Kıray, bahis soruşturmasında gözaltına alındı",
-      "narration": "Bahis soruşturmasıyla gözaltına alınan Kıray ne durumda İstanbul Cumhuriyet Başsavcılığı Tahir Ediz Kırayı yasa dışı bahis soruşturması kapsamında gözaltına aldı Sağlık kontrolü sonrası Kıray Çağlayandaki İstanbul Adliyesine getirildi ve ifadesi bekleniyor MASAK raporu Kırayın bazı para transferlerinin bahis kanununa aykırı olduğunu belirledi Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-21T20:00:00Z",
+      "video_id": "x2wnFWdSM6Q",
+      "youtube_url": "https://youtu.be/x2wnFWdSM6Q",
+      "title": "TFF Yönetim Kurulu Üyesi Tahir Ediz Kıray Tutuklandı",
+      "narration": "TFF yöneticisi Tahir Ediz Kıray tutuklandı İstanbul Cumhuriyet Başsavcılığı Tahir Ediz Kırayı gözaltına alarak sağlık kontrolünden sonra Çağlayandaki İstanbul Adliyesine götürdü Savcılık ifadesinin ardından sulh ceza hakimliği Kırayın tutuklanmasına karar verdi Soruşturma Kırayın şirket ortaklıkları ve banka hesaplarını inceleyerek bazı para transferlerinin 7258 sayılı yasa kapsamında suç oluşturduğunu belirledi Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-22T16:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-21T20:00:00Z",
+        "publishAt": "2026-12-22T16:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,20 +23,76 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 28.4,
+        "duration": 33.566667,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/wV4q8bDW0uA.jpg"
+      "preview": "maintenance/previews/x2wnFWdSM6Q.jpg"
+    },
+    {
+      "index": 2,
+      "video_id": "7C110VxQoAo",
+      "youtube_url": "https://youtu.be/7C110VxQoAo",
+      "title": "Afganistan'a 801 ton 26. İyilik Treni 22 Aralık'ta",
+      "narration": "Afganistana 801 ton yardım 26 İyilik Treniyle yola çıktı AFAD 26 İyilik Treninin 22 Aralıkta Ankara Garından hareket edeceğini duyurdu Trende 3500 gıda kolisi 205 ton gıda 199 ton un 2094 çadır ve 166 ton diğer malzeme bulunuyor Türkiye şimdiye kadar 25 trenle toplam 11739 ton yardım göndererek Afganistanda yaklaşık 45 nüfusu destekledi Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-22T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-22T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 34.066667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/7C110VxQoAo.jpg"
+    },
+    {
+      "index": 3,
+      "video_id": "ASBcxXg36y0",
+      "youtube_url": "https://youtu.be/ASBcxXg36y0",
+      "title": "İstanbul Boğazköy'de Araç Patlaması: 3 Yaralı",
+      "narration": "İstanbulda park halindeki araçta ani patlama Olay saat 21 virgül 00de Boğazköy İstiklal Mahallesinde hafif ticari araçta patladı Patlama sonucu araçtaki üç kişinin el ve yüz bölgelerinde yanıklar oluştu Yaralılar Başakşehir Çam ve Sakura Şehir Hastanesine kaldırıldı polis nedenini araştırıyor Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-22T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-22T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 26.8,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/ASBcxXg36y0.jpg"
     }
   ],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 3,
+  "processed_count": 3,
   "complete": false,
   "generation_errors": [],
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": true
 }
