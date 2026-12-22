@@ -7262,6 +7262,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "TFF Yönetim Kurulu Üyesi Tahir Ediz Kıray Tutuklandı",
+      "summary": "İstanbul'da yürütülen yasa dışı bahis soruşturması kapsamında gözaltına alınan Türkiye Futbol Federasyonu TFF A Milli Takım'dan sorumlu yönetim kurulu üyesi Tahir Ediz Kıray tutuklandı.",
+      "url": "https://www.trthaber.com/haber/turkiye/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesi-tutuklandi-967372.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-21T21:40:00+03:00",
+      "fingerprint": "3bf805d5efbd3151ca30c4296b8ee741b83fad0e",
+      "viral_score": 86.62,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-22T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/x2wnFWdSM6Q",
+      "video_id": "x2wnFWdSM6Q",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-22T03:40:24.869130+03:00",
+      "publish_at_utc": "2026-12-22T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Yasa dışı bahis soruşturmasında TFF yönetim kurulu üyesi tutuklandı",
+      "resolved_url": "https://www.trthaber.com/haber/turkiye/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesi-tutuklandi-967372.html",
+      "source_modified_at": "",
+      "audience_bucket": "other",
+      "hook_style": "direct_change"
     }
   ]
 }
