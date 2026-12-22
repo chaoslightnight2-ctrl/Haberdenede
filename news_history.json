@@ -7283,7 +7283,30 @@
       "resolved_url": "https://www.trthaber.com/haber/turkiye/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesi-tutuklandi-967372.html",
       "source_modified_at": "",
       "audience_bucket": "other",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Afganistan'a 801 ton 26. İyilik Treni 22 Aralık'ta",
+      "summary": "Türkiye'nin, ağırlaşan kış şartları nedeniyle Afganistan'a göndereceği yaklaşık 801 ton insani yardım malzemesini taşıyacak 26. İyilik Treni, yarın Ankara'dan uğurlanacak.",
+      "url": "https://www.trthaber.com/haber/gundem/afganistana-26-iyilik-treni-ile-801-ton-yardim-gonderilecek-967370.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-21T20:35:00+03:00",
+      "fingerprint": "508a3244374bc82fa399e4199ac842c6df7777d9",
+      "viral_score": 57.88,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-22T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/7C110VxQoAo",
+      "video_id": "7C110VxQoAo",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-22T03:48:42.779335+03:00",
+      "publish_at_utc": "2026-12-22T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Afganistan'a 26. İyilik Treni ile 801 ton yardım gönderilecek",
+      "resolved_url": "https://www.trthaber.com/haber/gundem/afganistana-26-iyilik-treni-ile-801-ton-yardim-gonderilecek-967370.html",
+      "source_modified_at": "",
+      "audience_bucket": "transport_cities",
+      "hook_style": "concrete_question"
     }
   ]
 }
