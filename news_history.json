@@ -7331,6 +7331,28 @@
       "audience_bucket": "other",
       "hook_style": "direct_change",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Türkiye‑Suudi Arabistan ortak savunma üretimi görüşü",
+      "summary": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, Suudi Arabistan Devlet Bakanı, Bakanlar Kurulu Üyesi ve Askeri Sanayi Genel İdaresi (GAMI) Başkan Vekili Bandar bin İbrahim el-Hureyf ve beraberindeki heyeti Başkanlık'ta ağırladı.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-suudi-arabistan-savunma-sanayisinde-ortak-uretim-imkanlarini-ele-aldi/4167677",
+      "source": "Anadolu Ajansı Ekonomi",
+      "published_at": "2026-12-22T20:24:16+03:00",
+      "fingerprint": "5bf1b0c11a64f5863d81f8bebe346549949554a7",
+      "viral_score": 68.55,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-23T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/J_lCtzzLCIs",
+      "video_id": "J_lCtzzLCIs",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-23T04:16:38.501863+03:00",
+      "publish_at_utc": "2026-12-23T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Türkiye ile Suudi Arabistan, savunma sanayisinde ortak üretim imkanlarını ele aldı",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-suudi-arabistan-savunma-sanayisinde-ortak-uretim-imkanlarini-ele-aldi/4167677",
+      "source_modified_at": "2026-12-22T20:28:14.797",
+      "audience_bucket": "other",
+      "hook_style": "concrete_question"
     }
   ]
 }
