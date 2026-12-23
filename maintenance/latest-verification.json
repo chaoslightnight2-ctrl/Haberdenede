@@ -1,19 +1,19 @@
 {
-  "source_run": "51215571248",
-  "verified_at": "2026-12-23T01:25:16.317497+00:00",
+  "source_run": "51361067942",
+  "verified_at": "2026-12-23T15:10:09.548195+00:00",
   "videos": [
     {
       "index": 1,
-      "video_id": "J_lCtzzLCIs",
-      "youtube_url": "https://youtu.be/J_lCtzzLCIs",
-      "title": "Türkiye‑Suudi Arabistan ortak savunma üretimi görüşü",
-      "narration": "Türkiye ve Suudi Arabistan savunma işbirliğini derinleştiriyor Savunma Sanayii Başkanlığı Türkiye ile Suudi Arabistan arasında ortak savunma üretim imkanlarını değerlendirmek üzere Ankarada bir dizi temas gerçekleştirildiğini duyurdu Suudi Arabistan Ulusal Acil Durum Yönetim Kurumu Başkanı Mohammed Saud Al Tamimi ve Savunma Bakan Yardımcısı Khaled Bin Hussein Al Biyari HAB ve TUSAŞ ziyaretlerinde Türk havacılık uzay sanayisinin üretim ekosistemi ve teknolojik yetkinliklerini inceledi Haluk Görgün iki ülkenin savunma sanayi ilişkilerini karşılıklı güven ortak fayda ve uzun vadeli işbirliği temelinde ilerletmek için çalışmaların sürdüğünü vurguladı Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-23T16:00:00Z",
+      "video_id": "avDoVUKmRWo",
+      "youtube_url": "https://youtu.be/avDoVUKmRWo",
+      "title": "Erdoğan: Terörsüz Türkiye Projesi 2026'da Olgunlaştı",
+      "narration": "Terörsüz Türkiye projesi 2026da somut adım attı Cumhurbaşkanı Erdoğan TBMM Grup Toplantısında Terörsüz Türkiye projesinin 2026da somut neticeler verdiğini vurguladı Erdoğan 40 yıldır ülkenin enerjisini tüketen terör çarkının kırıldığını ve kalıcı huzura doğru ilerlediğini belirtti Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-23T18:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-23T16:00:00Z",
+        "publishAt": "2026-12-23T18:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,26 +23,48 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 45.8,
+        "duration": 26.5,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/J_lCtzzLCIs.jpg"
+      "preview": "maintenance/previews/avDoVUKmRWo.jpg"
+    },
+    {
+      "index": 2,
+      "video_id": "Dgr9iI2LyQc",
+      "youtube_url": "https://youtu.be/Dgr9iI2LyQc",
+      "title": "38 Yaşındaki İsaeva’nın Antalya’da Kanser Tümörü Temizlendi",
+      "narration": "Antalyada 38 yaşındaki Kırgız hastanın kanser tümörü tamamen temizlendi 38 yaşındaki Kırgız hastanın tiroid kanseri nedeniyle Antalya Eğitim ve Araştırma Hastanesinde yapılan ameliyatla tümörlü dokuları tamamen temizlendi Prof Dr Arif Aslaner ve Prof Dr Özer Erdem Gür koordinasyonundaki ekip boyun bölgesindeki yaygın metastazları çıkararak hastanın dikişlerini 9 günde alıp taburcu etti Hasta ameliyat sonrası durumunun iyi olduğunu ve Türkiyeye ilk kez geldiğini söyleyerek sağlık hizmetlerinden memnuniyetini dile getirdi Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-23T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-23T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 40.233333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/Dgr9iI2LyQc.jpg"
     }
   ],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 2,
+  "processed_count": 2,
   "complete": false,
-  "generation_errors": [
-    {
-      "source": "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır",
-      "stage": "generation",
-      "error": "visual_query yalnızca İngilizce arama kelimeleri içermeli"
-    }
-  ],
-  "target_count": 3,
+  "generation_errors": [],
+  "target_count": 2,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
