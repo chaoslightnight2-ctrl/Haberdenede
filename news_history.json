@@ -7354,6 +7354,28 @@
       "audience_bucket": "other",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Erdoğan: Terörsüz Türkiye Projesi 2026'da Olgunlaştı",
+      "summary": "Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan, \"Terörsüz Türkiye projesi bir partinin, bir grubun projesi değil, Türkiye projesidir. Bu defter kapandığında ekonomimiz, ticaretimiz, turizmimiz daha farklı bir ivme yakalayacak, Türkiye zincirlerinden, prangalarından ebediyen kurtulmuş şekilde yeni bir hikaye yazmaya başlayacak\" dedi.",
+      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-projesi-bir-grubun-projesi-degil-turkiye-projesidir-967614.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-23T12:19:00+03:00",
+      "fingerprint": "bfd7d69aaf9e82adfa2fff5e0ede31c2f69a583d",
+      "viral_score": 83.1,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-23T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/avDoVUKmRWo",
+      "video_id": "avDoVUKmRWo",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-23T17:59:01.836378+03:00",
+      "publish_at_utc": "2026-12-23T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye projesi bir grubun projesi değil, Türkiye projesidir",
+      "resolved_url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-projesi-bir-grubun-projesi-degil-turkiye-projesidir-967614.html",
+      "source_modified_at": "",
+      "audience_bucket": "other",
+      "hook_style": "direct_change"
     }
   ]
 }

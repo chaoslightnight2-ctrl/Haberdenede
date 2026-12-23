@@ -1,46 +1,39 @@
 {
-  "run_id": "51215571248",
-  "generated_at": "2026-12-23T04:10:41.579856+03:00",
-  "target_count": 3,
+  "run_id": "51361067942",
+  "generated_at": "2026-12-23T17:52:37.462674+03:00",
+  "target_count": 2,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
   "videos": [
     {
-      "video_id": "J_lCtzzLCIs",
-      "youtube_url": "https://youtu.be/J_lCtzzLCIs",
-      "publish_at_local": "2026-12-23T19:00:00+03:00",
-      "publish_at_utc": "2026-12-23T16:00:00Z",
+      "video_id": "avDoVUKmRWo",
+      "youtube_url": "https://youtu.be/avDoVUKmRWo",
+      "publish_at_local": "2026-12-23T21:00:00+03:00",
+      "publish_at_utc": "2026-12-23T18:00:00Z",
       "upload_status": "api_insert_confirmed",
       "private_recovery": false,
       "index": 1,
-      "title": "Türkiye‑Suudi Arabistan ortak savunma üretimi görüşü",
-      "narration": "Türkiye ve Suudi Arabistan savunma işbirliğini derinleştiriyor Savunma Sanayii Başkanlığı Türkiye ile Suudi Arabistan arasında ortak savunma üretim imkanlarını değerlendirmek üzere Ankarada bir dizi temas gerçekleştirildiğini duyurdu Suudi Arabistan Ulusal Acil Durum Yönetim Kurumu Başkanı Mohammed Saud Al Tamimi ve Savunma Bakan Yardımcısı Khaled Bin Hussein Al Biyari HAB ve TUSAŞ ziyaretlerinde Türk havacılık uzay sanayisinin üretim ekosistemi ve teknolojik yetkinliklerini inceledi Haluk Görgün iki ülkenin savunma sanayi ilişkilerini karşılıklı güven ortak fayda ve uzun vadeli işbirliği temelinde ilerletmek için çalışmaların sürdüğünü vurguladı Türkiyeden Haber kanalına abone ol",
-      "description": "Savunma Sanayii Başkanlığı, Ankara’da Suudi Arabistan heyetiyle ortak üretim fırsatlarını değerlendirdi. Sizce bu işbirliği bölgesel güvenliğe nasıl etki eder?",
-      "visual_query": "turkey saudi meeting",
+      "title": "Erdoğan: Terörsüz Türkiye Projesi 2026'da Olgunlaştı",
+      "narration": "Terörsüz Türkiye projesi 2026da somut adım attı Cumhurbaşkanı Erdoğan TBMM Grup Toplantısında Terörsüz Türkiye projesinin 2026da somut neticeler verdiğini vurguladı Erdoğan 40 yıldır ülkenin enerjisini tüketen terör çarkının kırıldığını ve kalıcı huzura doğru ilerlediğini belirtti Türkiyeden Haber kanalına abone ol",
+      "description": "Erdoğan, terörle mücadelede büyük bir adım attıklarını söyledi. Sizce bu adım ülkenin güvenliğine nasıl yansıyacak?",
+      "visual_query": "president addressing parliament",
       "tags": [
-        "savunma sanayi",
-        "Türkiye",
-        "Suudi Arabistan",
-        "ortak üretim",
-        "TUSAŞ"
+        "terör",
+        "güvenlik",
+        "Erdoğan",
+        "TBMM",
+        "Türkiye"
       ],
       "video_path": "output/short_1.mp4",
-      "source_headline": "Türkiye ile Suudi Arabistan, savunma sanayisinde ortak üretim imkanlarını ele aldı",
+      "source_headline": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye projesi bir grubun projesi değil, Türkiye projesidir",
       "audience_bucket": "other",
-      "hook_style": "concrete_question",
-      "source_checked_at": "2026-12-23T01:11:07.779143+00:00",
-      "source_modified_at": "2026-12-22T20:28:14.797",
-      "run_id": "51215571248",
-      "processing_status": "readback_scope_unavailable"
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-23T14:53:00.851261+00:00",
+      "source_modified_at": "",
+      "run_id": "51361067942"
     }
   ],
-  "errors": [
-    {
-      "source": "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır",
-      "stage": "generation",
-      "error": "visual_query yalnızca İngilizce arama kelimeleri içermeli"
-    }
-  ],
-  "daily_existing_count": 0
+  "errors": [],
+  "daily_existing_count": 1
 }
