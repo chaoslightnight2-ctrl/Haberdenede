@@ -1,70 +1,13 @@
 {
-  "source_run": "51361067942",
-  "verified_at": "2026-12-23T15:10:09.548195+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "avDoVUKmRWo",
-      "youtube_url": "https://youtu.be/avDoVUKmRWo",
-      "title": "Erdoğan: Terörsüz Türkiye Projesi 2026'da Olgunlaştı",
-      "narration": "Terörsüz Türkiye projesi 2026da somut adım attı Cumhurbaşkanı Erdoğan TBMM Grup Toplantısında Terörsüz Türkiye projesinin 2026da somut neticeler verdiğini vurguladı Erdoğan 40 yıldır ülkenin enerjisini tüketen terör çarkının kırıldığını ve kalıcı huzura doğru ilerlediğini belirtti Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-23T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-23T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 26.5,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/avDoVUKmRWo.jpg"
-    },
-    {
-      "index": 2,
-      "video_id": "Dgr9iI2LyQc",
-      "youtube_url": "https://youtu.be/Dgr9iI2LyQc",
-      "title": "38 Yaşındaki İsaeva’nın Antalya’da Kanser Tümörü Temizlendi",
-      "narration": "Antalyada 38 yaşındaki Kırgız hastanın kanser tümörü tamamen temizlendi 38 yaşındaki Kırgız hastanın tiroid kanseri nedeniyle Antalya Eğitim ve Araştırma Hastanesinde yapılan ameliyatla tümörlü dokuları tamamen temizlendi Prof Dr Arif Aslaner ve Prof Dr Özer Erdem Gür koordinasyonundaki ekip boyun bölgesindeki yaygın metastazları çıkararak hastanın dikişlerini 9 günde alıp taburcu etti Hasta ameliyat sonrası durumunun iyi olduğunu ve Türkiyeye ilk kez geldiğini söyleyerek sağlık hizmetlerinden memnuniyetini dile getirdi Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-23T20:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-23T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 40.233333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/Dgr9iI2LyQc.jpg"
-    }
-  ],
+  "source_run": "51432945061",
+  "verified_at": "2026-12-23T20:41:01.001406+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 2,
-  "processed_count": 2,
-  "complete": false,
+  "accepted_count": 0,
+  "processed_count": 0,
+  "complete": true,
   "generation_errors": [],
-  "target_count": 2,
+  "target_count": 0,
   "published_count": 0,
   "accepted_complete": true
 }
