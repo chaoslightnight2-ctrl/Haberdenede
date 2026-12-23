@@ -1,13 +1,48 @@
 {
-  "source_run": "51166601156",
-  "verified_at": "2026-12-22T20:57:33.415089+00:00",
-  "videos": [],
+  "source_run": "51215571248",
+  "verified_at": "2026-12-23T01:25:16.317497+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "J_lCtzzLCIs",
+      "youtube_url": "https://youtu.be/J_lCtzzLCIs",
+      "title": "Türkiye‑Suudi Arabistan ortak savunma üretimi görüşü",
+      "narration": "Türkiye ve Suudi Arabistan savunma işbirliğini derinleştiriyor Savunma Sanayii Başkanlığı Türkiye ile Suudi Arabistan arasında ortak savunma üretim imkanlarını değerlendirmek üzere Ankarada bir dizi temas gerçekleştirildiğini duyurdu Suudi Arabistan Ulusal Acil Durum Yönetim Kurumu Başkanı Mohammed Saud Al Tamimi ve Savunma Bakan Yardımcısı Khaled Bin Hussein Al Biyari HAB ve TUSAŞ ziyaretlerinde Türk havacılık uzay sanayisinin üretim ekosistemi ve teknolojik yetkinliklerini inceledi Haluk Görgün iki ülkenin savunma sanayi ilişkilerini karşılıklı güven ortak fayda ve uzun vadeli işbirliği temelinde ilerletmek için çalışmaların sürdüğünü vurguladı Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-23T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-23T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 45.8,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/J_lCtzzLCIs.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
-  "complete": true,
-  "generation_errors": [],
-  "target_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
+  "complete": false,
+  "generation_errors": [
+    {
+      "source": "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır",
+      "stage": "generation",
+      "error": "visual_query yalnızca İngilizce arama kelimeleri içermeli"
+    }
+  ],
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
