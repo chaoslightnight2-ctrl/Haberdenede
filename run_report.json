@@ -31,9 +31,16 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-23T01:11:07.779143+00:00",
       "source_modified_at": "2026-12-22T20:28:14.797",
-      "run_id": "51215571248"
+      "run_id": "51215571248",
+      "processing_status": "readback_scope_unavailable"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır",
+      "stage": "generation",
+      "error": "visual_query yalnızca İngilizce arama kelimeleri içermeli"
+    }
+  ],
   "daily_existing_count": 0
 }
