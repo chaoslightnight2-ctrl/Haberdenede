@@ -1,13 +1,98 @@
 {
-  "source_run": "51432945061",
-  "verified_at": "2026-12-23T20:41:01.001406+00:00",
-  "videos": [],
+  "source_run": "51480682192",
+  "verified_at": "2026-12-24T01:52:50.767768+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "_FlxHEuOKgE",
+      "youtube_url": "https://youtu.be/_FlxHEuOKgE",
+      "title": "Tekin'den 100. Yıl Açılışında Yeni Maarif Vizyonu",
+      "narration": "Talim ve Terbiye Kurulu 100 yılını kutladı vizyon ortaya çıktı Milli Eğitim Bakanı Yusuf Tekin Talim ve Terbiye Kurulu Başkanlığının 100 yıl dönümünde açılış töreninde konuştu Tekin programda Türkiye Yüzyılı Maarif Modeli ni tanıtarak daha hızlı ve fedakar bir çalışma ortamı vaat etti Kurul Başkanı Cem Gençoğlu kurumun Osmanlı maarif geleneğine dayandığını ve geleceğe yönelik sorumluluklarını vurguladı Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-24T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-24T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 30.633333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/_FlxHEuOKgE.jpg"
+    },
+    {
+      "index": 2,
+      "video_id": "0IEfaordfUc",
+      "youtube_url": "https://youtu.be/0IEfaordfUc",
+      "title": "İBB İhalesinde 500 Milyon TL Hak Edişi Bekletildi",
+      "narration": "İBB ihalesinde hak ediş ödemeleri bekletildi İBB Yol Bakım ve Onarım Müdürlüğünün 1006378450 TL bedelli agrega alım ihalesinde kazanan firma yaklaşık 500 milyon TL tutarındaki hak ediş ödemelerinin kasten bekletildiğini savunuyor Mütalaada sanık Serbülend Danışın Baki Aydönerin kurduğu sisteme pay vermediği sürece hak edişlerin ödenmeyeceği yönünde baskı yaptığı iddia edildi Savcılık taşınmazların bedelsiz devrinin ardından bir gün içinde 160088300 virgül 50 TL tutarındaki iki ödemenin yüklenici firmanın hesaplarına aktarıldığını tespit etti Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-24T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-24T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 46.433333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/0IEfaordfUc.jpg"
+    },
+    {
+      "index": 3,
+      "video_id": "mDQUMWPJ6DY",
+      "youtube_url": "https://youtu.be/mDQUMWPJ6DY",
+      "title": "Dervişoğlu, TBMM bütçe görüşmelerini sert eleştirdi",
+      "narration": "TBMMonun bütçe tartışması Dervişoğlundan sert eleştiri aldı İYİ Parti Genel Başkanı Müsavat Dervişoğlu TBMMde grup toplantısında bütçe görüşmelerine karşı eleştiri yaptı Dervişoğlu 50 bin öğretmenin tayin edilmesi için üç önerge verdiklerini ancak kabul edilmediğini belirtti Ayrıca Toprak Mahsulleri Ofisinden çalınan 18 milyon 365 kiloluk buğday ve 735 tırlık kaybın açıklanmasını talep etti Türkiyeden Haber kanalına abone ol",
+      "publish_at": "2026-12-24T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-24T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 34.4,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/mDQUMWPJ6DY.jpg"
+    }
+  ],
   "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
-  "complete": true,
+  "accepted_count": 3,
+  "processed_count": 3,
+  "complete": false,
   "generation_errors": [],
-  "target_count": 0,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": true
 }
