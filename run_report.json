@@ -1,12 +1,39 @@
 {
-  "run_id": "51432945061",
-  "generated_at": "2026-12-23T23:40:07.922790+03:00",
-  "target_count": 0,
+  "run_id": "51480682192",
+  "generated_at": "2026-12-24T04:16:26.584748+03:00",
+  "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
-  "complete": true,
-  "videos": [],
+  "complete": false,
+  "videos": [
+    {
+      "video_id": "_FlxHEuOKgE",
+      "youtube_url": "https://youtu.be/_FlxHEuOKgE",
+      "publish_at_local": "2026-12-24T19:00:00+03:00",
+      "publish_at_utc": "2026-12-24T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 1,
+      "title": "Tekin'den 100. Yıl Açılışında Yeni Maarif Vizyonu",
+      "narration": "Talim ve Terbiye Kurulu 100 yılını kutladı vizyon ortaya çıktı Milli Eğitim Bakanı Yusuf Tekin Talim ve Terbiye Kurulu Başkanlığının 100 yıl dönümünde açılış töreninde konuştu Tekin programda Türkiye Yüzyılı Maarif Modeli ni tanıtarak daha hızlı ve fedakar bir çalışma ortamı vaat etti Kurul Başkanı Cem Gençoğlu kurumun Osmanlı maarif geleneğine dayandığını ve geleceğe yönelik sorumluluklarını vurguladı Türkiyeden Haber kanalına abone ol",
+      "description": "MEB, Talim ve Terbiye Kurulu’nun 100. yılını kutlayarak 'Türkiye Yüzyılı Maarif Modeli'ni tanıttı. Sizce bu vizyon eğitimde ne kadar etki yaratacak?",
+      "visual_query": "minister opening ceremony",
+      "tags": [
+        "Milli Eğitim",
+        "Talim ve Terbiye",
+        "Maarif Modeli",
+        "Eğitim Reformu",
+        "100. Yıl"
+      ],
+      "video_path": "output/short_1.mp4",
+      "source_headline": "Bakan Tekin: Bize örnek gösterilen ülkeler şimdi bizden randevu istiyor",
+      "audience_bucket": "health_education",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-24T01:16:54.286055+00:00",
+      "source_modified_at": "",
+      "run_id": "51480682192"
+    }
+  ],
   "errors": [],
-  "daily_existing_count": 3,
-  "daily_target_satisfied": true
+  "daily_existing_count": 0
 }

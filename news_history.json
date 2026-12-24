@@ -7400,6 +7400,28 @@
       "audience_bucket": "health_education",
       "hook_style": "concrete_question",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Tekin'den 100. Yıl Açılışında Yeni Maarif Vizyonu",
+      "summary": "Milli Eğitim Bakanı Yusuf Tekin, Türkiye'nin PISA 2025'te OECD ortalamalarının üzerine çıktığını belirterek, \"20 yıl kadar önce bize örnek gösterilen ülkelerin eğitim birimleri bizlerden randevu istedi. En son Japonya heyeti gelmişti.\" dedi.",
+      "url": "https://www.trthaber.com/haber/egitim/bakan-tekin-bize-ornek-gosterilen-ulkeler-simdi-bizden-randevu-istiyor-967655.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-23T16:36:00+03:00",
+      "fingerprint": "228154fe3f2dcd4c6c979da789058bf374067eeb",
+      "viral_score": 64.31,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-24T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/_FlxHEuOKgE",
+      "video_id": "_FlxHEuOKgE",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-24T04:24:31.800678+03:00",
+      "publish_at_utc": "2026-12-24T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Bakan Tekin: Bize örnek gösterilen ülkeler şimdi bizden randevu istiyor",
+      "resolved_url": "https://www.trthaber.com/haber/egitim/bakan-tekin-bize-ornek-gosterilen-ulkeler-simdi-bizden-randevu-istiyor-967655.html",
+      "source_modified_at": "",
+      "audience_bucket": "health_education",
+      "hook_style": "direct_change"
     }
   ]
 }
