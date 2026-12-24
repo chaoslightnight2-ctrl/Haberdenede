@@ -59,6 +59,34 @@
       "hook_style": "concrete_question",
       "source_checked_at": "2026-12-24T01:24:34.445793+00:00",
       "source_modified_at": "",
+      "run_id": "51480682192",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "video_id": "mDQUMWPJ6DY",
+      "youtube_url": "https://youtu.be/mDQUMWPJ6DY",
+      "publish_at_local": "2026-12-24T23:00:00+03:00",
+      "publish_at_utc": "2026-12-24T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 3,
+      "title": "Dervişoğlu, TBMM bütçe görüşmelerini sert eleştirdi",
+      "narration": "TBMMonun bütçe tartışması Dervişoğlundan sert eleştiri aldı İYİ Parti Genel Başkanı Müsavat Dervişoğlu TBMMde grup toplantısında bütçe görüşmelerine karşı eleştiri yaptı Dervişoğlu 50 bin öğretmenin tayin edilmesi için üç önerge verdiklerini ancak kabul edilmediğini belirtti Ayrıca Toprak Mahsulleri Ofisinden çalınan 18 milyon 365 kiloluk buğday ve 735 tırlık kaybın açıklanmasını talep etti Türkiyeden Haber kanalına abone ol",
+      "description": "Müsavat Dervişoğlu, TBMM'de öğretmen tayini ve buğday skandalı gibi konularda bütçeye ret oyu verdi. Sizce bu eleştiriler Meclis'te değişim yaratır mı?",
+      "visual_query": "man speaking parliament",
+      "tags": [
+        "TBMM",
+        "bütçe",
+        "Müsavat Dervişoğlu",
+        "öğretmen tayini",
+        "buğday skandalı"
+      ],
+      "video_path": "output/short_3.mp4",
+      "source_headline": "Son Dakika... Müsavat Dervişoğlu'dan 'asgari ücret' tepkisi: 'Siz milletin refahını reddettiniz'",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-24T01:41:23.292620+00:00",
+      "source_modified_at": "",
       "run_id": "51480682192"
     }
   ],

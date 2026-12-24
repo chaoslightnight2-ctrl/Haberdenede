@@ -7444,7 +7444,30 @@
       "resolved_url": "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-ihale-ve-konut-usulsuzlukleri-anlatildi-967658.html",
       "source_modified_at": "",
       "audience_bucket": "economy_life",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Dervişoğlu, TBMM bütçe görüşmelerini sert eleştirdi",
+      "summary": "Son Dakika... Müsavat Dervişoğlu'dan 'asgari ücret' tepkisi: 'Siz milletin refahını reddettiniz' Cumhuriyet",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlhneVBNandGMnYwMWQ1MndfM05RWGFkWGNLNXc0NEwzcF80SndROXI1LW54R3ZZWHZfSW8teG1NMXVDSnFydGtJM1l0MDZGeDluNkprN3JCRmFrWXpILVQzaDFWZkduNlNJSmVKbGhTWmZPRXNDdzZNbm12Vi1POFZwbG52TVQxMTRlY25xZF9OVjhaUXEtOE9XaTVaVG16cnIxVkEyR3BsdXJwTTlzdjJSeTBQSmNQZ2h1RjRqdDhSdnpSaHRPVzdWN3JFNDA?oc=5",
+      "source": "Google News RSS",
+      "published_at": "2026-12-23T10:43:00+03:00",
+      "fingerprint": "ada9e6fce8ca5ab6605a975d15dfe7543c0dee4a",
+      "viral_score": 58.9,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-24T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/mDQUMWPJ6DY",
+      "video_id": "mDQUMWPJ6DY",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-24T04:51:52.270694+03:00",
+      "publish_at_utc": "2026-12-24T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Son Dakika... Müsavat Dervişoğlu'dan 'asgari ücret' tepkisi: 'Siz milletin refahını reddettiniz'",
+      "resolved_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlhneVBNandGMnYwMWQ1MndfM05RWGFkWGNLNXc0NEwzcF80SndROXI1LW54R3ZZWHZfSW8teG1NMXVDSnFydGtJM1l0MDZGeDluNkprN3JCRmFrWXpILVQzaDFWZkduNlNJSmVKbGhTWmZPRXNDdzZNbm12Vi1POFZwbG52TVQxMTRlY25xZF9OVjhaUXEtOE9XaTVaVG16cnIxVkEyR3BsdXJwTTlzdjJSeTBQSmNQZ2h1RjRqdDhSdnpSaHRPVzdWN3JFNDA?oc=5&hl=tr&gl=TR&ceid=TR:tr",
+      "source_modified_at": "",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }
