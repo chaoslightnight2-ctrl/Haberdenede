@@ -101,7 +101,62 @@
       "audience_bucket": "economy_life",
       "hook_style": "concrete_question",
       "generation_mode": "prompt_first_v1",
-      "script": "İBB ihalesinde hak ediş ödemeleri bekletildi İBB Yol Bakım ve Onarım Müdürlüğünün 1006378450 TL bedelli agrega alım ihalesinde kazanan firma yaklaşık 500 milyon TL tutarındaki hak ediş ödemelerinin kasten bekletildiğini savunuyor Mütalaada sanık Serbülend Danışın Baki Aydönerin kurduğu sisteme pay vermediği sürece hak edişlerin ödenmeyeceği yönünde baskı yaptığı iddia edildi Savcılık taşınmazların bedelsiz devrinin ardından bir gün içinde 160088300 virgül 50 TL tutarındaki iki ödemenin yüklenici firmanın hesaplarına aktarıldığını tespit etti Türkiyeden Haber kanalına abone ol"
+      "script": "İBB ihalesinde hak ediş ödemeleri bekletildi İBB Yol Bakım ve Onarım Müdürlüğünün 1006378450 TL bedelli agrega alım ihalesinde kazanan firma yaklaşık 500 milyon TL tutarındaki hak ediş ödemelerinin kasten bekletildiğini savunuyor Mütalaada sanık Serbülend Danışın Baki Aydönerin kurduğu sisteme pay vermediği sürece hak edişlerin ödenmeyeceği yönünde baskı yaptığı iddia edildi Savcılık taşınmazların bedelsiz devrinin ardından bir gün içinde 160088300 virgül 50 TL tutarındaki iki ödemenin yüklenici firmanın hesaplarına aktarıldığını tespit etti Türkiyeden Haber kanalına abone ol",
+      "scheduled_slot": "21:00",
+      "audio_path": "output/voiceover_2.mp3",
+      "background_path": "output/background_2.mp4",
+      "video_path": "output/short_2.mp4",
+      "video_id": "0IEfaordfUc",
+      "youtube_url": "https://youtu.be/0IEfaordfUc",
+      "publish_at_local": "2026-12-24T21:00:00+03:00",
+      "publish_at_utc": "2026-12-24T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false
+    },
+    {
+      "title": "Dervişoğlu, TBMM bütçe görüşmelerini sert eleştirdi",
+      "summary": "Son Dakika... Müsavat Dervişoğlu'dan 'asgari ücret' tepkisi: 'Siz milletin refahını reddettiniz' Cumhuriyet",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlhneVBNandGMnYwMWQ1MndfM05RWGFkWGNLNXc0NEwzcF80SndROXI1LW54R3ZZWHZfSW8teG1NMXVDSnFydGtJM1l0MDZGeDluNkprN3JCRmFrWXpILVQzaDFWZkduNlNJSmVKbGhTWmZPRXNDdzZNbm12Vi1POFZwbG52TVQxMTRlY25xZF9OVjhaUXEtOE9XaTVaVG16cnIxVkEyR3BsdXJwTTlzdjJSeTBQSmNQZ2h1RjRqdDhSdnpSaHRPVzdWN3JFNDA?oc=5",
+      "query": "Türkiye son dakika haberleri",
+      "source": "Google News RSS",
+      "published_at": "2026-12-23T10:43:00+03:00",
+      "fingerprint": "ada9e6fce8ca5ab6605a975d15dfe7543c0dee4a",
+      "viral_score": 58.9,
+      "topic_bucket": "siyaset_kamu",
+      "source_name": "cumhuriyet",
+      "resolved_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlhneVBNandGMnYwMWQ1MndfM05RWGFkWGNLNXc0NEwzcF80SndROXI1LW54R3ZZWHZfSW8teG1NMXVDSnFydGtJM1l0MDZGeDluNkprN3JCRmFrWXpILVQzaDFWZkduNlNJSmVKbGhTWmZPRXNDdzZNbm12Vi1POFZwbG52TVQxMTRlY25xZF9OVjhaUXEtOE9XaTVaVG16cnIxVkEyR3BsdXJwTTlzdjJSeTBQSmNQZ2h1RjRqdDhSdnpSaHRPVzdWN3JFNDA?oc=5&hl=tr&gl=TR&ceid=TR:tr",
+      "source_headline": "Son Dakika... Müsavat Dervişoğlu'dan 'asgari ücret' tepkisi: 'Siz milletin refahını reddettiniz'",
+      "source_modified_at": "",
+      "source_checked_at": "2026-12-24T01:41:23.292620+00:00",
+      "article_score": 122,
+      "article_text": "TBMM'de Bütçe görüşmelerinin ardından grup toplantıları yapılmaya başlandı. İYİ Parti Genel Başkanı Müsavat Dervişoğlu, partisinin Meclis'teki grup toplantısında gündeme ilişkin değerlendirmelerde bulundu. DERVİŞOĞLU: MİLLETİN REFAHINI REDDETTİNİZ Dervişoğlu, \"50 bin öğretmenin tayin edilmesi için 3 önerge verdik, ama kabul edilmedi. Çiftçiye ayrılan tutarı çıkartalım, esnafa 'düşük kredi verelim' diye önerge verdik o da reddedildi. TBMM'de getirdiğiniz bütçeye ret oyu verdik. Siz ise gerçekleri, milletin refahını reddettiniz\" dedi. Fon ödemelerine dair mağdurların ana parasının ne kadarının ödenmediğini iktidara soran Dervişoğlu, \"Haksız yere tahsil edilen paraları iade edin\" çağrısında bulundu. \"TÜRKİYE ÇİFTÇİNİN BUĞDAYINI ÇALDIRAN KARABASANI OLMUŞ DURUMDA\" Toprak Mahsulleri Ofisi (TMO) olayı, kuruma ait 18 bin tondan fazla buğdayın özel işletmelere ait lisanslı depolardan çalınması ve denetimlerde fark edilmemesi için yerlerine strafor köpük ile saman doldurulması skandalına dair de açıklamalarda bulunan Dervişoğlu, şu ifadeleri kullandı: \"Cumhuriyet'in Türkiyesi'nde Toprak Mahsulleri Ofis, çiftçinin kara gün dostuydu, Erdoğan'ın Türkiyesi'nde ofis, çiftçinin buğdayını çaldıran karabasanı olmuş durumdadır. Buğdayı koydukları yerde bulamıyorlar. Yaklaşık 86 milyon ekmekten bahsediyorum. Şüpheliler tutuklanmış, iki denetim arasındaki 735 tırlık buğday bu araya nasıl sığdı? Son beş senenin kayıplarını millete açıklayın. Bağımsız bir heyetle sayın. 18 milyon 365 kiloluk buğdayı nasıl gözden kaçırdınız, millete gelince göz açtırmıyorsunuz.\" \"İŞÇİ ARTIK KARAR SAHİBİ OLSUN\" Asgari ücretin 36 bin 521 TL getirilmesine dair asıl sorunun asgari ücret düzenine mahkumiyet olduğunun altını çizen Dervişoğlu, \"Bunu kaç fon soyguncusunun serveti kaç dirhemine denk geldiğinde bahsetmeyi bile zül saymaktır. Ücretlilerin yarısından fazlasını açlık sınırının altında mahkum ettiniz. Bu komisyonun yapısını değiştirin, işçi artık karar sahibi olsun. Asgari ücreti açlık sınırının üzerine temmuz ayında mutlaka çıkartmanız gerekiyor\" tepkisinde bulundu. 'ABD'NİN DOĞU AKDENİZ TASARISINDA TÜRKİYE YOK' Türkiye'nin Rusya'dan satın aldığı S-400 hava savunma sistemlerinin üçüncü bir ülkeye satışı gündemde olup, sürecin arka planında F-35 programına geri dönme hedefi bulunduğu iddialarına dair Dervişoğlu, şu ifadeleri kullandı: \"2,5 milyar dolara aldığımız S-400'leri satmaya çalışıyoruz. 'Bu nasıl bir saçmalık' diye sorardım. Kime devredeceğimiz halen belli değil, ama belli olan bir şey var. Beceriksizliğinizle Ege'de Yunanistan'ı Akdeniz'de ve güneyi İsrail'i hava üstünlüğünde avantajlı hale getirdiniz. Bu milletin Meclisi'ne bunun detaylarını açıklayın. ABD'nin Doğu Akdeniz tasarısında Türkiye yok.\"",
+      "content_quality": "article_text",
+      "model_source_context": "TBMM'de Bütçe görüşmelerinin ardından grup toplantıları yapılmaya başlandı. İYİ Parti Genel Başkanı Müsavat Dervişoğlu, partisinin Meclis'teki grup toplantısında gündeme ilişkin değerlendirmelerde bulundu. DERVİŞOĞLU: MİLLETİN REFAHINI REDDETTİNİZ Dervişoğlu, \"50 bin öğretmenin tayin edilmesi için 3 önerge verdik, ama kabul edilmedi. Çiftçiye ayrılan tutarı çıkartalım, esnafa 'düşük kredi verelim' diye önerge verdik o da reddedildi. TBMM'de getirdiğiniz bütçeye ret oyu verdik. Siz ise gerçekleri, milletin refahını reddettiniz\" dedi. Fon ödemelerine dair mağdurların ana parasının ne kadarının ödenmediğini iktidara soran Dervişoğlu, \"Haksız yere tahsil edilen paraları iade edin\" çağrısında bulundu. \"TÜRKİYE ÇİFTÇİNİN BUĞDAYINI ÇALDIRAN KARABASANI OLMUŞ DURUMDA\" Toprak Mahsulleri Ofisi (TMO) olayı, kuruma ait 18 bin tondan fazla buğdayın özel işletmelere ait lisanslı depolardan çalınması ve denetimlerde fark edilmemesi için yerlerine strafor köpük ile saman doldurulması skandalına dair de açıklamalarda bulunan Dervişoğlu, şu ifadeleri kullandı: \"Cumhuriyet'in Türkiyesi'nde Toprak Mahsulleri Ofis, çiftçinin kara gün dostuydu, Erdoğan'ın Türkiyesi'nde ofis, çiftçinin buğdayını çaldıran karabasanı olmuş durumdadır. Buğdayı koydukları yerde bulamıyorlar. Yaklaşık 86 milyon ekmekten bahsediyorum. Şüpheliler tutuklanmış, iki denetim arasındaki 735 tırlık buğday bu araya nasıl sığdı? Son beş senenin kayıplarını millete açıklayın. Bağımsız bir heyetle sayın. 18 milyon 365 kiloluk buğdayı nasıl gözden kaçırdınız, millete gelince göz açtırmıyorsunuz.\" \"İŞÇİ ARTIK KARAR SAHİBİ OLSUN\" Asgari ücretin 36 bin 521 TL getirilmesine dair asıl sorunun asgari ücret düzenine mahkumiyet olduğunun altını çizen Dervişoğlu, \"Bunu kaç fon soyguncusunun serveti kaç dirhemine denk geldiğinde bahsetmeyi bile zül saymaktır. Ücretlilerin yarısından fazlasını açlık sınırının altında mahkum ettiniz. Bu komisyonun yapısını değiştirin, işçi artık karar sahibi olsun. Asgari ücreti açlık sınırının üzerine temmuz ayında mutlaka çıkartmanız gerekiyor\" tepkisinde bulundu. 'ABD'NİN DOĞU AKDENİZ TASARISINDA TÜRKİYE YOK' Türkiye'nin Rusya'dan satın aldığı S-400 hava savunma sistemlerinin üçüncü bir ülkeye satışı gündemde olup, sürecin arka planında F-35 programına geri dönme hedefi bulunduğu iddialarına dair Dervişoğlu, şu ifadeleri kullandı: \"2,5 milyar dolara aldığımız S-400'leri satmaya çalışıyoruz. 'Bu nasıl bir saçmalık' diye sorardım. Kime devredeceğimiz halen belli değil, ama belli olan bir şey var. Beceriksizliğinizle Ege'de Yunanistan'ı Akdeniz'de ve güneyi İsrail'i hava üstünlüğünde avantajlı hale getirdiniz. Bu milletin Meclisi'ne bunun detaylarını açıklayın. ABD'nin Doğu Akdeniz tasarısında Türkiye yok.\"",
+      "shorts_hook": "TBMMonun bütçe tartışması Dervişoğlu'ndan sert eleştiri aldı",
+      "quality_hook": "TBMMonun bütçe tartışması Dervişoğlu'ndan sert eleştiri aldı",
+      "quality_narration": "İYİ Parti Genel Başkanı Müsavat Dervişoğlu, TBMM'de grup toplantısında bütçe görüşmelerine karşı eleştiri yaptı. Dervişoğlu, 50 bin öğretmenin tayin edilmesi için üç önerge verdiklerini ancak kabul edilmediğini belirtti. Ayrıca, Toprak Mahsulleri Ofisi'nden çalınan 18 milyon 365 kiloluk buğday ve 735 tırlık kaybın açıklanmasını talep etti.",
+      "quality_cta": "Türkiyeden Haber kanalına abone ol",
+      "quality_narration_parts": [
+        "İYİ Parti Genel Başkanı Müsavat Dervişoğlu, TBMM'de grup toplantısında bütçe görüşmelerine karşı eleştiri yaptı.",
+        "Dervişoğlu, 50 bin öğretmenin tayin edilmesi için üç önerge verdiklerini ancak kabul edilmediğini belirtti.",
+        "Ayrıca, Toprak Mahsulleri Ofisi'nden çalınan 18 milyon 365 kiloluk buğday ve 735 tırlık kaybın açıklanmasını talep etti."
+      ],
+      "youtube_description": "Müsavat Dervişoğlu, TBMM'de öğretmen tayini ve buğday skandalı gibi konularda bütçeye ret oyu verdi. Sizce bu eleştiriler Meclis'te değişim yaratır mı?",
+      "visual_query": "man speaking parliament",
+      "spoken_text": "TBMMonun bütçe tartışması Dervişoğlundan sert eleştiri aldı İYİ Parti Genel Başkanı Müsavat Dervişoğlu TBMMde grup toplantısında bütçe görüşmelerine karşı eleştiri yaptı Dervişoğlu 50 bin öğretmenin tayin edilmesi için üç önerge verdiklerini ancak kabul edilmediğini belirtti Ayrıca Toprak Mahsulleri Ofisinden çalınan 18 milyon 365 kiloluk buğday ve 735 tırlık kaybın açıklanmasını talep etti Türkiyeden Haber kanalına abone ol",
+      "tts_text": "TBMMonun bütçe tartışması Dervişoğlundan sert eleştiri aldı. İYİ Parti Genel Başkanı Müsavat Dervişoğlu TBMMde grup toplantısında bütçe görüşmelerine karşı eleştiri yaptı. Dervişoğlu 50 bin öğretmenin tayin edilmesi için üç önerge verdiklerini ancak kabul edilmediğini belirtti. Ayrıca Toprak Mahsulleri Ofisinden çalınan 18 milyon 365 kiloluk buğday ve 735 tırlık kaybın açıklanmasını talep etti. Türkiyeden Haber kanalına abone ol.",
+      "youtube_tags": [
+        "TBMM",
+        "bütçe",
+        "Müsavat Dervişoğlu",
+        "öğretmen tayini",
+        "buğday skandalı"
+      ],
+      "youtube_hashtags": "#shorts #politika #ekonomi",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change",
+      "generation_mode": "prompt_first_v1",
+      "script": "TBMMonun bütçe tartışması Dervişoğlundan sert eleştiri aldı İYİ Parti Genel Başkanı Müsavat Dervişoğlu TBMMde grup toplantısında bütçe görüşmelerine karşı eleştiri yaptı Dervişoğlu 50 bin öğretmenin tayin edilmesi için üç önerge verdiklerini ancak kabul edilmediğini belirtti Ayrıca Toprak Mahsulleri Ofisinden çalınan 18 milyon 365 kiloluk buğday ve 735 tırlık kaybın açıklanmasını talep etti Türkiyeden Haber kanalına abone ol"
     }
   ]
 }
