@@ -7513,7 +7513,30 @@
       "resolved_url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasinda-finale-yukseldi/4171356",
       "source_modified_at": "2026-12-25T23:07:55.743",
       "audience_bucket": "other",
-      "hook_style": "concrete_question"
+      "hook_style": "concrete_question",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "BIST 100 %0,58 yükseldi, altın ve döviz de artışta",
+      "summary": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 0,58, dolar/TL yüzde 0,39, avro/TL yüzde 0,54 ve altının gram fiyatı yüzde 0,47 değer kazandı.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4171202",
+      "source": "Anadolu Ajansı Güncel",
+      "published_at": "2026-12-25T18:58:28+03:00",
+      "fingerprint": "96e14e379f34c06a352eb26ee4f055c4919edd39",
+      "viral_score": 64.67,
+      "scheduled_slot": "23:00",
+      "publish_at_local": "2026-12-26T23:00:00+03:00",
+      "youtube_url": "https://youtu.be/SyoC6eTxLh0",
+      "video_id": "SyoC6eTxLh0",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-26T00:05:13.065304+03:00",
+      "publish_at_utc": "2026-12-26T20:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Bu hafta yatırım araçlarının performansı",
+      "resolved_url": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4171202",
+      "source_modified_at": "2026-12-25T19:25:09.833",
+      "audience_bucket": "economy_life",
+      "hook_style": "direct_change"
     }
   ]
 }
