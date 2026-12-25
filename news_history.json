@@ -7490,7 +7490,30 @@
       "resolved_url": "https://www.trthaber.com/haber/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yasinda-967928.html",
       "source_modified_at": "",
       "audience_bucket": "transport_cities",
-      "hook_style": "direct_change"
+      "hook_style": "direct_change",
+      "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Fenerbahçe Tarfin, 88-55'le Kadınlar Kupası finali",
+      "summary": "Halkbank Kadınlar Basketbol Türkiye Kupası yarı finalinde Fenerbahçe Tarfin, Nesibe Aydın Okulları'nı 88-55 yenerek finalde Galatasaray Çağdaş Faktoring'in rakibi oldu.",
+      "url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasinda-finale-yukseldi/4171356",
+      "source": "Anadolu Ajansı Güncel",
+      "published_at": "2026-12-25T22:39:03+03:00",
+      "fingerprint": "fc7dc000f4264d2ca26f5acbc9614530fd3d8c7c",
+      "viral_score": 70.55,
+      "scheduled_slot": "21:00",
+      "publish_at_local": "2026-12-26T21:00:00+03:00",
+      "youtube_url": "https://youtu.be/MtkJdU2GI6k",
+      "video_id": "MtkJdU2GI6k",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-25T23:56:36.163357+03:00",
+      "publish_at_utc": "2026-12-26T18:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Fenerbahçe Tarfin, Halkbank Kadınlar Türkiye Kupası'nda finale yükseldi",
+      "resolved_url": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasinda-finale-yukseldi/4171356",
+      "source_modified_at": "2026-12-25T23:07:55.743",
+      "audience_bucket": "other",
+      "hook_style": "concrete_question"
     }
   ]
 }
