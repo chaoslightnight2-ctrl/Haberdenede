@@ -7469,6 +7469,28 @@
       "audience_bucket": "economy_life",
       "hook_style": "direct_change",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "title": "Sabiha Gökçen'in İkinci Pisti 3. Yılda Rekor Kırdı",
+      "summary": "İstanbul Sabiha Gökçen Havalimanı'nda ikinci pistin hizmete açılmasının üzerinden 3 yıl geçti. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Sabiha Gökçen Havalimanı'nda bu yılın ilk 11 ayında hizmet verilen yolcu sayısının, 46 milyon 979 bin 631'e ulaştığını açıkladı.",
+      "url": "https://www.trthaber.com/haber/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yasinda-967928.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T22:55:00+03:00",
+      "fingerprint": "139c4b0632c7fef349cac63222547e3cbed20b35",
+      "viral_score": 76.98,
+      "scheduled_slot": "19:00",
+      "publish_at_local": "2026-12-26T19:00:00+03:00",
+      "youtube_url": "https://youtu.be/yLJ4VBQc6PM",
+      "video_id": "yLJ4VBQc6PM",
+      "upload_status": "api_insert_confirmed",
+      "processed_at": "2026-12-25T23:48:18.782298+03:00",
+      "publish_at_utc": "2026-12-26T16:00:00Z",
+      "private_recovery": false,
+      "source_headline": "Sabiha Gökçen Havalimanı'nın ikinci pisti 3 yaşında",
+      "resolved_url": "https://www.trthaber.com/haber/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yasinda-967928.html",
+      "source_modified_at": "",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change"
     }
   ]
 }

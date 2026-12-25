@@ -1,10 +1,39 @@
 {
-  "run_id": "51801756094",
-  "generated_at": "2026-12-25T17:45:43.319038+03:00",
+  "run_id": "51843993491",
+  "generated_at": "2026-12-25T23:32:55.617333+03:00",
   "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
   "complete": false,
-  "videos": [],
-  "errors": []
+  "videos": [
+    {
+      "video_id": "yLJ4VBQc6PM",
+      "youtube_url": "https://youtu.be/yLJ4VBQc6PM",
+      "publish_at_local": "2026-12-26T19:00:00+03:00",
+      "publish_at_utc": "2026-12-26T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "private_recovery": false,
+      "index": 1,
+      "title": "Sabiha Gökçen'in İkinci Pisti 3. Yılda Rekor Kırdı",
+      "narration": "Sabiha Gökçenin ikinci pisti 3 yılında rekor kırdı Uraloğlu Cumhurbaşkanı Erdoğanın 25 Aralık 2023te açtığı ikinci pistin hizmete alınmasının üçüncü yılı dolayısıyla değerlendirme yaptığını belirtti Devlet Hava Meydanları İşletmesi istatistiklerine göre 2024ün ilk 11 ayında yolcu sayısı 46979631e ulaşarak aynı dönemde 2023teki 33716162ye kıyasla yüzde 39 virgül 3 artış gösterdi Bu dönemde toplam 41449044 yolculuk rekoru kırılarak havalimanının kapasitesi önemli ölçüde artırıldı Türkiyeden Haber kanalına abone ol",
+      "description": "İkinci pistin açılışının üçüncü yılında yolcu sayısı %39,3 artarak rekor kırdı. Sizce bu artış Türkiye havacılığını nasıl şekillendirecek?",
+      "visual_query": "airport runway opening",
+      "tags": [
+        "Sabiha Gökçen",
+        "ikinci pist",
+        "havacılık",
+        "yolcu istatistikleri",
+        "havaalanı kapasitesi"
+      ],
+      "video_path": "output/short_1.mp4",
+      "source_headline": "Sabiha Gökçen Havalimanı'nın ikinci pisti 3 yaşında",
+      "audience_bucket": "transport_cities",
+      "hook_style": "direct_change",
+      "source_checked_at": "2026-12-25T20:33:22.631163+00:00",
+      "source_modified_at": "",
+      "run_id": "51843993491"
+    }
+  ],
+  "errors": [],
+  "daily_existing_count": 0
 }
