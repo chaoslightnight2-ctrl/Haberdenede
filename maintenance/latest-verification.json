@@ -1,98 +1,13 @@
 {
-  "source_run": "51843993491",
-  "verified_at": "2026-12-25T21:16:47.454115+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "yLJ4VBQc6PM",
-      "youtube_url": "https://youtu.be/yLJ4VBQc6PM",
-      "title": "Sabiha Gökçen'in İkinci Pisti 3. Yılda Rekor Kırdı",
-      "narration": "Sabiha Gökçenin ikinci pisti 3 yılında rekor kırdı Uraloğlu Cumhurbaşkanı Erdoğanın 25 Aralık 2023te açtığı ikinci pistin hizmete alınmasının üçüncü yılı dolayısıyla değerlendirme yaptığını belirtti Devlet Hava Meydanları İşletmesi istatistiklerine göre 2024ün ilk 11 ayında yolcu sayısı 46979631e ulaşarak aynı dönemde 2023teki 33716162ye kıyasla yüzde 39 virgül 3 artış gösterdi Bu dönemde toplam 41449044 yolculuk rekoru kırılarak havalimanının kapasitesi önemli ölçüde artırıldı Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-26T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-26T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 43.333333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/yLJ4VBQc6PM.jpg"
-    },
-    {
-      "index": 2,
-      "video_id": "MtkJdU2GI6k",
-      "youtube_url": "https://youtu.be/MtkJdU2GI6k",
-      "title": "Fenerbahçe Tarfin, 88-55'le Kadınlar Kupası finali",
-      "narration": "Fenerbahçe Tarfin finale çıktı büyük maç yaklaşıyor Fenerbahçe Tarfin Halkbank Kadınlar Türkiye Kupasında yarı finalde Nesibe Aydın Okullarını 88 55 yenerek finale yükseldi Final maçı 27 Aralık Pazar günü saat 18 virgül 00de Çayırova Belediyesi Spor Kompleksinde Galatasaray Çağdaş Faktoring ile oynanacak Takımın başantrenörü Ahmet Çakı iyi bir konsantrasyonla mücadele edeceklerini belirtti Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-26T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-26T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 33.533333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/MtkJdU2GI6k.jpg"
-    },
-    {
-      "index": 3,
-      "video_id": "SyoC6eTxLh0",
-      "youtube_url": "https://youtu.be/SyoC6eTxLh0",
-      "title": "BIST 100 %0,58 yükseldi, altın ve döviz de artışta",
-      "narration": "BIST 100 haftayı yüzde 0 virgül 58 artışla kapattı BIST 100 endeksi haftayı 11073 virgül 51 puanda kapatarak önceki haftaya göre yüzde 0 virgül 58 artış gösterdi 24 ayar külçe altının gram fiyatı 6028 TL cumhuriyet altını 40040 TL ve çeyrek altın 10050 TL olarak yükseldi Yatırım fonları yüzde 0 virgül 50 emeklilik fonları yüzde 0 virgül 91 değer kazanırken karma ve değişken fonlar yüzde 1 virgül 81 ile en çok kazanan oldu Türkiyeden Haber kanalına abone ol",
-      "publish_at": "2026-12-26T20:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-26T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 40.3,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/SyoC6eTxLh0.jpg"
-    }
-  ],
+  "source_run": "51874370844",
+  "verified_at": "2026-12-26T01:01:15.584565+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 3,
-  "processed_count": 3,
-  "complete": false,
+  "accepted_count": 0,
+  "processed_count": 0,
+  "complete": true,
   "generation_errors": [],
-  "target_count": 3,
+  "target_count": 0,
   "published_count": 0,
   "accepted_complete": true
 }
