@@ -1,12 +1,10 @@
 {
-  "run_id": "51996630933",
-  "generated_at": "2026-12-26T22:24:57.118887+03:00",
-  "target_count": 0,
+  "run_id": "52031601127",
+  "generated_at": "2026-12-27T03:29:42.282238+03:00",
+  "target_count": 3,
   "dry_run": false,
   "private_recovery": false,
-  "complete": true,
+  "complete": false,
   "videos": [],
-  "errors": [],
-  "daily_existing_count": 3,
-  "daily_target_satisfied": true
+  "errors": []
 }
